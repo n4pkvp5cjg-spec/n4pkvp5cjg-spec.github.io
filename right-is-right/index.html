@@ -1,0 +1,2542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Right is Right · 자유질서연구원 — 결과가 아니라 인센티브를 고친다</title>
+<meta name="description" content="Right is Right(자유질서연구원)는 정부 지원금 0%로 운영되는 독립 민간 싱크탱크입니다. 개인의 자유와 법치, 관치 없는 자유시장, 인센티브 재설계를 바탕으로 정부정책 워치(Policy Watch)와 한국판 Mandate를 발간합니다." />
+<meta property="og:title" content="Right is Right · 자유질서연구원" />
+<meta property="og:description" content="결과가 아니라 인센티브를 고친다 — 정부안을 3단으로 해부하는 Policy Watch와 한국판 Mandate" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   Right is Right · 자유질서연구원
+   v2 — single file (CSS + vanilla JS), no external JS
+   ============================================================ */
+
+:root{
+  --navy:#0D1B2A;
+  --navy-2:#13294B;
+  --navy-3:#1C3A63;
+  --crimson:#C8102E;
+  --crimson-dark:#A50C25;
+  --gold:#B08D57;
+  --gold-dark:#8A6A34;
+  --forest:#2F5D50;
+  --off:#F8F9FA;
+  --cream:#F6F3EC;
+  --cream-line:#E3DACA;
+  --paper:#FFFFFF;
+  --slate:#5A6B7B;
+  --ink:#1B2733;
+  --body:#33414F;
+  --line:#E1E6EB;
+  --line-dark:rgba(255,255,255,.14);
+  --shadow-sm:0 1px 2px rgba(13,27,42,.06), 0 8px 24px -16px rgba(13,27,42,.35);
+  --shadow-md:0 2px 4px rgba(13,27,42,.05), 0 24px 48px -28px rgba(13,27,42,.45);
+  --sans:'Noto Sans KR','Noto Sans CJK KR','NanumGothic','Apple SD Gothic Neo',system-ui,-apple-system,'Malgun Gothic',sans-serif;
+  --serif:'Noto Serif KR','Noto Serif CJK KR','NanumMyeongjo','Apple SD Gothic Neo',Georgia,serif;
+  --wrap:1200px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;background:var(--off);color:var(--body);
+  font-family:var(--sans);font-size:16px;line-height:1.75;
+  font-weight:400;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body.is-locked{overflow:hidden;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+h1,h2,h3,h4{margin:0;font-family:var(--serif);color:var(--ink);font-weight:700;line-height:1.32;letter-spacing:-.025em;}
+p{margin:0;}
+ul,ol{margin:0;padding:0;list-style:none;}
+::selection{background:rgba(200,16,46,.14);}
+:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 40px;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--crimson);
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--crimson);display:block;}
+.eyebrow.on-dark{color:#E9B9C1;}
+.eyebrow.on-dark::before{background:var(--crimson);}
+.rule{height:1px;background:var(--line);border:0;margin:0;}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:14px 26px;border-radius:2px;
+  font-size:14.5px;font-weight:700;letter-spacing:-.01em;
+  transition:background .22s var(--ease),color .22s var(--ease),border-color .22s var(--ease),transform .22s var(--ease),box-shadow .22s var(--ease);
+  white-space:nowrap;
+}
+.btn .arw{transition:transform .22s var(--ease);font-size:13px;}
+.btn:hover .arw{transform:translateX(4px);}
+.btn-primary{background:var(--crimson);color:#fff;box-shadow:0 12px 24px -16px rgba(200,16,46,.9);}
+.btn-primary:hover{background:var(--crimson-dark);transform:translateY(-1px);}
+.btn-outline{border:1px solid rgba(255,255,255,.42);color:#fff;}
+.btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff;}
+.btn-dark{border:1px solid var(--navy);color:var(--navy);}
+.btn-dark:hover{background:var(--navy);color:#fff;}
+.btn-sm{padding:10px 18px;font-size:13px;}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.site-header::before{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--crimson) 0%,var(--crimson) 62%,var(--gold) 62%,var(--gold) 100%);}
+.header-inner{display:flex;align-items:center;gap:28px;height:76px;}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+.brand-emblem{width:40px;height:40px;flex-shrink:0;display:block;}
+.brand-text{display:flex;flex-direction:column;gap:3px;}
+.brand-mark{
+  font-family:var(--serif);font-size:19px;font-weight:900;letter-spacing:.15em;
+  color:var(--navy);line-height:1.1;white-space:nowrap;
+}
+.brand-mark span{color:var(--crimson);}
+.brand-sub{font-size:10.5px;font-weight:500;letter-spacing:.32em;color:var(--slate);}
+.nav{margin-left:auto;display:flex;align-items:center;gap:2px;}
+.nav a{
+  position:relative;padding:10px 12px;font-size:13.8px;font-weight:500;color:#3B4A58;
+  transition:color .2s var(--ease);white-space:nowrap;
+}
+.nav a::after{
+  content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;
+  background:var(--crimson);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease);
+}
+.nav a:hover{color:var(--navy);}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1);}
+.nav a[aria-current="true"]{color:var(--navy);font-weight:700;}
+.header-cta{margin-left:10px;display:flex;align-items:center;gap:12px;}
+.header-cta .tel{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--slate);white-space:nowrap;}
+.nav-toggle{display:none;width:42px;height:42px;margin-left:auto;border:1px solid var(--line);border-radius:2px;align-items:center;justify-content:center;}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--navy);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--navy);}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--crimson),var(--gold));transition:width .1s linear;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%, rgba(28,58,99,.85) 0%, rgba(19,41,75,0) 62%),
+    linear-gradient(160deg,#0D1B2A 0%,#10233C 52%,#13294B 100%);
+  color:#DCE4EC;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:88px 88px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),rgba(0,0,0,.05) 78%);
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),rgba(0,0,0,.05) 78%);
+}
+.hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(176,141,87,.55),transparent);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.46fr) minmax(0,1fr);gap:56px;align-items:center;width:100%;max-width:var(--wrap);margin:0 auto;padding:40px 40px 36px;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:8px 15px;border:1px solid rgba(176,141,87,.5);border-radius:100px;
+  font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E7D3B4;
+  background:rgba(176,141,87,.08);
+}
+.hero-badge b{color:#fff;font-weight:700;letter-spacing:.1em;}
+.hero-badge .dot{width:4px;height:4px;border-radius:50%;background:var(--gold);display:inline-block;}
+.hero h1{
+  color:#fff;font-size:clamp(38px,4.4vw,60px);line-height:1.17;letter-spacing:-.035em;
+  margin:20px 0 0;font-weight:700;
+}
+.hero h1 .q{color:var(--gold);font-family:var(--serif);}
+.hero h1 em{font-style:normal;color:#fff;border-bottom:3px solid var(--crimson);padding-bottom:2px;}
+.hero-sub{margin-top:18px;max-width:600px;font-size:16px;line-height:1.82;color:#B9C6D4;font-weight:300;}
+.hero-sub strong{color:#fff;font-weight:600;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:0;margin-top:32px;border-top:1px solid rgba(255,255,255,.13);padding-top:18px;}
+.hero-meta div{padding-right:24px;margin-right:24px;border-right:1px solid rgba(255,255,255,.13);}
+.hero-meta div:last-child{border-right:0;margin-right:0;padding-right:0;}
+.hero-meta dt{font-size:9.5px;font-weight:700;letter-spacing:.12em;color:#8FA3B8;text-transform:uppercase;white-space:nowrap;}
+.hero-meta dd{margin:4px 0 0;font-family:var(--serif);font-size:19px;font-weight:700;color:#fff;line-height:1.2;white-space:nowrap;}
+.hero-meta dd small{font-size:11.5px;font-weight:400;color:#A9B8C8;letter-spacing:0;margin-left:4px;font-family:var(--sans);}
+.hero-ticker{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:8px 0 8px 12px;border-left:2px solid var(--gold);font-size:12px;color:#A9B8C8;transition:color .2s var(--ease),border-color .2s var(--ease);}
+.hero-ticker .tk{font-size:9px;font-weight:700;letter-spacing:.16em;color:#E7D3B4;text-transform:uppercase;white-space:nowrap;}
+.hero-ticker .tm{color:#B9C6D4;line-height:1.5;}
+.hero-ticker .arw{color:var(--gold);font-size:11px;transition:transform .2s var(--ease);flex-shrink:0;}
+.hero-ticker:hover{color:#fff;border-color:var(--crimson);}
+.hero-ticker:hover .arw{transform:translateX(3px);}
+
+/* hero side dossier */
+.hero-aside{display:grid;gap:10px;}
+.hero-card{
+  position:relative;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.14);
+  border-radius:3px;padding:22px 22px 18px;backdrop-filter:blur(3px);
+  box-shadow:0 40px 80px -50px rgba(0,0,0,.9);
+}
+.hero-card::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--crimson);}
+.hero-card-label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:10px;letter-spacing:.18em;font-weight:700;color:#93A7BC;text-transform:uppercase;}
+.hero-card-label .live{display:inline-flex;align-items:center;gap:6px;color:#E9B9C1;letter-spacing:.1em;}
+.hero-card-label .live i{width:6px;height:6px;border-radius:50%;background:var(--crimson);box-shadow:0 0 0 3px rgba(200,16,46,.22);display:block;}
+.hero-card h2{margin-top:11px;color:#fff;font-size:18.5px;line-height:1.46;letter-spacing:-.02em;}
+.hero-card ol{margin:12px 0 0;counter-reset:hc;}
+.hero-card ol li{
+  counter-increment:hc;display:flex;gap:12px;padding:9px 0;border-top:1px solid rgba(255,255,255,.1);
+  font-size:13px;color:#C6D2DF;line-height:1.55;
+}
+.hero-card ol li:first-child{border-top:0;padding-top:2px;}
+.hero-card ol li::before{
+  content:counter(hc,decimal-leading-zero);font-family:var(--serif);font-size:11px;font-weight:700;
+  color:var(--gold);letter-spacing:.06em;flex-shrink:0;padding-top:2px;
+}
+.hero-card ol li b{display:block;color:#fff;font-weight:600;font-size:13.6px;margin-bottom:1px;}
+.hero-card-foot{margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,255,255,.1);font-size:11px;color:#8FA3B8;display:flex;justify-content:space-between;gap:12px;}
+
+/* incentive lens */
+.framework{
+  position:relative;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);
+  border-radius:3px;padding:16px 18px 14px;
+}
+.framework-head{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#93A7BC;}
+.framework-head b{color:#E7D3B4;letter-spacing:.14em;font-weight:700;}
+.flow{display:grid;grid-template-columns:1fr 10px 1fr 10px 1fr 10px 1fr;align-items:stretch;gap:4px;margin-top:12px;}
+.flow-node{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.045);padding:8px 5px 7px;text-align:center;border-radius:2px;}
+.flow-node b{display:block;font-family:var(--serif);font-size:12px;color:#fff;letter-spacing:-.02em;}
+.flow-node span{display:block;margin-top:3px;font-size:8.5px;line-height:1.35;color:#9FB0C1;letter-spacing:0;}
+.flow-node.is-key{border-color:rgba(200,16,46,.7);background:rgba(200,16,46,.14);box-shadow:inset 0 -2px 0 rgba(200,16,46,.6);}
+.flow-arrow{align-self:center;text-align:center;color:#B08D57;font-size:10px;line-height:1;}
+.framework-note{margin-top:8px;font-size:10.3px;line-height:1.6;color:#8FA3B8;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);border-radius:3px;overflow:hidden;}
+.hero-stat{padding:9px 12px 8px;border-right:1px solid rgba(255,255,255,.1);}
+.hero-stat:last-child{border-right:0;}
+.hero-stat .k{font-size:8.5px;letter-spacing:.1em;color:#8FA3B8;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.hero-stat .v{margin-top:2px;font-family:var(--serif);font-size:15.5px;color:#fff;font-weight:700;letter-spacing:-.03em;white-space:nowrap;}
+.hero-stat .v small{font-family:var(--sans);font-size:9.5px;color:#A9B8C8;margin-left:2px;font-weight:400;letter-spacing:0;}
+
+/* ---------- Section shells ---------- */
+.section{padding:96px 0;scroll-margin-top:92px;}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:48px;align-items:end;margin-bottom:46px;}
+.section-head h2{font-size:clamp(28px,3vw,40px);margin-top:14px;line-height:1.28;}
+.section-head p{font-size:15.5px;color:var(--slate);line-height:1.85;}
+.section-head p b{color:var(--ink);font-weight:600;}
+.section-head-rule{display:flex;align-items:center;gap:16px;margin-top:18px;}
+.section-head-rule span{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--slate);text-transform:uppercase;}
+
+/* ---------- Principles ---------- */
+.principles{background:var(--off);}
+.principles.section{padding-top:44px;}
+.hero{scroll-margin-top:92px;}
+.principles-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--navy);background:var(--paper);box-shadow:var(--shadow-sm);}
+.principle{
+  position:relative;display:flex;flex-direction:column;padding:32px 26px 30px;border-right:1px solid var(--line);
+  transition:background .25s var(--ease),transform .25s var(--ease);
+}
+.principle:last-child{border-right:0;}
+.principle:hover{background:#FCFCFD;}
+.principle::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--crimson);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);
+}
+.principle:hover::before{transform:scaleX(1);}
+.principle-no{
+  font-family:var(--serif);font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--crimson);
+  display:flex;align-items:center;gap:10px;
+}
+.principle-no::after{content:"";height:1px;flex:1;background:var(--line);}
+.principle h3{font-size:19.5px;margin-top:16px;line-height:1.4;letter-spacing:-.02em;}
+.principle .en{display:block;margin-top:6px;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.16em;color:#93A1AE;text-transform:uppercase;}
+.principle p{margin-top:13px;font-size:13.6px;line-height:1.78;color:var(--body);margin-bottom:16px;}
+.principle ul{margin-top:auto;padding-top:15px;border-top:1px dotted var(--line);display:grid;gap:7px;}
+.principle ul li{position:relative;padding-left:12px;font-size:12.3px;line-height:1.6;color:var(--slate);}
+.principle ul li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;background:var(--gold);border-radius:50%;}
+
+/* ---------- Issue briefs ---------- */
+.briefs{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.brief-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:34px;}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;}
+.tab{
+  padding:9px 17px;border:1px solid var(--line);border-radius:100px;background:#fff;
+  font-size:13px;font-weight:600;color:var(--slate);letter-spacing:-.01em;
+  transition:all .2s var(--ease);
+}
+.tab:hover{border-color:#C3CCD5;color:var(--navy);}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff;}
+.brief-count{font-size:12.5px;color:var(--slate);letter-spacing:.04em;}
+.brief-count b{color:var(--crimson);font-weight:700;}
+.brief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
+.brief-card{
+  position:relative;display:flex;flex-direction:column;text-align:left;
+  padding:32px 32px 28px;background:var(--paper);border:1px solid var(--line);
+  border-radius:2px;transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);
+}
+.brief-card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson);opacity:0;transition:opacity .28s var(--ease);}
+.brief-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#D3DAE1;}
+.brief-card:hover::after{opacity:1;}
+.brief-top{display:flex;align-items:center;justify-content:space-between;gap:14px;}
+.brief-cat{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);}
+.brief-issue{font-family:var(--serif);font-size:11.5px;font-weight:700;letter-spacing:.12em;color:#A9B4BF;}
+.brief-card h3{margin-top:16px;font-size:21px;line-height:1.46;letter-spacing:-.025em;}
+.brief-sum{margin-top:13px;font-size:14px;line-height:1.8;color:var(--body);flex:1;}
+.brief-foot{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;}
+.brief-meta{display:flex;flex-wrap:wrap;gap:12px;font-size:11.5px;color:#8794A1;letter-spacing:.02em;}
+.brief-open{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--navy);}
+.brief-open .arw{transition:transform .22s var(--ease);}
+.brief-card:hover .brief-open .arw{transform:translateX(3px);}
+.brief-card:hover .brief-open{color:var(--crimson);}
+
+/* ---------- Policy Watch ---------- */
+.policy{position:relative;background:var(--cream);border-top:1px solid var(--cream-line);border-bottom:1px solid var(--cream-line);}
+.policy::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,rgba(13,27,42,.028) 0 1px,transparent 1px 34px);
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.75),rgba(0,0,0,.15) 80%);
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.75),rgba(0,0,0,.15) 80%);
+}
+.policy .wrap{position:relative;}
+.pw-masthead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:44px;align-items:end;padding-bottom:24px;border-bottom:2px solid var(--navy);}
+.pw-title-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:12px;}
+.pw-masthead h2{font-size:clamp(29px,3.1vw,42px);letter-spacing:-.035em;}
+.pw-en{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--crimson);text-transform:uppercase;}
+.pw-dek{margin-top:12px;font-size:15px;color:#4A5A68;line-height:1.82;max-width:730px;}
+.pw-dek b{color:var(--ink);font-weight:600;}
+.pw-mast-right{display:grid;gap:9px;justify-items:end;text-align:right;padding-bottom:4px;}
+.pw-issue{font-size:10.5px;font-weight:700;letter-spacing:.18em;color:var(--crimson);text-transform:uppercase;}
+.pw-issue-meta{font-size:12px;color:#6B7A88;letter-spacing:.02em;}
+.pw-print{display:inline-flex;align-items:center;gap:7px;margin-top:2px;}
+.pw-print svg{width:13px;height:13px;}
+.pw-toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:20px 0 14px;min-width:0;}
+.pw-filters{display:flex;flex-wrap:wrap;gap:6px;min-width:0;max-width:100%;}
+.pw-chip{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid #DCD2BE;border-radius:100px;background:#fff;
+  font-size:12.5px;font-weight:600;color:#5A6B7B;letter-spacing:-.01em;
+  transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease);
+}
+.pw-chip .n{font-family:var(--serif);font-size:10.5px;font-weight:700;color:#A9A293;letter-spacing:0;}
+.pw-chip:hover{border-color:#B9AE97;color:var(--navy);}
+.pw-chip[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff;}
+.pw-chip[aria-selected="true"] .n{color:#E7D3B4;}
+.pw-search{position:relative;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #DCD2BE;border-radius:2px;padding:0 10px;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);}
+.pw-search:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(13,27,42,.07);}
+.pw-search svg{width:15px;height:15px;color:#8794A1;flex-shrink:0;}
+.pw-search input{border:0;background:none;padding:11px 0;font-family:inherit;font-size:13px;width:252px;outline:none;color:var(--ink);}
+.pw-search input::placeholder{color:#98A5B1;}
+.pw-clear{display:none;width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;color:#8794A1;font-size:15px;line-height:1;}
+.pw-clear:hover{background:#F0ECE3;color:var(--navy);}
+.pw-clear.is-on{display:inline-flex;}
+.pw-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;font-size:12px;color:#6B7A88;letter-spacing:.02em;flex-wrap:wrap;}
+.pw-bar b{color:var(--crimson);font-weight:700;}
+.pw-legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:10.5px;color:#6B7A88;letter-spacing:.02em;}
+.pw-legend .lg{display:inline-flex;align-items:center;gap:5px;}
+.pw-legend .lg::before{content:"";width:8px;height:8px;border-radius:1px;background:#9DAFBF;display:block;}
+.pw-legend .lg.crit::before{background:var(--crimson);}
+.pw-legend .lg.fix::before{background:var(--forest);}
+.pw-legend .lg.date{margin-left:4px;padding-left:12px;border-left:1px solid #DCD2BE;color:#8A8375;}
+.pw-legend .lg.date::before{display:none;}
+.pw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch;min-width:0;}
+.pw-grid > *{min-width:0;}
+.pw-card{
+  position:relative;display:flex;flex-direction:column;text-align:left;background:#fff;border:1px solid #E1D9C9;border-radius:2px;
+  padding:24px 26px 18px;cursor:pointer;min-width:0;
+  transition:transform .26s var(--ease),box-shadow .26s var(--ease),border-color .26s var(--ease);
+}
+.pw-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson);transform:scaleY(0);transform-origin:top;transition:transform .3s var(--ease);}
+.pw-card:hover{transform:translateY(-3px);box-shadow:0 26px 48px -34px rgba(13,27,42,.55);border-color:#CFC4AE;}
+.pw-card:hover::before,.pw-card:focus-visible::before{transform:scaleY(1);}
+.pw-card:focus-visible{outline-offset:3px;}
+.pw-card-top{display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+.pw-cat{font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--crimson);text-transform:uppercase;}
+.pw-id{font-family:var(--serif);font-size:10.5px;font-weight:700;color:#B0A794;letter-spacing:.1em;}
+.pw-status{margin-left:auto;font-size:10px;font-weight:700;letter-spacing:.04em;padding:3px 8px;border-radius:2px;border:1px solid #DCD2BE;color:#6B7A88;background:#FAF8F3;white-space:nowrap;}
+.pw-status.is-live{color:#1D4E3C;border-color:#C3D6CB;background:#F1F7F3;}
+.pw-status.is-pending{color:#8A5A12;border-color:#E4D2AE;background:#FBF6EA;}
+.pw-card h3{margin-top:11px;font-size:20px;line-height:1.44;letter-spacing:-.028em;}
+.pw-stage{margin-top:13px;padding-left:12px;border-left:2px solid #DDD5C5;}
+.pw-stage .lbl{display:flex;align-items:center;gap:6px;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#8A8375;}
+.pw-stage .lbl::before{content:"";width:6px;height:6px;border-radius:1px;background:#9DAFBF;flex-shrink:0;}
+.pw-stage p{margin-top:4px;font-size:13px;line-height:1.72;color:#3B4A58;}
+.pw-stage p b{color:var(--ink);font-weight:600;}
+.pw-stage.is-gov{border-left-color:#9DAFBF;}
+.pw-stage.is-gov .lbl{color:#46647F;}
+.pw-stage.is-crit{border-left-color:var(--crimson);}
+.pw-stage.is-crit .lbl{color:var(--crimson);}
+.pw-stage.is-crit .lbl::before{background:var(--crimson);}
+.pw-stage.is-fix{border-left-color:var(--forest);}
+.pw-stage.is-fix .lbl{color:var(--forest);}
+.pw-stage.is-fix .lbl::before{background:var(--forest);}
+.pw-foot{margin-top:auto;padding-top:12px;border-top:1px solid #EDE6D8;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:10.5px;color:#8A8375;min-width:0;}
+.pw-stage.is-fix{margin-bottom:16px;}
+.pw-src{display:inline-flex;align-items:center;gap:5px;min-width:0;flex:1 1 auto;}
+.pw-src span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.pw-src i{width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+.pw-open{font-weight:700;color:var(--navy);font-size:11.5px;display:inline-flex;gap:6px;align-items:center;white-space:nowrap;flex-shrink:0;}
+.pw-open .arw{transition:transform .22s var(--ease);}
+.pw-card:hover .pw-open{color:var(--crimson);}
+.pw-card:hover .pw-open .arw{transform:translateX(3px);}
+.pw-empty{display:none;padding:46px 20px;text-align:center;border:1px dashed #D3C9B5;background:rgba(255,255,255,.6);}
+.pw-empty.is-on{display:block;}
+.pw-empty h4{font-size:18px;}
+.pw-empty p{margin-top:8px;font-size:13.5px;color:var(--slate);}
+.pw-empty button{margin-top:16px;}
+.pw-note{margin-top:22px;padding-top:14px;border-top:1px solid var(--cream-line);font-size:11.5px;line-height:1.8;color:#7C7466;}
+.pw-note b{color:#4A5A68;font-weight:600;}
+
+/* ---------- Mandate ---------- */
+.mandate{background:linear-gradient(175deg,#0D1B2A 0%,#111F35 55%,#13294B 100%);color:#C7D3E0;position:relative;overflow:hidden;}
+.mandate::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:26px 26px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 70%);
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 70%);
+}
+.mandate .wrap{position:relative;}
+.mandate .section-head h2{color:#fff;}
+.mandate .section-head p{color:#A6B6C7;}
+.mandate .section-head p b{color:#fff;}
+.mandate-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid rgba(255,255,255,.14);border-bottom:0;background:rgba(255,255,255,.03);}
+.mtab{
+  text-align:left;padding:22px 22px 20px;border-right:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);
+  color:#A9BACB;transition:background .22s var(--ease),color .22s var(--ease);position:relative;
+}
+.mtab:last-child{border-right:0;}
+.mtab:hover{background:rgba(255,255,255,.05);color:#fff;}
+.mtab .ch{display:block;font-family:var(--serif);font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--gold);}
+.mtab .t{display:block;margin-top:8px;font-family:var(--serif);font-size:16.5px;font-weight:700;color:#E8EEF5;letter-spacing:-.02em;line-height:1.4;}
+.mtab[aria-selected="true"]{background:#fff;color:var(--navy);}
+.mtab[aria-selected="true"] .ch{color:var(--crimson);}
+.mtab[aria-selected="true"] .t{color:var(--navy);}
+.mpanel{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);padding:44px 44px 40px;}
+.mpanel[hidden]{display:none;}
+.mpanel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.13);}
+.mpanel-head h3{color:#fff;font-size:26px;letter-spacing:-.03em;}
+.mpanel-head p{margin-top:10px;font-size:14.5px;line-height:1.8;color:#A9BACB;max-width:640px;}
+.mpanel-tag{flex-shrink:0;padding:7px 14px;border:1px solid rgba(176,141,87,.55);color:#E7D3B4;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:32px;}
+.step{padding:4px 30px 4px 0;border-right:1px solid rgba(255,255,255,.12);}
+.step + .step{padding-left:30px;}
+.step:last-child{border-right:0;padding-right:0;}
+.step-no{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);}
+.step-no i{width:22px;height:22px;border:1px solid rgba(176,141,87,.6);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:10px;letter-spacing:0;}
+.step h4{margin-top:14px;color:#fff;font-size:17px;letter-spacing:-.02em;}
+.step p{margin-top:12px;font-size:13.5px;line-height:1.85;color:#AEBECD;}
+.step ul{margin-top:12px;display:grid;gap:8px;}
+.step ul li{position:relative;padding-left:14px;font-size:13.5px;line-height:1.75;color:#C3D0DD;}
+.step ul li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:1px;background:var(--crimson);}
+.step ul li b{color:#fff;font-weight:600;}
+.mpanel-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.13);font-size:12.5px;color:#8FA3B8;}
+.mpanel-foot b{color:#fff;font-weight:600;}
+.mpanel-foot a,.mpanel-foot .mp-link{color:#E7D3B4;border-bottom:1px solid rgba(176,141,87,.45);font-size:12.5px;transition:color .2s var(--ease),border-color .2s var(--ease);}
+.mpanel-foot a:hover,.mpanel-foot .mp-link:hover{color:#fff;border-color:#fff;}
+.mpanel-foot .mp-link{padding:0;font-family:inherit;letter-spacing:.02em;}
+.mandate-note{margin-top:18px;font-size:12px;color:#8799AB;letter-spacing:.02em;}
+
+/* ---------- Support ---------- */
+.support{background:var(--off);}
+.support-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:start;}
+.tiers{display:grid;gap:14px;}
+.tier{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:center;
+  text-align:left;padding:24px 26px;background:#fff;border:1px solid var(--line);border-radius:2px;
+  position:relative;transition:border-color .22s var(--ease),box-shadow .22s var(--ease),transform .22s var(--ease);
+}
+.tier:hover{border-color:#C9D2DA;box-shadow:var(--shadow-sm);transform:translateY(-1px);}
+.tier[aria-pressed="true"]{border-color:var(--crimson);box-shadow:0 0 0 1px var(--crimson),0 20px 40px -32px rgba(200,16,46,.7);}
+.tier[aria-pressed="true"]::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson);}
+.tier-name{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:18.5px;font-weight:700;color:var(--ink);letter-spacing:-.02em;}
+.tier-name .pick{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.12em;color:#fff;background:var(--crimson);padding:3px 8px;border-radius:2px;}
+.tier-desc{margin-top:6px;font-size:13px;color:var(--slate);line-height:1.7;}
+.tier-price{text-align:right;font-family:var(--serif);font-size:22px;font-weight:700;color:var(--navy);white-space:nowrap;letter-spacing:-.03em;}
+.tier-price small{display:block;font-family:var(--sans);font-size:11px;font-weight:500;color:#8794A1;letter-spacing:0;margin-top:2px;}
+.tier-perks{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;padding-top:13px;border-top:1px dotted var(--line);}
+.tier-perks span{position:relative;padding-left:11px;font-size:12px;color:var(--slate);line-height:1.6;}
+.tier-perks span::before{content:"✓";position:absolute;left:0;top:0;color:var(--crimson);font-size:10px;font-weight:700;}
+.tier-select{grid-column:1 / -1;margin-top:4px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:4px;}
+.tier-check{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600;color:var(--slate);}
+.tier-check i{width:16px;height:16px;border:1px solid #C3CCD5;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;transition:all .2s var(--ease);}
+.tier[aria-pressed="true"] .tier-check{color:var(--crimson);}
+.tier[aria-pressed="true"] .tier-check i{border-color:var(--crimson);background:var(--crimson);}
+.tier[aria-pressed="true"] .tier-check i::after{content:"";width:5px;height:5px;border-radius:50%;background:#fff;}
+.support-side{display:grid;gap:18px;position:sticky;top:100px;}
+.join-card{background:var(--navy);color:#CBD8E5;padding:34px 30px 32px;border-radius:2px;position:relative;overflow:hidden;}
+.join-card::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--crimson),var(--gold));}
+.join-card h3{color:#fff;font-size:21px;letter-spacing:-.025em;}
+.join-card > p{margin-top:10px;font-size:13.5px;line-height:1.8;color:#A6B6C7;}
+.field{margin-top:16px;}
+.field label{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8FA3B8;margin-bottom:7px;}
+.field input[type="email"],.field input[type="text"]{
+  width:100%;padding:13px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);
+  border-radius:2px;color:#fff;font-family:inherit;font-size:14px;transition:border-color .2s var(--ease),background .2s var(--ease);
+}
+.field input::placeholder{color:#7C8E9F;}
+.field input:focus{outline:none;border-color:var(--gold);background:rgba(255,255,255,.1);}
+.field-check{display:flex;align-items:flex-start;gap:9px;margin-top:14px;font-size:12px;line-height:1.65;color:#9FB0C1;}
+.field-check input{margin:3px 0 0;accent-color:var(--crimson);flex-shrink:0;}
+.join-card .btn{width:100%;margin-top:16px;}
+.join-note{margin-top:12px;font-size:11px;line-height:1.7;color:#8296A8;}
+.amount-box{background:#fff;border:1px solid var(--line);padding:22px 24px;border-radius:2px;}
+.amount-box .k{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8794A1;}
+.amount-box .v{margin-top:6px;font-family:var(--serif);font-size:26px;font-weight:700;color:var(--navy);letter-spacing:-.03em;}
+.amount-box .v span{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--slate);margin-left:4px;letter-spacing:0;}
+.amount-box .m{margin-top:8px;font-size:12px;color:var(--slate);line-height:1.65;}
+.amount-box .btn{margin-top:14px;width:100%;}
+.principle-note{margin-top:20px;font-size:12.5px;line-height:1.8;color:var(--slate);padding-left:14px;border-left:2px solid var(--gold);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0A151F;color:#8FA1B2;padding:66px 0 30px;font-size:13.5px;}
+.footer-top{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,.72fr));gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-brand .brand{display:flex;align-items:center;gap:12px;}
+.footer-brand .brand-emblem{width:44px;height:44px;}
+.footer-brand .brand-mark{color:#fff;font-size:21px;display:block;letter-spacing:.14em;}
+.footer-brand .brand-sub{display:block;color:#7F93A6;margin-top:5px;letter-spacing:.3em;font-size:10.5px;}
+.footer-brand p{margin-top:18px;max-width:340px;font-size:13px;line-height:1.85;color:#8FA1B2;}
+.footer-oath{margin-top:20px;padding:16px 18px;border:1px solid rgba(255,255,255,.13);border-left:2px solid var(--crimson);font-size:12px;line-height:1.8;color:#A6B6C7;}
+.footer-oath b{color:#fff;font-weight:600;}
+.footer-col h4{font-size:11px;font-family:var(--sans);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#DCE6EF;}
+.footer-col ul{margin-top:14px;display:grid;gap:9px;}
+.footer-col a{font-size:13px;color:#8FA1B2;transition:color .2s var(--ease);}
+.footer-col a:hover{color:#fff;}
+.footer-bottom{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:24px;font-size:11.5px;line-height:1.8;color:#6C8091;}
+.footer-bottom .legal{max-width:760px;}
+.footer-bottom .legal b{color:#8FA1B2;font-weight:600;}
+.footer-bottom .demo{color:#8FA1B2;}
+.demo-flag{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid rgba(200,16,46,.5);color:#E7A0AC;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+
+/* ---------- Modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:32px;}
+.modal[hidden]{display:none;}
+.modal-backdrop{position:absolute;inset:0;background:rgba(8,16,26,.72);backdrop-filter:blur(4px);opacity:0;transition:opacity .25s var(--ease);}
+.modal.is-open .modal-backdrop{opacity:1;}
+.modal-box{
+  position:relative;width:100%;max-width:800px;max-height:88vh;overflow:auto;background:#fff;
+  border-radius:3px;box-shadow:0 50px 100px -40px rgba(0,0,0,.7);
+  transform:translateY(14px);opacity:0;transition:transform .3s var(--ease),opacity .3s var(--ease);
+  overscroll-behavior:contain;min-width:0;
+}
+.modal.is-open .modal-box{transform:translateY(0);opacity:1;}
+.modal-box.is-policy{max-width:920px;}
+.modal-head{position:relative;padding:34px 40px 26px;background:var(--navy);color:#CBD8E5;}
+.modal-head::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--crimson);}
+.modal-close{position:absolute;right:20px;top:20px;width:36px;height:36px;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:2px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;transition:background .2s var(--ease);}
+.modal-close:hover{background:rgba(255,255,255,.14);}
+.modal-kicker{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#E7D3B4;}
+.modal-head h3{margin-top:12px;color:#fff;font-size:26px;line-height:1.42;letter-spacing:-.03em;padding-right:40px;}
+.modal-meta{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;font-size:11.5px;color:#CBD8E5;letter-spacing:.02em;}
+.modal-meta span{padding:3px 9px;border:1px solid rgba(255,255,255,.18);border-radius:2px;background:rgba(255,255,255,.05);}
+.modal-body{padding:30px 40px 34px;min-width:0;}
+.modal-block{min-width:0;}
+.modal-block + .modal-block{margin-top:26px;padding-top:24px;border-top:1px solid var(--line);}
+.modal-block h4{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);}
+.modal-block h4 .h4sub{margin-left:8px;color:#98A5B1;letter-spacing:.04em;font-weight:500;text-transform:none;font-size:11px;}
+.modal-block .three{margin-top:14px;display:grid;gap:10px;counter-reset:tri;}
+.modal-block .three li{display:flex;gap:12px;font-size:14.5px;line-height:1.8;color:var(--ink);}
+.modal-block .three li::before{counter-increment:tri;content:counter(tri);flex-shrink:0;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--navy);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.modal-block .diagnosis{margin-top:14px;display:grid;gap:10px;}
+.modal-block .diagnosis li{position:relative;padding-left:16px;font-size:14px;line-height:1.85;color:var(--body);}
+.modal-block .diagnosis li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:1px;background:var(--slate);}
+.modal-block .proposals{margin-top:14px;display:grid;gap:10px;}
+.modal-block .proposals li{display:flex;gap:10px;padding:12px 15px;background:var(--off);border-left:2px solid var(--crimson);font-size:14px;line-height:1.75;color:#2A3744;}
+.modal-block .proposals li b{color:var(--navy);font-weight:700;}
+.modal-foot{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.modal-foot .dl{font-size:12.5px;color:var(--slate);}
+.modal-foot .dl b{color:var(--navy);}
+.modal-foot .acts{display:flex;gap:10px;}
+
+/* policy modal internals */
+.pw-summary{display:grid;gap:9px;margin-top:14px;min-width:0;}
+.pw-summary li{position:relative;padding-left:26px;font-size:14.5px;line-height:1.8;color:var(--ink);min-width:0;}
+.pw-summary li b{color:var(--navy);font-weight:700;}
+.pw-summary li::before{content:"§";position:absolute;left:2px;top:0;font-family:var(--serif);font-size:13px;color:var(--gold);}
+.pw-crit{margin-top:14px;display:grid;gap:11px;min-width:0;}
+.pw-crit li{position:relative;padding-left:16px;font-size:14px;line-height:1.85;color:var(--body);min-width:0;}
+.pw-crit li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:1px;background:var(--crimson);}
+.pw-crit li b{color:var(--ink);font-weight:600;}
+.chain{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:stretch;margin-top:16px;min-width:0;}
+.chain-step{background:#FAFBFC;border:1px solid var(--line);border-top:2px solid var(--navy);padding:11px 12px;border-radius:2px;}
+.chain-step b{display:block;font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.14em;color:var(--crimson);text-transform:uppercase;margin-bottom:5px;}
+.chain-step span{font-size:12.5px;line-height:1.65;color:var(--body);display:block;}
+.chain-arrow{align-self:center;color:#A9B4BF;font-size:12px;}
+.pw-fix{margin-top:14px;display:grid;gap:9px;min-width:0;}
+.pw-fix li{display:flex;gap:9px;padding:11px 14px;background:#F6F9F7;border-left:2px solid var(--forest);font-size:14px;line-height:1.75;color:#2A3744;min-width:0;}
+.pw-tag{display:inline-block;flex-shrink:0;font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.08em;padding:2px 6px;border-radius:2px;margin-top:3px;height:17px;line-height:13px;}
+.pw-tag.del{background:rgba(200,16,46,.1);color:var(--crimson);}
+.pw-tag.new{background:rgba(47,93,80,.12);color:var(--forest);}
+.pw-tag.keep{background:rgba(13,27,42,.08);color:var(--navy);}
+.cmp-wrap{margin-top:14px;overflow-x:auto;min-width:0;}
+.cmp{width:100%;border-collapse:collapse;font-size:12.8px;min-width:560px;}
+.cmp th{background:var(--navy);color:#fff;font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.06em;padding:9px 11px;text-align:left;white-space:nowrap;}
+.cmp td{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.65;color:var(--body);}
+.cmp tr:nth-child(even) td{background:#FAFBFC;}
+.cmp td:first-child{font-weight:700;color:var(--ink);white-space:nowrap;}
+.cmp td:last-child{color:var(--forest);font-weight:600;}
+.sources{margin-top:13px;display:grid;gap:7px;counter-reset:src;}
+.sources li{position:relative;padding-left:17px;font-size:12.2px;line-height:1.65;color:var(--slate);}
+.sources li::before{counter-increment:src;content:counter(src);position:absolute;left:0;top:1px;font-family:var(--serif);font-size:10px;font-weight:700;color:var(--gold);}
+.sources a{color:var(--navy);border-bottom:1px solid #D5DCE3;}
+.sources a:hover{color:var(--crimson);border-color:var(--crimson);}
+.sources .src-date{color:#98A5B1;margin-left:6px;font-size:11px;}
+.pw-related{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;}
+.pw-related a,.pw-related button{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid var(--line);border-radius:2px;font-size:12px;font-weight:600;color:var(--navy);background:#fff;transition:border-color .2s var(--ease),color .2s var(--ease);}
+.pw-related a:hover,.pw-related button:hover{border-color:var(--navy);color:var(--crimson);}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);z-index:120;
+  display:flex;align-items:flex-start;gap:14px;max-width:520px;width:calc(100% - 40px);
+  background:var(--navy);color:#fff;padding:17px 20px;border-radius:3px;
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.8);border-left:3px solid var(--crimson);
+  opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.toast .tk{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#E7D3B4;flex-shrink:0;padding-top:3px;}
+.toast .tm{font-size:13px;line-height:1.7;color:#C7D3E0;}
+.toast .tm b{color:#fff;font-weight:600;display:block;margin-bottom:2px;font-size:13.5px;}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease);}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  .reveal{opacity:1;transform:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){
+  .nav a{padding:10px 9px;font-size:13px;}
+  .header-cta .tel{display:none;}
+}
+@media (max-width:1080px){
+  .wrap{padding:0 30px;}
+  .hero-inner{grid-template-columns:1fr;gap:36px;padding:48px 30px 46px;}
+  .hero-aside{grid-template-columns:1fr 1fr;align-items:start;}
+  .hero-card{grid-column:1 / -1;}
+  .principles-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .principle:nth-child(2){border-right:0;}
+  .principle:nth-child(1),.principle:nth-child(2){border-bottom:1px solid var(--line);}
+  .section-head{grid-template-columns:1fr;gap:20px;align-items:start;}
+  .support-grid{grid-template-columns:1fr;}
+  .support-side{position:static;grid-template-columns:1fr 1fr;align-items:start;}
+  .mandate-tabs{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .mtab:nth-child(2){border-right:0;}
+  .mtab:nth-child(1),.mtab:nth-child(2){border-bottom:1px solid rgba(255,255,255,.12);}
+  .steps{grid-template-columns:1fr;gap:26px;}
+  .step{border-right:0;padding-right:0;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:24px;}
+  .step + .step{padding-left:0;}
+  .step:last-child{border-bottom:0;padding-bottom:0;}
+  .footer-top{grid-template-columns:1fr 1fr;gap:34px;}
+  .pw-masthead{grid-template-columns:1fr;gap:18px;align-items:start;}
+  .pw-mast-right{justify-items:start;text-align:left;}
+}
+@media (max-width:900px){
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -30px rgba(13,27,42,.6);flex-direction:column;align-items:stretch;padding:10px 20px 18px;gap:0;}
+  .nav.open{display:flex;}
+  .nav a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15px;}
+  .nav a:last-child{border-bottom:0;}
+  .nav a::after{display:none;}
+  .nav-toggle{display:flex;}
+  .header-cta{margin-left:auto;}
+  .header-inner{gap:14px;height:68px;}
+}
+@media (max-width:820px){
+  .support-side{grid-template-columns:1fr;}
+  .pw-grid{grid-template-columns:1fr;}
+  .hero-aside{grid-template-columns:1fr;}
+}
+@media (max-width:760px){
+  body{font-size:15.5px;}
+  .wrap{padding:0 20px;}
+  .hero-inner{padding:40px 20px 42px;}
+  .site-header::before{background:var(--crimson);}
+  .section{padding:66px 0;}
+  .hero h1{font-size:clamp(32px,8.4vw,44px);}
+  .hero-sub{font-size:15px;font-weight:400;line-height:1.8;}
+  .hero-badge{flex-direction:column;align-items:flex-start;gap:3px;padding:9px 14px;border-radius:6px;font-size:9.5px;letter-spacing:.13em;}
+  .hero-badge .dot{display:none;}
+  .hero-badge b{font-size:10.5px;letter-spacing:.1em;}
+  .hero-actions .btn{width:100%;}
+  .tabs{gap:5px;}
+  .tab{padding:8px 14px;font-size:12.5px;}
+  .hero-meta{padding-top:16px;margin-top:28px;gap:14px 0;}
+  .hero-meta div{padding-right:20px;margin-right:20px;}
+  .hero-meta div:nth-child(3){border-right:0;margin-right:0;padding-right:0;}
+  .hero-meta div:nth-child(4){display:none;}
+  .hero-meta dt{font-size:9px;letter-spacing:.1em;}
+  .hero-meta dd{font-size:16px;}
+  .hero-ticker{font-size:11px;align-items:flex-start;gap:8px;}
+  .hero-ticker .tk{padding-top:2px;}
+  .hero-card{padding:22px 20px 18px;}
+  .hero-card h2{font-size:18px;}
+  .flow{grid-template-columns:1fr auto 1fr;gap:5px;}
+  .flow-arrow:nth-of-type(3){display:none;}
+  .flow-node:nth-of-type(4){grid-column:1 / -1;}
+  .hero-stat .v{font-size:14.5px;}
+  .brief-grid{grid-template-columns:1fr;}
+  .brief-card{padding:26px 24px 24px;}
+  .brief-card h3{font-size:19px;}
+  .principles-grid{grid-template-columns:1fr;}
+  .principle{border-right:0;border-bottom:1px solid var(--line);padding:28px 24px;}
+  .principle:last-child{border-bottom:0;}
+  .mpanel{padding:30px 22px 28px;}
+  .mpanel-head h3{font-size:22px;}
+  .mpanel-tag{display:none;}
+  .mandate-tabs{display:flex;overflow-x:auto;flex-wrap:nowrap;border-bottom:1px solid rgba(255,255,255,.14);scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  .mandate-tabs::-webkit-scrollbar{display:none;}
+  .mtab{flex:0 0 auto;min-width:158px;border-right:1px solid rgba(255,255,255,.12);border-bottom:0;padding:16px 18px 15px;}
+  .mtab:nth-child(1),.mtab:nth-child(2),.mtab:nth-child(3){border-bottom:0;}
+  .mtab:last-child{border-right:0;}
+  .mtab .t{font-size:15px;}
+  .tier{grid-template-columns:minmax(0,1fr) auto;padding:20px 20px;}
+  .tier-price{font-size:19px;}
+  .modal{padding:0;align-items:flex-end;}
+  .modal-box{max-height:93vh;border-radius:3px 3px 0 0;}
+  .modal-head{padding:26px 20px 20px;}
+  .modal-head h3{font-size:20px;padding-right:34px;}
+  .modal-body{padding:22px 20px 28px;}
+  .footer-top{grid-template-columns:1fr;gap:30px;}
+  .footer-bottom{font-size:11px;}
+  .toast{bottom:16px;padding:15px 16px;left:16px;right:16px;width:auto;transform:translateY(26px);}
+  .toast.show{transform:translateY(0);}
+  .section-head h2{font-size:clamp(25px,6.4vw,32px);}
+  .brief-bar{gap:14px;}
+  .pw-masthead{padding-bottom:18px;}
+  .pw-toolbar{flex-direction:column;align-items:stretch;gap:12px;padding:16px 0 12px;}
+  .pw-filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;scrollbar-width:none;}
+  .pw-filters::-webkit-scrollbar{display:none;}
+  .pw-chip{flex:0 0 auto;}
+  .pw-search{width:100%;}
+  .pw-search input{width:100%;}
+  .pw-card{padding:22px 20px 16px;}
+  .pw-card h3{font-size:18.5px;}
+  .pw-status{margin-left:0;}
+  .pw-bar{flex-direction:column;align-items:flex-start;gap:6px;}
+  .pw-legend{font-size:10px;gap:10px;}
+  .pw-legend .lg.date{display:none;}
+  .chain{grid-template-columns:1fr;gap:6px;}
+  .chain-arrow{text-align:center;transform:rotate(90deg);}
+  .cmp{min-width:0;}
+  .cmp thead{display:none;}
+  .cmp,.cmp tbody,.cmp tr,.cmp td{display:block;width:100%;}
+  .cmp tr{border:1px solid var(--line);margin-bottom:10px;background:#fff;}
+  .cmp td{border-bottom:1px solid #F0F2F4;padding:8px 12px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;font-size:12.5px;}
+  .cmp tr:nth-child(even) td{background:#fff;}
+  .cmp td:first-child{background:var(--off);white-space:normal;display:block;padding:10px 14px;}
+  .cmp td:last-child{border-bottom:0;}
+  .cmp td::before{content:attr(data-label);font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.08em;color:#8794A1;text-transform:uppercase;}
+  .cmp td:first-child::before{content:"";}
+  .pw-related a,.pw-related button{width:100%;justify-content:space-between;}
+}
+@media (max-width:420px){
+  .header-cta .btn{padding:9px 13px;font-size:12.5px;}
+  .brand-mark{font-size:16.5px;letter-spacing:.11em;}
+  .brand-sub{font-size:9px;letter-spacing:.22em;}
+  .brand-emblem{width:34px;height:34px;}
+  .hero-meta div{padding-right:14px;margin-right:14px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .hero-stat:nth-child(2){border-right:0;}
+  .hero-stat:nth-child(3){grid-column:1 / -1;border-top:1px solid rgba(255,255,255,.1);}
+  .pw-title-row{gap:8px;}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  @page{margin:14mm 12mm;}
+  body{background:#fff;color:#1B2733;font-size:10.5pt;line-height:1.55;}
+  .site-header,.hero-actions,.pw-toolbar,.tabs,.pw-print,.header-cta,.nav-toggle,.toast,.modal,.support-side,.hero-aside .framework,.hero-aside .hero-stats,.footer-bottom .demo-flag{display:none!important;}
+  .reveal{opacity:1!important;transform:none!important;}
+  .hero{background:#fff!important;color:#1B2733;border-bottom:2px solid #0D1B2A;}
+  .hero::before,.hero::after,.mandate::before,.policy::before{display:none!important;}
+  .hero h1,.hero-sub,.hero-sub strong,.hero-meta dd{color:#0D1B2A!important;}
+  .hero h1 em{color:#0D1B2A!important;border-color:#C8102E;}
+  .hero h1 .q{color:#C8102E!important;}
+  .hero-sub{color:#33414F!important;}
+  .hero-meta{border-color:#D8DEE4;}
+  .hero-meta dt{color:#5A6B7B;}
+  .hero-meta dd small{color:#5A6B7B;}
+  .hero-card{background:#F8F9FA!important;border:1px solid #D8DEE4;box-shadow:none;}
+  .hero-card h2,.hero-card ol li b{color:#0D1B2A!important;}
+  .hero-card ol li,.hero-card ol li span{color:#33414F!important;}
+  .hero-inner{grid-template-columns:1fr;gap:18px;padding:0 0 18px;}
+  .section{padding:22px 0;}
+  .wrap{padding:0;max-width:none;}
+  .principles-grid{grid-template-columns:1fr 1fr;box-shadow:none;}
+  .principle{break-inside:avoid;}
+  .brief-card,.pw-card,.tier,.mpanel{break-inside:avoid;box-shadow:none!important;transform:none!important;}
+  .brief-card,.pw-card{border:1px solid #CBD3DA;}
+  .brief-grid,.pw-grid{grid-template-columns:1fr 1fr;gap:10px;}
+  .policy{background:#fff;}
+  .pw-card::before{transform:scaleY(1);}
+  .pw-card:hover{transform:none;}
+  .mandate{background:#fff!important;color:#1B2733;border-top:2px solid #0D1B2A;}
+  .mandate .section-head h2,.mandate .section-head p,.mpanel-head h3,.step h4{color:#0D1B2A!important;}
+  .mandate .section-head p b{color:#0D1B2A;}
+  .mpanel{border:1px solid #D8DEE4;background:#fff;}
+  .mpanel-head p,.step p,.step ul li{color:#33414F!important;}
+  .mtab{color:#33414F;border-color:#D8DEE4;}
+  .mtab .t{color:#0D1B2A;}
+  .mpanel[hidden]{display:block!important;}
+  .mandate-tabs{display:none!important;}
+  .site-footer{background:#fff;color:#5A6B7B;border-top:1px solid #D8DEE4;padding-top:18px;}
+  .footer-brand .brand-mark,.footer-col h4{color:#0D1B2A;}
+  .footer-oath{border-color:#D8DEE4;color:#33414F;}
+  .hero-badge{display:none!important;}
+  .hero-card-label{color:#5A6B7B!important;}
+  .hero-card-label .live{color:#A50C25!important;}
+  .hero-card-label .live i{box-shadow:none;}
+  .hero-card-foot{color:#5A6B7B!important;border-color:#D8DEE4!important;}
+  .hero-card{border-color:#D8DEE4!important;}
+  .print-masthead{display:flex!important;}
+}
+.print-only{display:none;}
+.print-masthead{align-items:center;justify-content:space-between;gap:16px;padding-bottom:10px;margin-bottom:16px;border-bottom:1px solid #D8DEE4;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.16em;color:#5A6B7B;text-transform:uppercase;}
+.print-masthead span:last-child{font-weight:500;letter-spacing:.06em;text-transform:none;color:#8794A1;}
+</style>
+</head>
+<body>
+
+<div class="print-only print-masthead" aria-hidden="true">
+  <span>Right is Right · 자유질서연구원 — Policy Brief</span>
+  <span>2026.11.23 · rightisright.org</span>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Right is Right 자유질서연구원 홈">
+      <svg class="brand-emblem" viewBox="0 0 44 44" role="img" aria-label="자유질서연구원 엠블럼">
+        <path d="M22 1.8 41 8.4v13.9c0 10.1-8 17.4-19 20.6C11 39.7 3 32.4 3 22.3V8.4L22 1.8Z" fill="#0D1B2A"/>
+        <path d="M22 1.8 41 8.4v13.9c0 10.1-8 17.4-19 20.6C11 39.7 3 32.4 3 22.3V8.4L22 1.8Z" fill="none" stroke="#B08D57" stroke-width="1.1"/>
+        <path d="M22 8.6v19.2" stroke="#C8102E" stroke-width="2.6" stroke-linecap="square"/>
+        <path d="M12.6 21.4h18.8" stroke="#F8F9FA" stroke-width="1.3" opacity=".85"/>
+        <path d="M15.4 31.2 22 24.6l6.6 6.6" fill="none" stroke="#B08D57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-mark">RIGHT <span>IS</span> RIGHT</span>
+        <span class="brand-sub">자유질서연구원</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#principles">핵심 원칙</a>
+      <a href="#briefs">이슈 브리프</a>
+      <a href="#policy">정부정책 워치</a>
+      <a href="#mandate">한국판 Mandate</a>
+      <a href="#support">후원·구독</a>
+    </nav>
+
+    <div class="header-cta">
+      <span class="tel">EST. 2026 · SEOUL</span>
+      <a class="btn btn-primary btn-sm" href="#support">후원하기</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+      <span></span>
+    </button>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge">
+          <b>Independent Conservative Think Tank</b>
+          <span class="dot"></span>
+          정부 지원금 0% · 민간 자립 연구소
+        </span>
+
+        <h1>
+          <span class="q">“</span>결과가 아니라<br />
+          <em>인센티브</em>를 고친다
+        </h1>
+
+        <p class="hero-sub">
+          개인의 자유와 법치, <strong>관치 없는 자유시장</strong>, 그리고 노력이 보상받는 구조.
+          Right is Right · 자유질서연구원은 2030·생활인과 함께 만드는
+          <strong>대한민국 국정 청사진</strong>을 발간합니다.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#policy">정부정책 워치 열기 <span class="arw">→</span></a>
+          <a class="btn btn-outline" href="#mandate">한국판 Mandate</a>
+        </div>
+
+        <dl class="hero-meta">
+          <div>
+            <dt>Government Funding</dt>
+            <dd>0<small>%</small></dd>
+          </div>
+          <div>
+            <dt>Issue Briefs</dt>
+            <dd>04<small>편 · 창간호</small></dd>
+          </div>
+          <div>
+            <dt>Policy Watch</dt>
+            <dd>06<small>건 · 5개 분야</small></dd>
+          </div>
+          <div>
+            <dt>Mandate for Korea</dt>
+            <dd>4<small>챕터 · 12과제</small></dd>
+          </div>
+        </dl>
+
+        <a class="hero-ticker" href="#policy">
+          <span class="tk">이번 호</span>
+          <span class="tm">노란봉투법 시행 · 10·15 부동산 대책 · AI 기본법 — 정책 6건 해부</span>
+          <span class="arw">→</span>
+        </a>
+      </div>
+
+      <div class="hero-aside">
+        <aside class="hero-card" aria-label="한국판 Mandate 요약">
+          <div class="hero-card-label">
+            <span>Mandate for Korea</span>
+            <span class="live"><i></i>창간호</span>
+          </div>
+          <h2>집권 첫날 바로 실행하는<br />4개 챕터, 12개 과제</h2>
+          <ol>
+            <li><span><b>개인과 법치</b>반PC·무죄추정·표현의 자유 패키지</span></li>
+            <li><span><b>노동과 기업가정신</b>직무·성과급 전환과 규모별 규제 폐지</span></li>
+            <li><span><b>작은 정부와 세대 재건</b>예산 카르텔 해체와 2030 자산 사다리</span></li>
+            <li><span><b>안보와 산업 주권</b>확장억제 제도화, 원전·AI 인프라</span></li>
+          </ol>
+          <div class="hero-card-foot">
+            <span>Heritage Foundation 방식의 정책 설계도</span>
+            <span>PDF</span>
+          </div>
+        </aside>
+
+        <div class="framework" aria-label="인센티브 프레임워크">
+          <div class="framework-head">
+            <b>Incentive Lens</b>
+            <span>인센티브 렌즈</span>
+          </div>
+          <div class="flow">
+            <div class="flow-node"><b>규칙</b><span>법·세금<br />보조금</span></div>
+            <div class="flow-arrow">›</div>
+            <div class="flow-node is-key"><b>유인</b><span>기대 수익<br />기대 비용</span></div>
+            <div class="flow-arrow">›</div>
+            <div class="flow-node"><b>행동</b><span>투자·고용<br />저축·이주</span></div>
+            <div class="flow-arrow">›</div>
+            <div class="flow-node"><b>결과</b><span>성장·임금<br />주거·복지</span></div>
+          </div>
+          <p class="framework-note">정책은 결과가 아니라 두 번째 칸을 바꾼다. 사람은 규칙이 아니라 유인에 반응한다.</p>
+        </div>
+
+        <div class="hero-stats" aria-label="2026 핵심 수치">
+          <div class="hero-stat">
+            <div class="k">2026 예산</div>
+            <div class="v">727.9<small>조</small></div>
+          </div>
+          <div class="hero-stat">
+            <div class="k">국가채무 / GDP</div>
+            <div class="v">51.6<small>%</small></div>
+          </div>
+          <div class="hero-stat">
+            <div class="k">연금 보험료</div>
+            <div class="v">13<small>% · 2033</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRINCIPLES ================= -->
+  <section class="section principles" id="principles">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">01 — Our Principles</span>
+          <h2>네 개의 원칙, 하나의 순서</h2>
+          <div class="section-head-rule">
+            <span>개인 → 시장 → 제도 → 국가</span>
+          </div>
+        </div>
+        <p>
+          좋은 정책은 구호가 아니라 <b>인센티브 설계</b>에서 나옵니다. 우리는 권리의 주체를 집단이 아닌
+          <b>개인</b>에 두고, 정부를 선수가 아닌 <b>심판</b>으로 되돌리며, 성장을 벌주는 규칙을
+          성장을 보상하는 규칙으로 바꿉니다.
+        </p>
+      </div>
+
+      <div class="principles-grid">
+        <article class="principle reveal">
+          <div class="principle-no">①</div>
+          <h3>개인의 자유와 법치</h3>
+          <span class="en">Individual Liberty</span>
+          <p>권리의 주체는 집단 정체성이 아니라 개인입니다. 선한 의도를 앞세운 검열과 피해자 중심주의를 배격하고, 무죄추정과 표현의 자유를 실질적 권리로 되돌립니다.</p>
+          <ul>
+            <li>반PC · 성인지 규범 정비</li>
+            <li>무죄추정 원칙의 입법화</li>
+            <li>사실적시 명예훼손 폐지</li>
+            <li>플랫폼 사전검열 금지</li>
+          </ul>
+        </article>
+
+        <article class="principle reveal">
+          <div class="principle-no">②</div>
+          <h3>관치 없는 자유시장</h3>
+          <span class="en">Free Market</span>
+          <p>정부가 선수로 뛰는 국가자본주의를 끝냅니다. 보조금과 인허가로 승자를 골라주는 대신, 규칙을 정하고 경쟁을 심판하는 역할로 물러섭니다.</p>
+          <ul>
+            <li>포지티브 → 네거티브 규제</li>
+            <li>규모별 차별규제 폐지</li>
+            <li>보조금·준조세 전수조사</li>
+            <li>서비스업 진입장벽 철폐</li>
+          </ul>
+        </article>
+
+        <article class="principle reveal">
+          <div class="principle-no">③</div>
+          <h3>인센티브 재설계</h3>
+          <span class="en">Incentive Design</span>
+          <p>성장을 벌주는 ‘피터팬 증후군’을 끝냅니다. 연공서열과 규제가 만든 무임승차를 걷어내고, 노력과 혁신이 실제 보상으로 이어지는 구조를 설계합니다.</p>
+          <ul>
+            <li>직무·성과급 전환</li>
+            <li>가업승계·재투자 세제</li>
+            <li>공공기관 보수 연동</li>
+            <li>실패 비용 완화·재창업</li>
+          </ul>
+        </article>
+
+        <article class="principle reveal">
+          <div class="principle-no">④</div>
+          <h3>해양자유진영 안보</h3>
+          <span class="en">Security Through Strength</span>
+          <p>억제력은 선언이 아니라 실력에서 나옵니다. 한미동맹을 제도로 굳히고, 원전·전력망·AI 데이터 인프라를 국가 전략 자산으로 확보합니다.</p>
+          <ul>
+            <li>한미 확장억제 제도화</li>
+            <li>해양 자유진영 연대</li>
+            <li>원전·전력망 주권</li>
+            <li>AI 컴퓨트·데이터 주권</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ISSUE BRIEFS ================= -->
+  <section class="section briefs" id="briefs">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">02 — Issue Briefs</span>
+          <h2>표결 전 3분, A4 2~3쪽</h2>
+          <div class="section-head-rule">
+            <span>핵심 3줄 요약 · 현황 진단 · 입법 제언</span>
+          </div>
+        </div>
+        <p>
+          헤리티지 재단의 원조 모델 그대로, <b>읽는 데 3분</b>이면 되는 정책 브리프입니다.
+          카드를 누르면 <b>3줄 요약 · 현황 진단 · 입법·정책 제언</b>이 한 화면에 열립니다.
+        </p>
+      </div>
+
+      <div class="brief-bar">
+        <div class="tabs" role="tablist" aria-label="이슈 브리프 카테고리">
+          <button class="tab" role="tab" aria-selected="true" data-filter="all">전체</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="law">법치·문화</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="labor">노동·규제</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="incentive">인센티브</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="politics">정치·세대</button>
+        </div>
+        <div class="brief-count" id="briefCount">창간호 <b>4</b>편 · 매주 수요일 갱신</div>
+      </div>
+
+      <div class="brief-grid" id="briefGrid">
+        <button class="brief-card reveal" data-cat="law" data-brief="b1">
+          <div class="brief-top">
+            <span class="brief-cat">법치·문화</span>
+            <span class="brief-issue">BRIEF 01</span>
+          </div>
+          <h3>‘선한 전체주의’가 된 PC주의와<br />표현의 자유 회복안</h3>
+          <p class="brief-sum">정체성 집단의 권리를 앞세운 규범이 개인의 양심과 발언을 사전에 검열하는 구조. 검열의 유인을 없애는 ‘권리 보장 3법’을 제안합니다.</p>
+          <div class="brief-foot">
+            <div class="brief-meta"><span>2026.11.19</span><span>3쪽</span><span>이선옥 논지</span></div>
+            <span class="brief-open">요약 열기 <span class="arw">→</span></span>
+          </div>
+        </button>
+
+        <button class="brief-card reveal" data-cat="labor" data-brief="b2">
+          <div class="brief-top">
+            <span class="brief-cat">노동·규제</span>
+            <span class="brief-issue">BRIEF 02</span>
+          </div>
+          <h3>해고는 중간, 파견은 OECD 4위<br />2030 일자리를 막는 ‘이중 규제’ 해체법</h3>
+          <p class="brief-sum">정규직 해고 규제는 38개국 중 16~17위(2.35/6)인데 파견 규제는 4위(4.34). 기간제·파견·근로시간 3중 규제가 신규 채용을 막는 구조를 숫자로 짚고, 전환 순서를 정리했습니다.</p>
+          <div class="brief-foot">
+            <div class="brief-meta"><span>2026.11.19</span><span>3쪽</span><span>이병태 논지</span></div>
+            <span class="brief-open">요약 열기 <span class="arw">→</span></span>
+          </div>
+        </button>
+
+        <button class="brief-card reveal" data-cat="incentive" data-brief="b3">
+          <div class="brief-top">
+            <span class="brief-cat">인센티브</span>
+            <span class="brief-issue">BRIEF 03</span>
+          </div>
+          <h3>성장을 벌주는 피터팬 증후군:<br />기업·공공 인센티브 재설계</h3>
+          <p class="brief-sum">커질수록 벌을 받는 규제·세제가 재투자 대신 현금 축적과 폐업을 부릅니다. 성장이 이익이 되는 보상 구조를 숫자로 설계합니다.</p>
+          <div class="brief-foot">
+            <div class="brief-meta"><span>2026.11.20</span><span>2쪽</span><span>자유질서연구원</span></div>
+            <span class="brief-open">요약 열기 <span class="arw">→</span></span>
+          </div>
+        </button>
+
+        <button class="brief-card reveal" data-cat="politics" data-brief="b4">
+          <div class="brief-top">
+            <span class="brief-cat">정치·세대</span>
+            <span class="brief-issue">BRIEF 04</span>
+          </div>
+          <h3>좌파 프레임을 깨는 신우파의 언어:<br />‘성 밖 사람들’을 위한 자산 사다리</h3>
+          <p class="brief-sum">돌봄·격차의 언어로 방어하지 않고, 자산 형성과 기회의 언어로 2030 생활인과 연대합니다. 386 도덕강박을 넘는 세대 계약.</p>
+          <div class="brief-foot">
+            <div class="brief-meta"><span>2026.11.20</span><span>3쪽</span><span>임건순 논지</span></div>
+            <span class="brief-open">요약 열기 <span class="arw">→</span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= POLICY WATCH ================= -->
+  <section class="section policy" id="policy">
+    <div class="wrap">
+      <div class="pw-masthead">
+        <div class="pw-mast-left">
+          <span class="eyebrow">03 — Policy Watch</span>
+          <div class="pw-title-row">
+            <h2>정부정책 워치</h2>
+            <span class="pw-en">Policy Watch</span>
+          </div>
+          <p class="pw-dek">
+            정부가 내놓은 법안과 정책을 <b>정부안 요지 → 우파 틀의 비판 → 해결책·대안</b> 3단으로 해부합니다.
+            명분이 아니라 조문과 숫자를 읽고, 규제가 만드는 <b>역인센티브</b>를 찾아 폐지·전환 조항과 대안 설계까지 제시합니다.
+          </p>
+        </div>
+        <div class="pw-mast-right">
+          <span class="pw-issue">Issue 01 · 2026.11.23</span>
+          <span class="pw-issue-meta">정책 6건 · 5개 분야 · 1차 출처 28건</span>
+          <button class="btn btn-dark btn-sm pw-print" type="button" id="printBtn">
+            <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4.5 5.5V2h7v3.5M4.5 11H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1.5M4.5 9h7v5h-7z"/></svg>
+            인쇄 · PDF로 저장
+          </button>
+        </div>
+      </div>
+
+      <div class="pw-toolbar">
+        <div class="pw-filters" role="tablist" aria-label="정책 분야 필터">
+          <button class="pw-chip" role="tab" aria-selected="true" data-pwfilter="all">전체 <span class="n">6</span></button>
+          <button class="pw-chip" role="tab" aria-selected="false" data-pwfilter="labor">노동·고용 <span class="n">2</span></button>
+          <button class="pw-chip" role="tab" aria-selected="false" data-pwfilter="tax">세제·기업 <span class="n">1</span></button>
+          <button class="pw-chip" role="tab" aria-selected="false" data-pwfilter="estate">부동산 <span class="n">1</span></button>
+          <button class="pw-chip" role="tab" aria-selected="false" data-pwfilter="fiscal">재정·연금 <span class="n">1</span></button>
+          <button class="pw-chip" role="tab" aria-selected="false" data-pwfilter="industry">산업·AI <span class="n">1</span></button>
+        </div>
+        <div class="pw-search">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="4.6"/><path d="m10.4 10.4 3.1 3.1"/></svg>
+          <input type="search" id="pwSearch" placeholder="정책·법안·키워드 검색" aria-label="정책 검색" autocomplete="off" />
+          <button class="pw-clear" type="button" id="pwClear" aria-label="검색어 지우기">×</button>
+        </div>
+      </div>
+
+      <div class="pw-bar">
+        <div class="pw-count" id="pwCount" aria-live="polite">전체 <b>6</b>건 · 시행 5건 · 국회 계류 1건</div>
+        <div class="pw-legend" aria-hidden="true"><span class="lg gov">정부안</span><span class="lg crit">비판</span><span class="lg fix">대안</span><span class="lg date">2026-11-23 기준 · 1차 자료 확인</span></div>
+      </div>
+
+      <div class="pw-grid" id="pwGrid">
+
+        <article class="pw-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-cat="labor" data-policy="p1" aria-label="P-01 노란봉투법 상세 분석 열기"
+          data-search="노란봉투법 노동조합법 2조 3조 원청 하청 사용자성 손해배상 책임비율 쟁의행위 파업 교섭 노동 고용 union">
+          <div class="pw-card-top">
+            <span class="pw-cat">노동·고용</span>
+            <span class="pw-id">P-01</span>
+            <span class="pw-status is-live">시행 중 · 2026.3.10</span>
+          </div>
+          <h3>노란봉투법 — 원청 교섭 의무와 손배 청구 제한, 비용은 누가 내는가</h3>
+          <div class="pw-stage is-gov">
+            <span class="lbl">정부안 요지</span>
+            <p>근로계약 상대가 아니어도 <b>실질적·구체적으로 지배·결정</b>하는 자를 사용자로 보고, 정리해고·구조조정까지 쟁의 대상에 넣었습니다. 쟁의 손해배상은 법원이 <b>6개 기준</b>으로 책임비율을 정하고 감면을 청구할 수 있게 했습니다.</p>
+          </div>
+          <div class="pw-stage is-crit">
+            <span class="lbl">우파의 비판</span>
+            <p>사용자 범위는 결국 행정 해석(‘구조적 통제’)에 맡겨져 예측 불가능하고, 손배 제한은 <b>불법 쟁의의 비용을 기업·국민에게 이전</b>합니다. 권리 확대에 대응하는 노조 책임 규범은 없습니다.</p>
+          </div>
+          <div class="pw-stage is-fix">
+            <span class="lbl">해결책 · 대안</span>
+            <p>‘구조적 통제’ 요건을 <b>법률에 열거</b>하고, 점거·폭력·설비손괴는 책임비율 제한에서 제외. 노조 회계공시와 쟁의 비밀투표를 함께 입법합니다.</p>
+          </div>
+          <div class="pw-foot">
+            <span class="pw-src"><i></i><span>근거 · 고용노동부 2026.3.9 · 법률 제21045호</span></span>
+            <span class="pw-open">상세 분석 <span class="arw">→</span></span>
+          </div>
+        </article>
+
+        <article class="pw-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-cat="labor" data-policy="p2" aria-label="P-02 메가특구 노동특례와 주 4.5일제 상세 분석 열기"
+          data-search="초광역특구법 메가특구특별법 주 52시간 예외 화이트칼라 선택적 근로시간 6개월 기간제 4년 파견 주4.5일 워라밸 최저임금 10320 노동 고용">
+          <div class="pw-card-top">
+            <span class="pw-cat">노동·고용</span>
+            <span class="pw-id">P-02</span>
+            <span class="pw-status is-pending">국회 계류 · 2026.10.20 발의</span>
+          </div>
+          <h3>‘메가특구’ 노동특례와 주 4.5일제 — 예외는 특구에, 비용은 전국에</h3>
+          <div class="pw-stage is-gov">
+            <span class="lbl">정부안 요지</span>
+            <p>특구 내 소득 상위 <b>3%</b> 관리자·R&amp;D에게 주 52시간 상한과 가산수당 예외를 열고, 선택적 근로시간 정산기간을 <b>1→6개월</b>, 기간제를 <b>2→4년</b>으로 늘립니다. 주 4.5일제는 중소기업 지원금으로, 최저임금은 <b>10,320원</b>(2.9%↑)으로 확정했습니다.</p>
+          </div>
+          <div class="pw-stage is-crit">
+            <span class="lbl">우파의 비판</span>
+            <p>규제 완화를 <b>특구 지정</b>에 가두면 규칙이 아니라 정부가 고르는 특권이 됩니다. 6개월 정산은 13주 69시간 근로를 가능하게 하고, 주 4.5일 지원금은 시간 단축 비용을 세금으로 사는 구조입니다.</p>
+          </div>
+          <div class="pw-stage is-fix">
+            <span class="lbl">해결책 · 대안</span>
+            <p>특례를 <b>전국·업종 단위 네거티브</b>로 전환하고 연속근로·야간 휴식만 법정 최소선으로. 주 4.5일 보조금은 근로시간저축계좌로, 최저임금은 생산성 연동과 청년 예외로.</p>
+          </div>
+          <div class="pw-foot">
+            <span class="pw-src"><i></i><span>근거 · 연합뉴스 2026.11.17 · 최저임금 고시 2025.8.5</span></span>
+            <span class="pw-open">상세 분석 <span class="arw">→</span></span>
+          </div>
+        </article>
+
+        <article class="pw-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-cat="tax" data-policy="p3" aria-label="P-03 2026년 세법 상세 분석 열기"
+          data-search="세법개정 법인세 인상 배당소득 분리과세 고배당 증권거래세 대주주 양도세 상속세 교육세 조세 세제 기업">
+          <div class="pw-card-top">
+            <span class="pw-cat">세제·기업</span>
+            <span class="pw-id">P-03</span>
+            <span class="pw-status is-live">시행 · 2026.1.1</span>
+          </div>
+          <h3>2026년 세법 — ‘원상복구’가 자본비용을 올린다</h3>
+          <div class="pw-stage is-gov">
+            <span class="lbl">정부안 요지</span>
+            <p>법인세를 전 구간 <b>1%p 인상</b>(10·20·22·25%)하고 금융·보험 교육세를 0.5→1.0%, 증권거래세를 0.15→<b>0.20%</b>로 올렸습니다. 고배당 배당소득은 14~30% <b>분리과세</b>를 2026~2028년 한시로 도입했습니다.</p>
+          </div>
+          <div class="pw-stage is-crit">
+            <span class="lbl">우파의 비판</span>
+            <p>법인세는 법인이 아니라 <b>투자·임금·소비자</b>가 나눠 부담합니다. 거래세 인상은 거래량을 줄이고, 3년 한시 분리과세는 3년 뒤 세율 인상 위험을 만들어 기업의 배당 결정을 미룹니다.</p>
+          </div>
+          <div class="pw-stage is-fix">
+            <span class="lbl">해결책 · 대안</span>
+            <p>200억 이하 구간 인상 철회, 배당 분리과세 <b>일몰 삭제·요건 단순화</b>, 거래세는 단계 폐지하고 양도차익 과세로 일원화. 상속세는 유산취득세 전환과 자녀공제 5억으로.</p>
+          </div>
+          <div class="pw-foot">
+            <span class="pw-src"><i></i><span>근거 · 서울신문 2025.12.2 · 법률 제21217·21223호</span></span>
+            <span class="pw-open">상세 분석 <span class="arw">→</span></span>
+          </div>
+        </article>
+
+        <article class="pw-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-cat="estate" data-policy="p4" aria-label="P-04 10·15 대책과 재초환 상세 분석 열기"
+          data-search="부동산 10·15 대책 LTV 40% 토지거래허가구역 투기과열지구 스트레스 DSR 재건축 초과이익환수 재초환 반포현대 은마 임대차 전세 주택">
+          <div class="pw-card-top">
+            <span class="pw-cat">부동산</span>
+            <span class="pw-id">P-04</span>
+            <span class="pw-status is-live">시행 중 · 2025.10.16</span>
+          </div>
+          <h3>10·15 대책과 재초환 — 수요는 조이는데 공급은 왜 안 늘리나</h3>
+          <div class="pw-stage is-gov">
+            <span class="lbl">정부안 요지</span>
+            <p>서울 25개구 전역과 경기 12곳을 규제지역·토허구역으로 묶고, LTV를 <b>70→40%</b>, 주담대 한도를 6·4·2억원으로 줄였습니다. 재초환은 초과이익 <b>8,000만원</b> 초과분의 10~50%를 부과합니다.</p>
+          </div>
+          <div class="pw-stage is-crit">
+            <span class="lbl">우파의 비판</span>
+            <p>가격은 수요와 공급이 함께 만듭니다. 수요만 조이고 <b>재초환·용적률·분양가 규제</b>로 공급을 막으면 거래는 얼고 가격은 버팁니다. 미실현 이익 과세는 착공을 늦춰 공급을 줄이는 자기모순입니다.</p>
+          </div>
+          <div class="pw-stage is-fix">
+            <span class="lbl">해결책 · 대안</span>
+            <p>재초환 폐지(계류 법안) 또는 10% 단일화, 규제는 다주택·법인으로 표적화. 용도·용적률 네거티브와 인허가 <b>1년 단축</b>으로 공급을 먼저 늘립니다.</p>
+          </div>
+          <div class="pw-foot">
+            <span class="pw-src"><i></i><span>근거 · 국토부·금융위 2025.10.15 · 매일경제 2026.11.20</span></span>
+            <span class="pw-open">상세 분석 <span class="arw">→</span></span>
+          </div>
+        </article>
+
+        <article class="pw-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-cat="fiscal" data-policy="p5" aria-label="P-05 2026 예산과 국민연금 상세 분석 열기"
+          data-search="2026 예산 국가채무 관리재정수지 국민연금 보험료율 13% 소득대체율 자동조정장치 청년미래적금 재정 연금 복지 보조금">
+          <div class="pw-card-top">
+            <span class="pw-cat">재정·연금</span>
+            <span class="pw-id">P-05</span>
+            <span class="pw-status is-live">시행 · 2026.1.1</span>
+          </div>
+          <h3>727.9조 예산과 13% 연금 — 오늘의 지출, 2040년의 청구서</h3>
+          <div class="pw-stage is-gov">
+            <span class="lbl">정부안 요지</span>
+            <p>2026년 총지출 <b>727.9조</b>(+8.1%), 관리재정수지 <b>-107.8조</b>(-3.9%), 국가채무 <b>1,413.8조</b>(GDP 51.6%). 연금은 보험료율 9→13%·소득대체율 43%로 개혁하고 청년미래적금에 6~12%를 매칭합니다.</p>
+          </div>
+          <div class="pw-stage is-crit">
+            <span class="lbl">우파의 비판</span>
+            <p>지출 증가율이 성장률을 앞서면 이자는 다음 세대의 가처분소득을 줄입니다. 연금은 <b>자동조정장치 없이</b> 더 내고 더 받는 모수개혁뿐이고, 청년 적금은 자산 형성의 병목(집값·세금·규제)을 건드리지 않습니다.</p>
+          </div>
+          <div class="pw-stage is-fix">
+            <span class="lbl">해결책 · 대안</span>
+            <p>지출 증가율 상한을 법에 넣는 <b>재정준칙</b>, 보조금 일몰제, 연금 자동조정장치·세대별 차등. 청년 지원은 적금 매칭보다 주거 공급과 ISA·연금 세제로.</p>
+          </div>
+          <div class="pw-foot">
+            <span class="pw-src"><i></i><span>근거 · 기재부·국회예산정책처 2025.12 · 복지부 2025.3.20</span></span>
+            <span class="pw-open">상세 분석 <span class="arw">→</span></span>
+          </div>
+        </article>
+
+        <article class="pw-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-cat="industry" data-policy="p6" aria-label="P-06 AI 기본법과 데이터센터 전력 상세 분석 열기"
+          data-search="AI 기본법 고영향 인공지능 규제 데이터센터 AIDC 전력 전기요금 원전 12차 전기본 전력감독원 산업">
+          <div class="pw-card-top">
+            <span class="pw-cat">산업·AI</span>
+            <span class="pw-id">P-06</span>
+            <span class="pw-status is-live">시행 · 2026.1.22</span>
+          </div>
+          <h3>AI 기본법과 데이터센터 전기 — 규제는 무겁게, 전기는 싸게</h3>
+          <div class="pw-stage is-gov">
+            <span class="lbl">정부안 요지</span>
+            <p>AI 기본법은 <b>고영향 AI 10개 열거 영역</b>에 위험관리·설명·인간감독·문서 5년 보관을 요구합니다. 전력은 2040년 AIDC 수요를 <b>11.9GW</b>로 보고, 지역별 산업용 요금을 최대 10% 인하하고 AIDC 전용 요금제를 설계 중입니다.</p>
+          </div>
+          <div class="pw-stage is-crit">
+            <span class="lbl">우파의 비판</span>
+            <p>의무의 핵심은 법률이 아니라 <b>대통령령·가이드라인</b>에 위임돼 예측이 어렵고, 준수비용은 작은 회사에 더 무겁습니다. 전기는 가격이 아니라 <b>특혜</b>로 배분돼 입지가 왜곡되고 한전 적자로 보전됩니다.</p>
+          </div>
+          <div class="pw-stage is-fix">
+            <span class="lbl">해결책 · 대안</span>
+            <p>고영향 범위를 법률에 축소 열거하고 나머지는 사후 책임·자율인증으로. 전력은 <b>AIDC 직접 PPA</b>와 도매가격·혼잡 신호, 송전망 민간투자와 원전 인허가 단축으로.</p>
+          </div>
+          <div class="pw-foot">
+            <span class="pw-src"><i></i><span>근거 · AI기본법 조문 · 연합뉴스 2026.10.6</span></span>
+            <span class="pw-open">상세 분석 <span class="arw">→</span></span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="pw-empty" id="pwEmpty">
+        <h4>조건에 맞는 정책이 없습니다</h4>
+        <p>다른 분야를 고르거나 검색어를 줄여 보세요. 예: 재초환, 주 52시간, 연금</p>
+        <button class="btn btn-dark btn-sm" type="button" id="pwReset">필터·검색 초기화</button>
+      </div>
+
+      <p class="pw-note">
+        <b>작성 원칙</b> — 모든 수치와 법안명은 부처 보도자료·법령정보센터·국회 의안정보시스템 등 1차 자료로 확인한 내용만 표기했습니다.
+        각 카드의 ‘상세 분석’에서 조문·수치·출처를 함께 볼 수 있습니다. 확인 시점은 2026년 11월 23일이며, 계류 법안의 심사 상황은 이후 달라질 수 있습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= MANDATE ================= -->
+  <section class="section mandate" id="mandate">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow on-dark">04 — Mandate for Korea</span>
+          <h2>집권 첫날, 무엇부터 바꿀 것인가</h2>
+          <div class="section-head-rule">
+            <span style="color:#93A7BC">현재 문제 → Day-1 과제 → 인센티브 변화</span>
+          </div>
+        </div>
+        <p>
+          미국 헤리티지 <b>Mandate for Leadership</b>처럼, 새 정부와 국회가 <b>집권·개원 첫날 바로 집어 들 수 있는</b>
+          설계도입니다. 모든 챕터는 ‘문제 – 첫 조치 – 그 결과 사람들이 어떻게 달라지는가’로 정리했습니다.
+        </p>
+      </div>
+
+      <div class="mandate-tabs" role="tablist" aria-label="한국판 Mandate 챕터">
+        <button class="mtab" role="tab" aria-selected="true" data-ch="ch1" aria-controls="p-ch1" id="t-ch1">
+          <span class="ch">CH. 1</span>
+          <span class="t">개인과 법치</span>
+        </button>
+        <button class="mtab" role="tab" aria-selected="false" data-ch="ch2" aria-controls="p-ch2" id="t-ch2">
+          <span class="ch">CH. 2</span>
+          <span class="t">노동과 기업가정신</span>
+        </button>
+        <button class="mtab" role="tab" aria-selected="false" data-ch="ch3" aria-controls="p-ch3" id="t-ch3">
+          <span class="ch">CH. 3</span>
+          <span class="t">작은 정부와 세대 재건</span>
+        </button>
+        <button class="mtab" role="tab" aria-selected="false" data-ch="ch4" aria-controls="p-ch4" id="t-ch4">
+          <span class="ch">CH. 4</span>
+          <span class="t">안보와 산업 주권</span>
+        </button>
+      </div>
+
+      <!-- Ch.1 -->
+      <div class="mpanel" id="p-ch1" role="tabpanel" aria-labelledby="t-ch1">
+        <div class="mpanel-head">
+          <div>
+            <h3>Ch.1 — 개인과 법치</h3>
+            <p>권리의 주체를 집단에서 개인으로 되돌립니다. 성인지 규범·사실적시 명예훼손·플랫폼 검열을 정비하고, 무죄추정과 표현의 자유를 하나의 패키지로 묶습니다.</p>
+          </div>
+          <span class="mpanel-tag">3 Tasks</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-no"><i>1</i>Problem</span>
+            <h4>현재 문제</h4>
+            <ul>
+              <li>성인지 감수성 규범이 수사·판결·교육의 <b>사전 위축</b>을 만든다</li>
+              <li>사실적시 명예훼손이 진실 공론을 형사처벌로 묶는다</li>
+              <li>플랫폼 자율규제·임시조치가 <b>사실상의 검열</b>로 작동한다</li>
+              <li>집단 정체성 기준의 우대·할당이 개인의 평등권을 침해한다</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>2</i>Day-1</span>
+            <h4>행정·입법 과제</h4>
+            <ul>
+              <li>법무부·여가부 정비 <b>TF 즉시 발족</b>, 관련 훈령·지침 전수조사</li>
+              <li>형법 제307조2(사실적시) 폐지 법안 제출</li>
+              <li>정보통신망법·언론중재법상 <b>사전검열·과잉 임시조치 금지</b></li>
+              <li>공직자·공인 명예훼손 특례, 수사준칙 개정</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>3</i>Outcome</span>
+            <h4>기대 인센티브 변화</h4>
+            <p>발언의 <b>자기검열 비용</b>이 내려가고, 언론·학계·시민의 공론이 복원됩니다. 법 적용의 기준이 집단이 아닌 <b>개인의 행위</b>로 돌아갑니다.</p>
+            <ul>
+              <li>진실을 말할 유인 회복</li>
+              <li>검열 요구의 정치적 이익 감소</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mpanel-foot">
+          <span>관련 브리프 — <b>BRIEF 01</b> ‘선한 전체주의’가 된 PC주의</span>
+          <span>법률 개정 5건 · 대통령 훈령 2건</span>
+        </div>
+      </div>
+
+      <!-- Ch.2 -->
+      <div class="mpanel" id="p-ch2" role="tabpanel" aria-labelledby="t-ch2" hidden>
+        <div class="mpanel-head">
+          <div>
+            <h3>Ch.2 — 노동과 기업가정신</h3>
+            <p>해고·파견·근로시간 3중 규제와 규모별 차별규제를 걷어내고, 임금을 연공이 아닌 직무와 성과에 연결합니다.</p>
+          </div>
+          <span class="mpanel-tag">3 Tasks</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-no"><i>1</i>Problem</span>
+            <h4>현재 문제</h4>
+            <ul>
+              <li>파견 규제 <b>OECD 4위(4.34)</b> — 업무 열거식 제한이 인력 조합을 막는다</li>
+              <li>기간제 2년 규제가 ‘2년 뒤 해고’를 기본값으로 만든다</li>
+              <li>5인 미만 사업장 차별규제가 소규모 사업의 성장을 벌한다</li>
+              <li>직무·성과급 미정착으로 청년 임금이 <b>연공</b>에 갇힌다</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>2</i>Day-1</span>
+            <h4>행정·입법 과제</h4>
+            <ul>
+              <li>근로기준법 개정: 해고 요건 <b>‘정당한 이유’ 판례 기준 명확화</b></li>
+              <li>파견 허용 업무 <b>네거티브 전환</b>, 근로시간 선택권 확대</li>
+              <li>직무급·성과급 전환 기업에 <b>세제·노무 컨설팅</b> 지원</li>
+              <li>의료·금융·AI <b>네거티브 규제 원칙</b> 도입, 샌드박스 상시화</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>3</i>Outcome</span>
+            <h4>기대 인센티브 변화</h4>
+            <p>채용의 <b>기대비용</b>이 낮아져 신규 고용과 투자가 돌아옵니다. 임금이 성과와 연결되면 청년의 <b>노력 수익률</b>이 올라갑니다.</p>
+            <ul>
+              <li>청년 신규 채용 회복</li>
+              <li>서비스업 생산성 상승</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mpanel-foot">
+          <span>관련 브리프 — <b>BRIEF 02</b> ‘이중 규제’ 해체법</span>
+          <button class="mp-link" type="button" data-open-policy="p2">정부정책 워치 <b>P-02</b> 메가특구 노동특례 →</button>
+        </div>
+      </div>
+
+      <!-- Ch.3 -->
+      <div class="mpanel" id="p-ch3" role="tabpanel" aria-labelledby="t-ch3" hidden>
+        <div class="mpanel-head">
+          <div>
+            <h3>Ch.3 — 작은 정부와 세대 재건</h3>
+            <p>386 지대와 세금 카르텔이 점유한 예산을 회수하고, 연금·재정준칙을 세대 간 계약으로 다시 씁니다.</p>
+          </div>
+          <span class="mpanel-tag">3 Tasks</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-no"><i>1</i>Problem</span>
+            <h4>현재 문제</h4>
+            <ul>
+              <li>보조금·준조세·이익단체 예산의 <b>정치적 고정화</b></li>
+              <li>국민연금 재정 불균형이 <b>2030 세대 부담</b>으로 전가된다</li>
+              <li>재정준칙 부재로 경기 대응이 아닌 <b>선심 지출</b>이 반복된다</li>
+              <li>주거·자산 형성 경로가 막혀 ‘성장해도 남는 게 없는’ 세대</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>2</i>Day-1</span>
+            <h4>행정·입법 과제</h4>
+            <ul>
+              <li><b>재정준칙 법제화</b> — 지출 증가율 상한과 예외 요건 명시</li>
+              <li>보조금·준조세 <b>전수조사</b> 및 일몰제 일괄 적용</li>
+              <li>연금 재정계산 공개와 <b>자동조정장치·세대별 차등</b> 추진</li>
+              <li>청년 자산형성계좌·ISA 확대, 주택공급 규제 네거티브</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>3</i>Outcome</span>
+            <h4>기대 인센티브 변화</h4>
+            <p>정부 지출의 <b>기본값</b>이 ‘증가’에서 ‘억제’로 바뀌고, 청년에게는 저축·투자·주거의 <b>자산 사다리</b>가 다시 놓입니다.</p>
+            <ul>
+              <li>세대 간 부담의 형평 회복</li>
+              <li>민간 투자 여력 확대</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mpanel-foot">
+          <span>관련 브리프 — <b>BRIEF 04</b> ‘성 밖 사람들’을 위한 자산 사다리</span>
+          <button class="mp-link" type="button" data-open-policy="p5">정부정책 워치 <b>P-05</b> 예산·연금 →</button>
+        </div>
+      </div>
+
+      <!-- Ch.4 -->
+      <div class="mpanel" id="p-ch4" role="tabpanel" aria-labelledby="t-ch4" hidden>
+        <div class="mpanel-head">
+          <div>
+            <h3>Ch.4 — 안보와 산업 주권</h3>
+            <p>억제력을 정치적 변동에서 떼어내 제도로 굳히고, 원전·전력망·AI 데이터 인프라를 산업 주권의 기반으로 세웁니다.</p>
+          </div>
+          <span class="mpanel-tag">3 Tasks</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-no"><i>1</i>Problem</span>
+            <h4>현재 문제</h4>
+            <ul>
+              <li>확장억제가 <b>정치 일정</b>에 따라 흔들린다</li>
+              <li>원전·전력망 인허가 병목이 <b>AI 인프라 투자</b>를 늦춘다</li>
+              <li>데이터·컴퓨트의 해외 의존이 산업 리스크로 남는다</li>
+              <li>해양 자유진영 연대가 선언에 그치고 제도화가 없다</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>2</i>Day-1</span>
+            <h4>행정·입법 과제</h4>
+            <ul>
+              <li>한미 확장억제 협의체 <b>연례 문서화</b>·제도화</li>
+              <li>원전 계속운전·수출 인허가 <b>간소화 특례</b></li>
+              <li>전력망·데이터센터 입지 <b>특례법</b> 제정</li>
+              <li>AI 컴퓨트·데이터 주권 전략, 공급망 동맹 확대</li>
+            </ul>
+          </div>
+          <div class="step">
+            <span class="step-no"><i>3</i>Outcome</span>
+            <h4>기대 인센티브 변화</h4>
+            <p>억제력의 <b>예측 가능성</b>이 높아져 안보 프리미엄이 내려가고, 에너지·AI 인프라에 <b>장기 민간 투자</b>가 붙습니다.</p>
+            <ul>
+              <li>산업 리스크 프리미엄 하락</li>
+              <li>전력·컴퓨트 자급률 상승</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mpanel-foot">
+          <span>관련 브리프 — <b>BRIEF 02·03</b> 규제와 인센티브</span>
+          <button class="mp-link" type="button" data-open-policy="p6">정부정책 워치 <b>P-06</b> AI·전력 →</button>
+        </div>
+      </div>
+
+      <p class="mandate-note">※ 챕터별 상세 법안 조문과 예산 소요는 창간호 PDF(2~3쪽 브리프 묶음)로 제공됩니다. 이 페이지는 1차 프로토타입입니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= SUPPORT ================= -->
+  <section class="section support" id="support">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">05 — Support &amp; Subscribe</span>
+          <h2>정부 돈 없이, 시민의 돈으로</h2>
+          <div class="section-head-rule">
+            <span>후원 티어 선택 · 주간 브리프 구독</span>
+          </div>
+        </div>
+        <p>
+          지원금이 없으면 <b>누구의 눈치도 볼 필요가 없습니다</b>. 후원금은 브리프 제작과
+          법안 초안 연구에만 쓰이며, 후원자는 <b>연구 내용에 관여하지 않습니다</b>.
+        </p>
+      </div>
+
+      <div class="support-grid">
+        <div class="tiers" id="tiers" role="group" aria-label="후원 티어 선택">
+          <button class="tier reveal" aria-pressed="false" data-tier="시민 펠로우" data-amount="10,000">
+            <span>
+              <span class="tier-name">시민 펠로우</span>
+              <span class="tier-desc">매주 브리프를 읽고, 이 나라의 규칙을 함께 고치는 최소 단위.</span>
+            </span>
+            <span class="tier-price">10,000<small>원 / 월</small></span>
+            <span class="tier-perks">
+              <span>주간 브리프 전체 열람</span>
+              <span>창간호 PDF</span>
+              <span>연 2회 회원 브리핑</span>
+            </span>
+            <span class="tier-select">
+              <span class="tier-check"><i></i>선택</span>
+              <span class="brief-open">월 1만 원 <span class="arw">→</span></span>
+            </span>
+          </button>
+
+          <button class="tier reveal" aria-pressed="true" data-tier="자유 파트너" data-amount="30,000">
+            <span>
+              <span class="tier-name">자유 파트너 <span class="pick">추천</span></span>
+              <span class="tier-desc">정책이 법안이 되는 과정을 가장 가까이에서 보는 후원.</span>
+            </span>
+            <span class="tier-price">30,000<small>원 / 월</small></span>
+            <span class="tier-perks">
+              <span>시민 펠로우 혜택 전체</span>
+              <span>월간 정책 세미나 초대</span>
+              <span>Mandate 챕터 우선 열람</span>
+              <span>발간 보고서 인쇄본</span>
+            </span>
+            <span class="tier-select">
+              <span class="tier-check"><i></i>선택</span>
+              <span class="brief-open">월 3만 원 <span class="arw">→</span></span>
+            </span>
+          </button>
+
+          <button class="tier reveal" aria-pressed="false" data-tier="창립 서포터" data-amount="100,000">
+            <span>
+              <span class="tier-name">창립 서포터</span>
+              <span class="tier-desc">창립 명단에 이름을 남기고 연구 방향을 지탱하는 후원.</span>
+            </span>
+            <span class="tier-price">100,000<small>원 / 월</small></span>
+            <span class="tier-perks">
+              <span>자유 파트너 혜택 전체</span>
+              <span>창립 명단 등재</span>
+              <span>연례 만찬·정책 라운드테이블</span>
+              <span>브리프 사전 공유</span>
+            </span>
+            <span class="tier-select">
+              <span class="tier-check"><i></i>선택</span>
+              <span class="brief-open">월 10만 원 <span class="arw">→</span></span>
+            </span>
+          </button>
+
+          <div class="amount-box">
+            <div class="k">선택한 후원</div>
+            <div class="v" id="amountValue">30,000<span>원 / 월</span></div>
+            <div class="m" id="amountMemo">자유 파트너 · 정부 지원금 0% 연구소의 독립 운영비로 사용됩니다.</div>
+            <button class="btn btn-dark" id="supportBtn" type="button">이 티어로 후원하기 <span class="arw">→</span></button>
+          </div>
+
+          <p class="principle-note">
+            <b>자립 원칙</b> — 연구소는 정부·정당·기업의 지정 기부를 받지 않습니다. 후원자는 연구 결론에
+            관여할 수 없으며, 모든 후원 내역은 연 1회 공개합니다.
+          </p>
+        </div>
+
+        <aside class="support-side">
+          <div class="join-card">
+            <h3>주간 브리프 구독</h3>
+            <p>매주 수요일, 3분이면 읽는 이슈 브리프 한 편과 Policy Watch 업데이트를 보내드립니다.</p>
+            <form id="subscribeForm" novalidate>
+              <div class="field">
+                <label for="email">이메일</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required />
+              </div>
+              <label class="field-check" for="consent">
+                <input type="checkbox" id="consent" name="consent" checked />
+                <span>브리프 수신과 개인정보(이메일) 수집·이용에 동의합니다. 언제든 해지할 수 있습니다.</span>
+              </label>
+              <button class="btn btn-primary" type="submit">구독 신청 <span class="arw">→</span></button>
+              <p class="join-note">이 페이지는 프로토타입입니다. 실제 전송·결제는 이루어지지 않으며, 입력값은 브라우저 밖으로 나가지 않습니다.</p>
+            </form>
+          </div>
+
+          <div class="join-card" style="background:#13294B;">
+            <h3>창립 멤버 모집</h3>
+            <p>브리프 집필·법안 검토·데이터 분석에 참여할 연구원과 자원봉사자를 찾습니다. 2030·생활인의 언어로 정책을 번역할 사람.</p>
+            <div class="field">
+              <label for="apply">지원 이메일</label>
+              <input type="text" id="apply" value="join@rightisright.org" readonly />
+            </div>
+            <p class="join-note">프로토타입 시안이므로 실제 수신되지 않는 예시 주소입니다.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-emblem" viewBox="0 0 44 44" role="img" aria-label="자유질서연구원 엠블럼">
+            <path d="M22 1.8 41 8.4v13.9c0 10.1-8 17.4-19 20.6C11 39.7 3 32.4 3 22.3V8.4L22 1.8Z" fill="#13294B"/>
+            <path d="M22 1.8 41 8.4v13.9c0 10.1-8 17.4-19 20.6C11 39.7 3 32.4 3 22.3V8.4L22 1.8Z" fill="none" stroke="#B08D57" stroke-width="1.1"/>
+            <path d="M22 8.6v19.2" stroke="#C8102E" stroke-width="2.6" stroke-linecap="square"/>
+            <path d="M12.6 21.4h18.8" stroke="#F8F9FA" stroke-width="1.3" opacity=".85"/>
+            <path d="M15.4 31.2 22 24.6l6.6 6.6" fill="none" stroke="#B08D57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-mark">RIGHT IS RIGHT</span>
+            <span class="brand-sub">자유질서연구원</span>
+          </span>
+        </div>
+        <p>결과가 아니라 인센티브를 고치는 독립 민간 싱크탱크. 개인의 자유와 법치, 관치 없는 자유시장, 그리고 다음 세대의 자산 사다리를 연구합니다.</p>
+        <div class="footer-oath">
+          <b>독립·비영리·자립 원칙</b><br />
+          정부 지원금 0%. 정당·기업의 지정 기부 없음. 연구 결론은 후원자와 무관하게 독립적으로 결정됩니다.
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Research</h4>
+        <ul>
+          <li><a href="#briefs">이슈 브리프</a></li>
+          <li><a href="#policy">정부정책 워치</a></li>
+          <li><a href="#mandate">한국판 Mandate</a></li>
+          <li><a href="#principles">핵심 원칙</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Institute</h4>
+        <ul>
+          <li><a href="#support">후원 안내</a></li>
+          <li><a href="#support">창립 멤버</a></li>
+          <li><a href="#support">주간 브리프</a></li>
+          <li><a href="#top">연구진·연락</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#support">join@rightisright.org</a></li>
+          <li><a href="#support">press@rightisright.org</a></li>
+          <li><a href="#top">서울 · 대한민국</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="legal">
+        <b>Right is Right · 자유질서연구원</b> — 독립·비영리 민간 연구기관 (설립 준비 중) · 대표 손준영<br />
+        본 사이트는 웹 프로토타입 시안입니다. Policy Watch에 인용된 법안·수치·기관명은 2026년 11월 23일 기준 1차 자료로 확인한 내용이며,
+        각 카드의 상세 분석에 출처를 표기했습니다. 계류 법안의 심사 결과는 이후 달라질 수 있습니다.
+        © 2026 Right is Right. All rights reserved.
+      </div>
+      <span class="demo-flag">Prototype · v2</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL ================= -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="document" id="modalBox">
+    <div class="modal-head">
+      <button class="modal-close" type="button" aria-label="닫기" data-close>×</button>
+      <div class="modal-kicker" id="modalKicker">Issue Brief</div>
+      <h3 id="modalTitle">제목</h3>
+      <div class="modal-meta" id="modalMeta"></div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ================= TOAST ================= -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="tk">Demo</span>
+  <div class="tm" id="toastMsg"></div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  /* ---------------- Issue brief data ---------------- */
+  var BRIEFS = {
+    b1: {
+      kicker: 'Issue Brief 01 · 법치·문화',
+      title: '‘선한 전체주의’가 된 PC주의와 표현의 자유 회복안',
+      meta: ['2026.11.19', 'A4 3쪽', '이선옥 논지 기반', '자유질서연구원'],
+      summary: [
+        '정체성 집단의 권리를 앞세운 PC 규범이 개인의 양심·발언을 사전에 검열하는 ‘선한 전체주의’로 작동하고 있다.',
+        '성인지 감수성 교육·사실적시 명예훼손·플랫폼 자율규제가 겹치며 자기검열 비용이 개인에게 전가된다.',
+        '처벌 조항을 늘리는 대신 검열의 유인을 없애는 ‘권리 보장 3법’으로 개인의 표현 자유를 복원한다.'
+      ],
+      diagnosis: [
+        '교육·수사·판결 단계에서 ‘감수성’ 기준이 사실 판단을 대체하며, 표현 자체가 위법 리스크가 되었다.',
+        '사실적시 명예훼손 조항은 진실인 정보도 형사처벌 대상으로 남겨, 공적 인물에 대한 검증 보도를 위축시킨다.',
+        '플랫폼의 자율규제·임시조치가 사전검열로 작동하지만, 삭제 기준과 이의절차는 공개되지 않는다.',
+        '집단 정체성 기준의 우대·할당은 개인 단위의 평등권과 충돌하며, 역차별 논쟁의 비용을 사회 전체가 치른다.'
+      ],
+      proposals: [
+        '<b>형법 제307조2 폐지</b> — 사실적시 명예훼손 처벌 조항을 삭제하고 민사 구제로 일원화.',
+        '<b>공직자·공인 명예훼손 특례</b> — 공적 활동에 대한 비판은 위법성 조각 사유를 폭넓게 인정.',
+        '<b>플랫폼 사전검열 금지법</b> — 임시조치 요건·기간·이의절차를 법률로 명시하고, 삭제 통계를 의무 공개.',
+        '<b>무죄추정 패키지</b> — 수사 단계 공표 제한, 구속 요건 엄격화, 증거 개시 확대를 하나의 법안으로 묶어 처리.',
+        '<b>성인지 교육 의무 재검토</b> — 초중등·공무원 교육의 강제 이수 요건을 사실·법률 중심으로 전환.'
+      ],
+      sources: [
+        { t: '형법 제307조 제2항(사실적시 명예훼손) 현행 조문', d: '국가법령정보센터' },
+        { t: '언론중재 및 피해구제 등에 관한 법률 — 임시조치 관련 조항', d: '국가법령정보센터' },
+        { t: '이선옥 — ‘선한 전체주의’ 비판 논지', d: '2026' }
+      ],
+      foot: '권리 보장 3법 · 형사특례 2건 · 훈령 3건'
+    },
+    b2: {
+      kicker: 'Issue Brief 02 · 노동·규제',
+      title: '해고는 중간, 파견은 OECD 4위 — 2030 일자리를 막는 ‘이중 규제’ 해체법',
+      meta: ['2026.11.19', 'A4 3쪽', '이병태 논지 기반', '자유질서연구원'],
+      summary: [
+        '정규직 해고 규제는 OECD 38개국 중 16~17위(2.35/6)로 중간 수준이지만, 파견 규제는 4위(4.34)로 최상위권이다.',
+        '기간제 사용기간 2년·파견 업무 열거·근로시간 경직이 겹쳐 기업은 채용 대신 계약과 자동화를 택한다.',
+        '보호 수준을 낮추는 대신 해고 비용의 예측 가능성을 높이고, 파견·기간제를 네거티브로 전환해 신규 채용을 되살린다.'
+      ],
+      diagnosis: [
+        '해고 요건이 판례에 맡겨져 기업은 소송 비용을 예측할 수 없고, 그 불확실성이 채용을 막는다.',
+        '파견 허용 업무가 열거식으로 제한돼(규제 4위), 신사업·서비스업에서 필요한 인력 조합을 만들 수 없다.',
+        '기간제 2년 규제는 ‘2년 뒤 해고’를 기본값으로 만든다. 2025년 8월 기간제 노동자는 534만 명(23.8%)이다.',
+        '규모별 차별규제는 5인·30인·300인 경계마다 ‘일부러 작게’ 운영하는 왜곡을 만든다.'
+      ],
+      proposals: [
+        '<b>해고 요건 명확화</b> — 근로기준법에 ‘정당한 이유’의 판단 기준(경영상·징계상)을 조문으로 규정.',
+        '<b>파견 네거티브 전환</b> — 금지 업무만 열거하고 나머지는 허용, 동일노동 보호는 유지.',
+        '<b>기간제 사용기간 2→4년</b> — 사용사유 제한 없이 기간만 규율하는 현행 구조를 유지하되, 무기계약 전환에 세제 인센티브.',
+        '<b>직무·성과급 전환 지원</b> — 전환 기업에 세액공제와 노무 컨설팅을 3년간 패키지 지원.',
+        '<b>규모별 차별규제 단계적 폐지</b> — 5인 미만 사업장 적용 예외를 5년 로드맵으로 정리.'
+      ],
+      sources: [
+        { t: 'OECD Employment Protection Legislation Database — 2025 EPL 지표', d: '2026.7', u: 'https://www.oecd.org/en/data/datasets/oecd-indicators-of-employment-protection.html' },
+        { t: 'OECD Employment Outlook 2026 — Recent trends in employment protection legislation', d: '2026.7.7', u: 'https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/component-10.html' },
+        { t: '한국노동사회연구소 — 2025년 OECD 고용 지표로 본 한국의 노동시장', d: '2026.7.27' }
+      ],
+      foot: '법률 개정 3건 · 하위법령 8건 · 5년 로드맵 1건'
+    },
+    b3: {
+      kicker: 'Issue Brief 03 · 인센티브',
+      title: '성장을 벌주는 피터팬 증후군: 기업·공공 인센티브 재설계',
+      meta: ['2026.11.20', 'A4 2쪽', '자유질서연구원 자체 연구', '정책설계팀'],
+      summary: [
+        '기업이 커질수록 규제·세제·승계 부담이 커지는 구조가 재투자 대신 현금 축적과 폐업을 합리적 선택으로 만든다.',
+        '공공기관·공무원 보수는 성과와 무관한 연공 구조로, 잘해도 더해지지 않고 못해도 줄지 않는다.',
+        '성과가 보상되는 규칙을 세우면 성장은 벌이 아니라 이익이 되고, 청년은 ‘안정’ 대신 ‘도전’을 계산하게 된다.'
+      ],
+      diagnosis: [
+        '가업승계·상속 부담이 기업의 장기 투자 결정을 왜곡하고, 승계를 포기한 기업은 매각·폐업으로 이탈한다.',
+        '성과급 상한·차등 제한이 우수 인력의 보상을 눌러, 핵심 인재가 대기업·해외로 빠져나간다.',
+        '공공기관 경영평가가 보수·예산과 느슨하게 연결돼 개선 유인이 약하고 방만 운영이 반복된다.',
+        '실패 시 회수·연대보증·신용 불이익이 커 재창업이 어렵고, 그 비용이 다시 ‘도전 회피’로 되돌아온다.'
+      ],
+      proposals: [
+        '<b>성과·직무급 로드맵</b> — 공공부문부터 5년 내 직무급 전환, 성과급 상한 단계적 폐지.',
+        '<b>가업승계·재투자 세제</b> — 승계 공제 요건을 고용·투자 실적과 연동하고, 재투자 유보금 과세를 이연.',
+        '<b>공공기관 보수 연동</b> — 경영평가 등급과 기관장·임직원 성과급을 직접 연결.',
+        '<b>규제 샌드박스 상시화</b> — 신사업 실증의 기본값을 ‘허용’으로 두고 사후 규제를 설계.',
+        '<b>재창업 안전망</b> — 실패 이력의 금융·입찰 불이익 기간을 단축하고 재창업 보증 한도를 확대.'
+      ],
+      sources: [
+        { t: '조세특례제한법 일부개정법률(법률 제21223호) — 가업승계·재투자 관련 조항', d: '2025.12.23' },
+        { t: '상속세 및 증여세법 — 가업상속공제(제18조의2) 현행 조문', d: '국가법령정보센터' },
+        { t: '「공공기관의 운영에 관한 법률」 — 경영평가·보수 관련 조항', d: '국가법령정보센터' }
+      ],
+      foot: '세제 3건 · 공공보수 지침 2건 · 금융규정 4건'
+    },
+    b4: {
+      kicker: 'Issue Brief 04 · 정치·세대',
+      title: '좌파 프레임을 깨는 신우파의 언어: ‘성 밖 사람들’을 위한 자산 사다리',
+      meta: ['2026.11.20', 'A4 3쪽', '임건순 논지 기반', '자유질서연구원'],
+      summary: [
+        '돌봄·격차·권리의 언어로 방어하는 한 보수는 늘 ‘반대하는 쪽’으로 남는다. 언어의 주도권을 되찾아야 한다.',
+        '386 도덕강박과 기득권 인질정치를 끝내고, 시장우파·상인우파의 언어로 ‘성 밖 사람들’과 연대한다.',
+        '감세·자산 형성·주거·연금을 하나의 ‘2030 세대 계약’으로 묶어, 성장의 이익이 청년에게 도달하게 한다.'
+      ],
+      diagnosis: [
+        '복지·격차 담론의 어휘를 상대가 독점한 결과, 보수는 감세를 말할 때마다 ‘부자 감세’로 번역된다.',
+        '386 세대의 도덕적 권위가 정책 의제를 점유해, 청년의 주거·자산 문제는 후순위로 밀린다.',
+        '노동시장·주거·연금 개혁이 각개 법안으로 흩어져, 청년에게는 ‘위험만 있는 개혁’으로 보인다.',
+        '생활인(자영업·소상공인·프리랜서)의 이해가 조직되지 않아, 규제 완화의 정치적 동력이 약하다.'
+      ],
+      proposals: [
+        '<b>청년 자산형성계좌</b> — 근로·저축 매칭과 ISA 확대를 결합해 첫 자산 형성 경로를 만든다.',
+        '<b>주택공급 네거티브</b> — 용도·밀도·임대 규제를 원칙 허용으로 전환하고, 공급 실적을 공개한다.',
+        '<b>연금 세대 계약</b> — 재정계산 전면 공개와 세대별 부담·급여 형평 원칙을 법에 명시.',
+        '<b>‘성 밖 사람들’ 정책 연합</b> — 소상공인·프리랜서·청년 단체와 공동 의제를 만드는 상설 협의체.',
+        '<b>언어 전략</b> — ‘감세’가 아니라 ‘내 몫을 남기는 규칙’, ‘규제 완화’가 아니라 ‘시작할 수 있는 나라’로 번역.'
+      ],
+      sources: [
+        { t: '국민연금법 일부개정법률 — 보험료율·소득대체율·지급보장', d: '2026.1.1 시행' },
+        { t: '2026년도 예산안 및 기금운용계획안 — 국회 확정', d: '2025.12.2' },
+        { t: '임건순 — 신우파·‘성 밖 사람들’ 논지', d: '2026' }
+      ],
+      foot: '법률 3건 · 조세특례 2건 · 상설 협의체 1건'
+    }
+  };
+
+  /* ---------------- Policy Watch data ---------------- */
+  var POLICIES = {
+    p1: {
+      no: 'P-01', cat: '노동·고용',
+      kicker: 'Policy Watch P-01 · 노동·고용',
+      title: '노란봉투법 — 원청 교섭 의무와 손배 청구 제한, 비용은 누가 내는가',
+      meta: ['2025.8.24 국회 통과', '2025.9.9 공포', '2026.3.10 시행', '법률 제21045호'],
+      gov: [
+        '<b>명분</b> — 원·하청 격차 해소와 간접고용 노동자의 교섭권 보장.',
+        '<b>사용자 정의</b> — 근로계약 당사자가 아니더라도 근로조건을 실질적·구체적으로 지배·결정할 수 있는 자를 사용자로 본다(제2조).',
+        '<b>쟁의 대상</b> — 근로조건 결정에 더해 ‘근로조건에 영향을 미치는 사업경영상 결정’과 명백한 단체협약 위반까지 포함한다(정리해고·구조조정 배치전환 등).',
+        '<b>손해배상</b> — 법원이 조합 내 지위·역할, 참여 경위·정도, 관여 정도, 임금 수준과 청구금액, 손해의 원인·성격, 공평 분담 등 6개 기준으로 책임비율을 정하고 감면 청구를 허용한다. 신원보증인은 면책.',
+        '<b>청구 제한</b> — 사용자는 노조 존립을 위태롭게 하거나 조합원 활동을 방해할 목적으로 손해배상청구권을 행사할 수 없고, 손해배상 책임을 면제할 수 있다.'
+      ],
+      crit: [
+        '<b>예측 불가능한 교섭 의무</b> — 사용자 범위의 핵심 기준(‘구조적 통제’)이 법률이 아니라 고용노동부 해석지침에 있다. 교섭 의무의 범위가 행정 해석과 사후 판례에 따라 달라지면 기업은 계약·투자 비용을 계산할 수 없다.',
+        '<b>불법 쟁의의 비용 이전</b> — 책임비율 제한과 감면은 점거·폭력·설비손괴 같은 불법행위의 비용을 기업과 소비자에게 옮긴다. 파업의 기대비용이 내려가면 과잉 쟁의의 유인이 커진다.',
+        '<b>책임 주체의 흐림</b> — 원청 교섭 의무가 확대되면 실제 임금·근로조건을 정하는 협력업체 사업주의 책임이 흐려지고, 교섭 비용은 하도급 단가로 되돌아온다.',
+        '<b>권리와 책임의 비대칭</b> — 권리는 넓혔지만 노조 회계 공시, 쟁의행위 비밀투표, 필수업무 유지 같은 책임 규범은 이번 개정에 없다.'
+      ],
+      chain: [
+        ['규칙', '쟁의 손배 위험 축소 + 원청 교섭 의무 확대'],
+        ['유인', '불법 쟁의의 기대비용 하락, 요구를 원청에 몰아넣을 유인'],
+        ['결과', '생산 차질·교섭 비용 증가 → 협력업체·청년 채용·소비자 가격으로 전가']
+      ],
+      fix: [
+        ['전환', '<b>사용자성</b> — ‘구조적 통제’ 요건(임금·근로시간·작업방식의 직접 결정 + 계약상 지배)을 법률에 열거하고 해석지침 의존을 끝낸다.'],
+        ['폐지', '<b>불법행위 예외</b> — 점거·폭력·설비손괴·업무방해는 책임비율 제한·감면 적용에서 제외한다.'],
+        ['신설', '<b>노조 책임 규범</b> — 회계 공시, 쟁의행위 조합원 비밀투표, 필수공익사업 직권중재 유지.'],
+        ['신설', '<b>교섭 비용 대칭</b> — 원청이 교섭 의무를 지는 경우 하도급 대금·교섭 비용 조정 근거를 함께 둔다.']
+      ],
+      cmp: [
+        ['사용자 범위', '실질적 지배·결정(해석지침 ‘구조적 통제’)', '법률에 요건 열거 + 계약상 지배 요건', '교섭 의무 예측 가능'],
+        ['손해배상', '6개 기준 책임비율·감면·면제', '점거·폭력·설비손괴는 제한 제외', '불법 쟁의 유인 차단'],
+        ['쟁의 대상', '사업경영상 결정·단협 위반 포함', '고용에 직접 영향을 주는 결정으로 한정', '경영권·노동권 경계 명확'],
+        ['노조 책임', '회계공시·투표 규정 없음', '회계공시·비밀투표 의무 신설', '권리·책임 균형']
+      ],
+      sources: [
+        { t: '고용노동부 보도자료 — 3월 10일, 개정 노동조합법 2·3조 시행', d: '2026.3.9', u: 'https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19047' },
+        { t: '노동조합 및 노동관계조정법 일부개정법률(법률 제21045호) 개정문', d: '2025.9.9', u: 'https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010102&lsId=000143' },
+        { t: '연합뉴스 — 노란봉투법 시행, 원청 책임 강화·손배 제한', d: '2026.3.7', u: 'https://www.yna.co.kr/view/AKR20260305126600530' },
+        { t: 'BBC 코리아 — 노란봉투법 국회 본회의 통과', d: '2025.8.24', u: 'https://www.bbc.com/korean/articles/cd7yw340v5qo' }
+      ],
+      mandate: ['ch2', 'Ch.2 노동과 기업가정신']
+    },
+
+    p2: {
+      no: 'P-02', cat: '노동·고용',
+      kicker: 'Policy Watch P-02 · 노동·고용',
+      title: '‘메가특구’ 노동특례와 주 4.5일제 — 예외는 특구에, 비용은 전국에',
+      meta: ['2026.10.20 법안 발의', '2026.11.17 사회적 대화 9차', '최저임금 10,320원', '국회 계류'],
+      gov: [
+        '<b>명분</b> — 첨단산업 경쟁력과 지역 균형발전, 일·생활 균형.',
+        '<b>초광역특구법(메가특구특별법)</b> — 특구 내 관리자·R&amp;D 종사자 중 근로소득 상위 3%에게 주 52시간 상한, 휴게·유급휴일, 연장·야간·휴일 가산수당 규정을 적용하지 않고 노사 서면 합의로 달리 정할 수 있게 한다.',
+        '<b>정산기간</b> — 선택적 근로시간제 정산기간을 현행 최대 1개월에서 6개월로 늘린다. 13주 69시간·13주 35시간 같은 운용이 가능해진다.',
+        '<b>기간제·파견</b> — 기간제 사용기간 2→4년, 파견 허용 업무 확대가 사회적 대화에서 검토 중이다.',
+        '<b>주 4.5일제</b> — 2030년 OECD 평균 노동시간 달성을 국정과제로 두고, 임금 삭감 없는 도입 중소기업에 ‘워라밸+4.5’ 재정 지원을 한다.',
+        '<b>최저임금</b> — 2026년 시간급 10,320원(2.9%↑), 월 2,156,880원. 5인 미만 근로기준법 전면 적용·포괄임금제 금지 법안은 상임위에 계류 중이다.'
+      ],
+      crit: [
+        '<b>특혜가 된 규제 완화</b> — 노동시간 규제 완화를 특구 지정에 묶으면 규칙은 보편 원칙이 아니라 정부가 고르는 특권이 된다. 특구 밖 기업은 같은 인력으로 경쟁할 수 없고, 기업은 입지 결정에서 정치적 배분을 계산한다.',
+        '<b>6개월 정산의 건강권</b> — 장시간 근로를 한 분기에 몰아넣을 수 있다. 예측 가능성과 건강권은 연속근로 상한·야간 11시간 휴식 같은 법정 최소선으로만 지켜진다.',
+        '<b>보조금이 만드는 격차</b> — 주 4.5일 지원금은 시간 단축 비용을 세금으로 사는 것이다. 규모와 인프라가 있는 기업이 먼저 혜택을 받아 노동시간 격차가 커지고, 지원이 끊기면 원상회귀한다.',
+        '<b>가격규제로서 최저임금</b> — 생산성 증가와 무관한 2.9% 인상은 저숙련·청년의 진입 문턱을 높인다. 자동화·무인화가 먼저 오는 자리는 소규모 서비스업이다.'
+      ],
+      chain: [
+        ['규칙', '특구 지정 + 보조금 + 최저임금 인상'],
+        ['유인', '입지·지원금이 수익을 좌우, 시간 단축 비용은 세금으로'],
+        ['결과', '로비·특혜 경쟁, 특구 밖 비용 증가 → 규제 개혁이 ‘선별 배분’으로']
+      ],
+      fix: [
+        ['전환', '<b>노동시간 특례</b> — 특구가 아니라 전국·업종 단위 네거티브로. 고소득 전문직 예외는 법률에 정의(임금 하한·근로자 동의·건강권 최소선).'],
+        ['유지', '<b>정산기간</b> — 6개월은 전면 허용하되, 최장 연속근로 상한과 야간 11시간 휴식은 법정 최소선으로 못 박는다.'],
+        ['전환', '<b>기간제·파견</b> — 4년·네거티브를 특구 한정이 아니라 전국에 적용하고 동일노동 보호는 유지.'],
+        ['폐지', '<b>주 4.5일 보조금</b> — 폐지하고 근로시간저축계좌·유연근무 세제 지원으로 기업이 선택하게 한다.'],
+        ['전환', '<b>최저임금</b> — 물가·생산성 연동 규칙과 청년·지역 예외. 소득 보전은 최저임금이 아니라 EITC로.']
+      ],
+      cmp: [
+        ['적용 범위', '특구 내 소득 상위 3%', '전국·업종 단위 + 계약 자유', '규제 형평·투자 예측'],
+        ['정산기간', '1→6개월(특구)', '6개월 전국 + 연속근로·야간 휴식 최소선', '유연성과 건강권 동시'],
+        ['기간제·파견', '2→4년·파견 확대(특구)', '네거티브 전국 적용 + 동일노동', '이중노동시장 축소'],
+        ['주 4.5일', '중소기업 재정 지원', '보조금 폐지·근로시간저축', '재정 부담↓ 격차↓'],
+        ['최저임금', '10,320원(2.9%)', '생산성 연동 + 청년 예외', '청년 진입 회복']
+      ],
+      sources: [
+        { t: '연합뉴스 — 노사정, 초광역특구 주 52시간 예외 놓고 줄다리기', d: '2026.11.17', u: 'https://www.yna.co.kr/view/AKR20261117135500530' },
+        { t: '아시아경제 — 與 초광역특구법 발의, 노동특례 쟁점', d: '2026.10.20', u: 'https://www.asiae.co.kr/article/2026102010361267145' },
+        { t: '파이낸셜뉴스 — 노동장관 “주4.5일제, 반드시 가야 할 길”', d: '2026.10.27', u: 'https://www.fnnews.com/news/202610271648138605' },
+        { t: '고용노동부 — 2026년 적용 최저임금 고시(10,320원)', d: '2025.8.5', u: 'https://www.moel.go.kr/common/downloadFile.do?bbs_id=19&bbs_seq=20250800121&file_ext=pdf&file_seq=20250800196' },
+        { t: '시사저널 — 주 4.5일 내걸고 52시간 예외, 메가특구에 꼬인 노동개혁', d: '2026.10.27', u: 'https://www.sisajournal.com/news/articleView.html?idxno=391863' }
+      ],
+      mandate: ['ch2', 'Ch.2 노동과 기업가정신']
+    },
+
+    p3: {
+      no: 'P-03', cat: '세제·기업',
+      kicker: 'Policy Watch P-03 · 세제·기업',
+      title: '2026년 세법 — ‘원상복구’가 자본비용을 올린다',
+      meta: ['2025.12.2 국회 통과', '2026.1.1 시행', '증권거래세 2026.1.2 결제분', '법률 제21217·21223호'],
+      gov: [
+        '<b>명분</b> — 응능부담 원칙에 따른 세부담 정상화와 기업소득의 주주 환류.',
+        '<b>법인세</b> — 모든 과세표준 구간 1%p 인상. 2억 이하 10%, 200억 이하 20%, 3,000억 이하 22%, 3,000억 초과 25%.',
+        '<b>교육세</b> — 수익 1조원 이상 금융·보험업 0.5→1.0%.',
+        '<b>증권거래세</b> — 코스피·코스닥·K-OTC 0.15→0.20%. 2026년 1월 2일 결제분부터 적용(2025.12.29 매도체결분).',
+        '<b>대주주 기준</b> — 양도세 대주주 기준을 50억→10억으로 낮추려 했으나 여당 반발로 2026년에는 50억 기준이 유지됐다. 이에 따라 국세는 정부안보다 120억원 적게 걷힌다.',
+        '<b>배당 분리과세</b> — 고배당기업 배당소득을 2,000만원 이하 14%, 3억 이하 20%, 50억 이하 25%, 50억 초과 30%로 분리과세. 2026~2028년 3년 한시, 요건은 배당성향 40% 이상 또는 25% 이상이면서 배당금 10% 이상 증가.',
+        '<b>상속세</b> — 최고세율 50%·자녀공제 1인당 5,000만원이 그대로다. 2024년 12월 10일 본회의에서 개편안(최고 40%·자녀 5억)이 부결됐고, 2025년 정부가 내놓은 유산취득세 전환안은 2026년 세법에 반영되지 않았다.'
+      ],
+      crit: [
+        '<b>법인세의 귀착</b> — 법인세는 법인이 아니라 투자·임금·소비자가 나눠 부담한다. 세후 수익률이 낮아지면 회수기간이 긴 신규 투자부터 잘린다.',
+        '<b>거래세와 유동성</b> — 거래세 인상은 거래량을 줄이고 보유 편향을 만든다. ‘단타 억제’는 거래에 세금을 매겨 달성할 정책 목표가 아니다.',
+        '<b>스스로 만든 불확실성</b> — 배당 분리과세는 방향이 옳지만 3년 한시·복잡한 요건·50억 초과 구간 신설로 불확실성을 키웠다. 3년 뒤 세율이 오를 수 있다면 기업은 지금 배당을 늘리지 않는다.',
+        '<b>25년 된 상속세 설계</b> — 승계를 포기한 기업은 매각·폐업으로 이탈하고, 사전 증여 계획이 세무 전략에 종속된다.'
+      ],
+      chain: [
+        ['규칙', '법인세·거래세 인상, 분리과세 3년 한시'],
+        ['유인', '투자·거래의 세후 수익률 하락, 정책 불확실성'],
+        ['결과', '신규 투자·상장·거래 축소 → 세수는 예상보다 덜 걷히고 성장은 둔화']
+      ],
+      fix: [
+        ['폐지', '<b>법인세</b> — 인상을 철회하고, 최소한 200억 이하 구간은 9%로 되돌려 중소·중견 투자 여력을 살린다.'],
+        ['전환', '<b>배당 분리과세</b> — 일몰을 삭제하고 요건을 단순화(배당성향 25% 단일 기준). 50억 초과 30%는 유지.'],
+        ['폐지', '<b>증권거래세</b> — 단계적으로 폐지하고 양도차익 과세로 일원화. 거래에는 벌, 이익에는 세금.'],
+        ['전환', '<b>상속세</b> — 유산취득세 전환 + 자녀공제 5억 + 최고세율 40% + 가업승계 공제 확대(고용·투자 연동).'],
+        ['신설', '<b>세율 예고제</b> — 주요 세율은 5년 예고, 변경 시 사전 예고를 법률에 명시.']
+      ],
+      cmp: [
+        ['법인세', '+1%p(10·20·22·25%)', '200억 이하 9% 유지, 인상 철회', '투자 회복'],
+        ['배당 분리과세', '14~30%, 3년 한시', '상시화·요건 단순화', '배당·환류 예측'],
+        ['거래세', '0.15→0.20%', '단계 폐지 + 양도차익 과세', '거래·유동성'],
+        ['상속세', '50%·자녀 5천만원', '유산취득세, 자녀 5억, 40%', '승계·투자']
+      ],
+      sources: [
+        { t: '서울신문 — 내년부터 법인세 전 구간 1%p 인상, 예산부수법안 통과', d: '2025.12.2', u: 'https://www.seoul.co.kr/news/politics/2025/12/02/20251202500309' },
+        { t: '조세특례제한법 일부개정법률(법률 제21223호) — 고배당기업 배당소득 분리과세', d: '2025.12.23', u: 'https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=280409' },
+        { t: '법인세법 일부개정법률(법률 제21217호) — 세율 조정', d: '2025.12.23', u: 'https://law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001563' },
+        { t: '연합뉴스 — 대주주 양도세 기준 50억→10억, 거래세율 0.15→0.20%', d: '2025.7.31', u: 'https://www.yna.co.kr/view/AKR20250731099100002' },
+        { t: '한국투자증권 — 상장주식 증권거래세율 인상 안내(2026.1.2 결제분)', d: '2025.12.26', u: 'https://securities.koreainvestment.com/main/customer/notice/Notice.jsp?cmd=TF04ga000002&num=45935' }
+      ],
+      mandate: ['ch3', 'Ch.3 작은 정부와 세대 재건']
+    },
+
+    p4: {
+      no: 'P-04', cat: '부동산',
+      kicker: 'Policy Watch P-04 · 부동산',
+      title: '10·15 대책과 재초환 — 수요는 조이는데 공급은 왜 안 늘리나',
+      meta: ['2025.10.15 발표 · 10.16 시행', '서울 25개구 + 경기 12곳', '재초환 부과 2026.12.30 예정', '폐지·완화 법안 4건 계류'],
+      gov: [
+        '<b>명분</b> — 주택시장 조기 안정과 실수요자 보호, 부동산 투자이익 환수.',
+        '<b>규제지역</b> — 조정대상지역·투기과열지구를 서울 25개구 전역과 경기 12개 지역(과천·광명·성남 분당·수정·중원·수원 영통·장안·팔달·안양 동안·용인 수지·의왕·하남)으로 확대했다. 토지거래허가구역도 아파트로 확대.',
+        '<b>대출</b> — 규제지역 LTV 70→40%(생애최초 70% 유지), 주담대 한도 15억 이하 6억·15~25억 4억·25억 초과 2억, 스트레스 금리 1.5→3.0%. 유주택자 전세대출 이자분은 DSR에 반영(10월 말).',
+        '<b>건전성</b> — 은행권 주담대 위험가중치 하한 15→20% 조치를 2026년 4월에서 1월로 조기 시행.',
+        '<b>재초환</b> — 조합원 1인당 평균 초과이익 8,000만원 초과 시 10~50% 부과. 반포현대 179억원(1인당 2.24억원), 은마 2조 44억원(1인당 4.63억원) 예정액이 통지됐다.'
+      ],
+      crit: [
+        '<b>한쪽만 조이는 정책</b> — 가격은 수요와 공급이 함께 만든다. LTV·토허구역으로 수요를 줄이면서 재초환·용적률·분양가 규제로 공급을 막으면 거래는 얼고 가격은 버틴다.',
+        '<b>미실현 이익 과세</b> — 재초환은 아직 팔지 않은 이익에 과세한다. 부담금이 사업성을 악화시키면 착공이 늦어지고, 공급 감소가 다시 가격을 밀어올리는 자기모순이다.',
+        '<b>거래비용의 전가</b> — 토허구역은 실수요자의 이사·직장 이동 비용을 높이고, 자금조달계획서·입주계획 신고로 거래비용을 민간에 옮긴다.',
+        '<b>전세의 월세화</b> — 1주택자 전세대출 DSR 반영은 임차인의 보증금 조달 비용을 높여 전세→월세 전환을 앞당긴다. 결국 청년 주거비가 오른다.'
+      ],
+      chain: [
+        ['규칙', '수요 억제 + 공급 규제 유지'],
+        ['유인', '착공·이주 지연, 거래비용 증가'],
+        ['결과', '공급·전세 매물 감소 → 가격·전세금 상승, 청년 주거비 부담']
+      ],
+      fix: [
+        ['폐지', '<b>재초환</b> — 폐지(고동진·김은혜 의원 폐지안) 또는 부과율 10% 단일화와 장기보유 1주택자 전면 감면.'],
+        ['전환', '<b>토허구역</b> — 다주택·법인 등 투기 수요에만 표적 적용하고 실수요 예외는 자동 승인.'],
+        ['폐지', '<b>공급 규제</b> — 용도·용적률·층수 네거티브, 안전진단·분양가상한제 폐지, 착공 절차 1년 단축.'],
+        ['폐지', '<b>임대차 2법</b> — 계약갱신청구권·전월세상한제를 폐지하거나 4년+시장가 갱신으로 전환.'],
+        ['유지', '<b>DSR</b> — 거시건전성 규제는 유지하되 LTV는 담보가치 기준으로 단순화.']
+      ],
+      cmp: [
+        ['수요 규제', 'LTV 40%·토허 전역', '다주택·법인 표적 + 실수요 예외', '거래 정상화'],
+        ['공급', '재초환 10~50%', '폐지 또는 10% 단일', '착공·공급 확대'],
+        ['인허가', '안전진단·분양가·용적률', '네거티브 + 절차 1년 단축', '공급 속도'],
+        ['임대', '계약갱신·상한제', '폐지·시장가 갱신', '전세 공급']
+      ],
+      sources: [
+        { t: '금융위원회 — 「10.15 주택시장 안정화 대책」 관련 FAQ', d: '2025.10.17', u: 'https://www.fsc.go.kr/po020201/85466' },
+        { t: '매일경제 — 재초환 폐지·완화 법안 국회서 잇따라', d: '2026.11.20', u: 'https://www.mk.co.kr/news/realestate/12214428' },
+        { t: '머니투데이 — 재초환 폐지·완화론에 선 그은 국토부', d: '2026.11.17', u: 'https://www.mt.co.kr/estate/2026/11/17/2026111611081255090' },
+        { t: '연합뉴스 — 국토장관 “재초환, 집값 안정 효과 있지만 재산권 침해도”', d: '2026.11.12', u: 'https://www.yna.co.kr/view/AKR20261112091251003' },
+        { t: '경향신문 — 10·15 부동산 대책 주요 내용', d: '2025.10.15', u: 'https://www.khan.co.kr/article/202510152145015' }
+      ],
+      mandate: ['ch3', 'Ch.3 작은 정부와 세대 재건']
+    },
+
+    p5: {
+      no: 'P-05', cat: '재정·연금',
+      kicker: 'Policy Watch P-05 · 재정·연금',
+      title: '727.9조 예산과 13% 연금 — 오늘의 지출, 2040년의 청구서',
+      meta: ['예산 확정 2025.12.2', '연금법 시행 2026.1.1', '청년미래적금 1차 2026.6.22', '국가채무 1,413.8조'],
+      gov: [
+        '<b>명분</b> — 민생·미래성장 투자 확대와 노후소득 보장 강화.',
+        '<b>2026년 예산</b> — 총지출 727.9조원(전년 대비 +8.1%), 총수입 675.2조원, 관리재정수지 -107.8조원(GDP -3.9%), 국가채무 1,413.8조원(GDP 51.6%).',
+        '<b>국민연금</b> — 보험료율 9→13%(2026년 9.5%부터 매년 0.5%p, 2033년 13%), 소득대체율 43%, 지급보장 명문화. 기금 소진 전망은 2056→2071년(수익률 5.5% 가정).',
+        '<b>미완의 구조개혁</b> — 자동조정장치·세대별 보험료 차등은 국정과제에서 빠져 국회 연금특위로 이관됐다.',
+        '<b>청년미래적금</b> — 만 19~34세, 월 최대 50만원×3년, 정부 기여금 6%(우대 12%), 이자소득 비과세. 2027년 예산안은 대상 확대와 우대 15%(지방 중소기업 25%)를 제안했다.'
+      ],
+      crit: [
+        '<b>성장률을 앞서는 지출</b> — 총지출 증가율 8.1%는 명목성장률을 웃도는 확장재정이다. 관리재정수지 -3.9%는 재정준칙이 있었다면 위반 수준이고, 이자비용은 다음 세대의 가처분소득을 줄인다.',
+        '<b>낙관 시나리오</b> — 연금은 더 내고 더 받는 모수개혁만 했다. 인구구조를 반영하는 자동조정장치가 빠진 2071년 전망은 수익률 5.5% 가정에 기댄다.',
+        '<b>저축 보조금의 한계</b> — 청년미래적금은 저축에 보조금을 붙이는 정책이다. 자산 형성의 병목이 저축 의지가 아니라 집값·세금·규제라면 3년 1,800만원 적립보다 주거 공급·규제 완화의 수익률이 높다.',
+        '<b>현금성 지원</b> — 지역화폐·지자체 매칭·보조금은 사용처를 정치적으로 정하고 일회성 소비로 흐르기 쉽다.'
+      ],
+      chain: [
+        ['규칙', '지출 증가율 > 성장률, 연금 구조개혁 지연'],
+        ['유인', '미래 세금·이자 부담, 저축·투자 수익률 저하'],
+        ['결과', '민간 투자·저축 위축 → 성장률 하락이 재정을 다시 악화']
+      ],
+      fix: [
+        ['신설', '<b>재정준칙</b> — 지출 증가율 상한(명목 GDP 증가율), 예외는 국회 2/3 동의로 법제화.'],
+        ['폐지', '<b>보조금 일몰제</b> — 보조금·준조세 일괄 일몰, 지자체 매칭사업 원점 재검토.'],
+        ['전환', '<b>연금 구조개혁</b> — 자동조정장치 + 세대별 보험료 차등 + 기초·퇴직·개인연금 연계, 재정계산 3년 주기 공개.'],
+        ['전환', '<b>청년 지원</b> — 적금 매칭에서 주거 공급·ISA·연금저축 세제로 무게 이동.'],
+        ['신설', '<b>세대 회계</b> — 주요 법안에 세대별 순부담 추계 첨부 의무화.']
+      ],
+      cmp: [
+        ['지출', '+8.1%, 적자 -3.9%', '재정준칙·지출 상한', '이자·세부담↓'],
+        ['연금', '13%/43%, 자동조정 없음', '자동조정 + 세대별 차등', '재정 신뢰'],
+        ['청년 자산', '적금 6~12% 매칭', '주거·규제 개혁 + ISA', '실질 수익률'],
+        ['현금성 지원', '보조금·지역화폐', '일몰제·성과평가', '재정 누수↓']
+      ],
+      sources: [
+        { t: '국회예산정책처 — 2026년도 예산안에 대한 국회 심의결과', d: '2025.12.5', u: 'https://www.nabo.go.kr/board/file/down.do?fid=33318970' },
+        { t: '뉴스핌 — 2026 예산 국회 통과, 국가채무비율 51.6%', d: '2025.12.3', u: 'https://www.newspim.com/news/view/20251203000008' },
+        { t: '보건복지부 — 보험료율 13%·소득대체율 43% 연금개혁법안 국회 본회의 통과', d: '2025.3.20', u: 'https://mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000028582&fileSn=2' },
+        { t: '금융위원회 — 청년미래적금 2차 가입 신청 안내', d: '2026.9.16', u: 'https://fsc.go.kr/po010101/87726' }
+      ],
+      mandate: ['ch3', 'Ch.3 작은 정부와 세대 재건']
+    },
+
+    p6: {
+      no: 'P-06', cat: '산업·AI',
+      kicker: 'Policy Watch P-06 · 산업·AI',
+      title: 'AI 기본법과 데이터센터 전기 — 규제는 무겁게, 전기는 싸게',
+      meta: ['AI기본법 시행 2026.1.22', '12차 전기본 2026.12 초안', 'AIDC 2040년 11.9GW', '지역별 산업용 요금 -10% 추진'],
+      gov: [
+        '<b>명분</b> — AI 신뢰 기반 조성과 국가 전력 인프라의 안정적 확충.',
+        '<b>고영향 AI</b> — 에너지 공급, 먹는물 생산, 보건의료, 의료기기, 원자력시설, 생체인식 수사, 채용·대출심사, 교통수단 운행, 공공서비스 의사결정, 교육평가 등 10개 영역을 열거하고, 그 밖의 영역은 대통령령으로 정한다.',
+        '<b>사업자 의무</b> — 위험관리방안, 설명 방안, 이용자 보호, 사람의 관리·감독, 확인문서 5년 보관·게시. 영향평가는 노력 의무, 국내대리인 지정, 과태료 3,000만원. 시행 후 최소 1년 이상 계도.',
+        '<b>전력 수요</b> — 12차 전기본에서 2040년 최대수요를 158.4~165.0GW로 전망(4월보다 +26.6~26.8GW). AIDC 수요는 4개월 만에 4.0→11.9GW로 상향됐다.',
+        '<b>공급</b> — 3대 메가프로젝트로 30GW 추가 수요(대형원전 21기 규모). 신규 원전·LNG를 검토하고 전력감독원을 2027년 상반기 신설한다.',
+        '<b>요금</b> — 비수도권 산업용 전기요금을 최대 10% 인하(산업계 연 2.8조원 경감)하고, AIDC 전용 요금제를 설계 중이다.'
+      ],
+      crit: [
+        '<b>위임입법의 불확실성</b> — 의무의 핵심이 법률이 아니라 대통령령·가이드라인에 있다. ‘고영향’ 해당 여부를 사업자가 판단하고 정부 확인을 받는 구조는 출시 전 예측 가능성을 낮춘다.',
+        '<b>중복 규제</b> — 고영향 10개 열거 영역은 개인정보보호법·차별금지법이 이미 규율하는 채용·대출심사와 겹친다. 중복 규제의 준수비용은 작은 회사에 상대적으로 무겁다.',
+        '<b>특혜로 배분되는 전력</b> — 지역별 요금 인하는 기업의 입지 결정을 왜곡하고 한전 적자(국민 부담)로 보전된다. AIDC 전용 요금제는 계약 조건에 따라 가격이 달라져 협상 여지를 남긴다.',
+        '<b>과대 추정된 수요</b> — 전력계통영향평가를 통과한 데이터센터 96건 중 전기를 받는 곳은 4곳뿐이다. 아직 수전하지 않은 신청에 기댄 30GW 전망은 발전·송전 과잉투자로 이어질 수 있다.'
+      ],
+      chain: [
+        ['규칙', '사전 검토·문서·확인 + 전력 특혜'],
+        ['유인', '출시 지연·법무비용, 입지·요금 협상 이익'],
+        ['결과', '국내 실증 회피·해외 모델 의존, 특혜 경쟁 → AI 생태계 정체']
+      ],
+      fix: [
+        ['전환', '<b>고영향 AI</b> — 범위를 법률에 축소 열거(의료·원자력·수사 등), 나머지는 사후 책임과 자율인증으로.'],
+        ['폐지', '<b>사전 규제</b> — 신기능 사전승인을 금지하고 사후 시정명령 중심으로. 영향평가는 조달·세제 인센티브로.'],
+        ['전환', '<b>전력 가격</b> — AIDC 직접 PPA·자가발전 허용, 지역별 요금 대신 도매가격·송전 혼잡 신호.'],
+        ['신설', '<b>전력망</b> — 송전망 보상·민간투자 확대, 원전 인허가 기간 단축.'],
+        ['전환', '<b>수요 전망</b> — 전력계통영향평가 통과·수전계약 체결 사업만 수요에 반영.']
+      ],
+      cmp: [
+        ['AI 규제', '고영향 10개 열거·문서 5년', '법률 축소 열거 + 사후 책임', '출시 지연↓'],
+        ['영향평가', '노력·권고', '조달·세제 인센티브', '자율 채택↑'],
+        ['전기요금', '지역별 -10%, AIDC 전용', '도매가격·PPA·혼잡 신호', '입지 왜곡↓'],
+        ['송전', '한전 부채로 투자', '민간투자·보상·기간 단축', '전력망 적기']
+      ],
+      sources: [
+        { t: '김·장 법률사무소 뉴스레터 — AI 기본법 시행과 그 시사점', d: '2026.2.11', u: 'https://www.shinkim.com/kor/media/newsletter/3114' },
+        { t: '인공지능 발전과 신뢰 기반 조성 등에 관한 기본법(법률 제20676호) 조문', d: '2026.1.22 시행', u: 'https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=268543' },
+        { t: '연합뉴스 — 데이터센터 전력수요 급증 전망에 기후장관 “과잉된 면 있어”', d: '2026.10.6', u: 'https://www.yna.co.kr/view/AKR20261006162600530' },
+        { t: '서울신문 — 신규 원전·LNG 연내 확정, 지역별 산업요금제', d: '2026.8.4', u: 'https://www.seoul.co.kr/news/economy/2026/08/04/20260804500223' },
+        { t: '이데일리 — 한전 사장 “전기요금 현실화 필요… 산업용 인상은 최후 수단”', d: '2026.11.5', u: 'https://www.edaily.co.kr/News/Read?newsId=04575606645642768' }
+      ],
+      mandate: ['ch4', 'Ch.4 안보와 산업 주권']
+    }
+  };
+
+  /* ---------------- Toast ---------------- */
+  var toastEl = $('#toast');
+  var toastTimer = null;
+  function toast(title, msg) {
+    $('#toastMsg').innerHTML = '<b>' + title + '</b>' + msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 4800);
+  }
+
+  /* ---------------- Mobile nav ---------------- */
+  var nav = $('#nav');
+  var navToggle = $('#navToggle');
+  navToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+  });
+  $$('#nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---------------- Reading progress ---------------- */
+  var progressEl = $('#progress');
+  var ticking = false;
+  function updateProgress() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.pageYOffset / h) * 100 : 0;
+    progressEl.style.width = Math.max(0, Math.min(100, p)) + '%';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  updateProgress();
+
+  /* ---------------- Active section ---------------- */
+  var secIds = ['principles', 'briefs', 'policy', 'mandate', 'support'];
+  if ('IntersectionObserver' in window) {
+    var navIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var id = en.target.getAttribute('id');
+        $$('#nav a').forEach(function (a) {
+          var on = a.getAttribute('href') === '#' + id;
+          if (on) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+    secIds.forEach(function (id) { var el = document.getElementById(id); if (el) navIO.observe(el); });
+  }
+
+  /* ---------------- Issue brief filter ---------------- */
+  var tabs = $$('.tab');
+  var cards = $$('.brief-card');
+  var briefCount = $('#briefCount');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+      tab.setAttribute('aria-selected', 'true');
+      var f = tab.getAttribute('data-filter');
+      var n = 0;
+      cards.forEach(function (c) {
+        var show = (f === 'all' || c.getAttribute('data-cat') === f);
+        c.style.display = show ? '' : 'none';
+        if (show) n++;
+      });
+      briefCount.innerHTML = (f === 'all' ? '창간호 <b>4</b>편' : '선택 <b>' + n + '</b>편') + ' · 매주 수요일 갱신';
+    });
+  });
+
+  /* ---------------- Modal shell ---------------- */
+  var modal = $('#modal');
+  var modalBox = $('#modalBox');
+  var lastFocus = null;
+
+  function openShell(d, policy) {
+    lastFocus = document.activeElement;
+    $('#modalKicker').textContent = d.kicker;
+    $('#modalTitle').textContent = d.title;
+    $('#modalMeta').innerHTML = d.meta.map(function (m) { return '<span>' + m + '</span>'; }).join('');
+    modalBox.classList.toggle('is-policy', !!policy);
+    modal.hidden = false;
+    document.body.classList.add('is-locked');
+    modalBox.scrollTop = 0;
+    requestAnimationFrame(function () { modal.classList.add('is-open'); });
+    setTimeout(function () { $('.modal-close').focus(); }, 60);
+  }
+
+  function sourcesHtml(list) {
+    return list.map(function (s) {
+      var t = s.u ? '<a href="' + s.u + '" target="_blank" rel="noopener">' + s.t + '</a>' : s.t;
+      return '<li>' + t + '<span class="src-date"> · ' + s.d + '</span></li>';
+    }).join('');
+  }
+
+  function openBrief(id) {
+    var d = BRIEFS[id];
+    if (!d) return;
+    var html = '';
+    html += '<div class="modal-block"><h4>3줄 핵심 요약</h4><ul class="three">' +
+      d.summary.map(function (s) { return '<li><span>' + s + '</span></li>'; }).join('') + '</ul></div>';
+    html += '<div class="modal-block"><h4>현황 진단</h4><ul class="diagnosis">' +
+      d.diagnosis.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul></div>';
+    html += '<div class="modal-block"><h4>입법 · 정책 제언</h4><ul class="proposals">' +
+      d.proposals.map(function (s) { return '<li><span>' + s + '</span></li>'; }).join('') + '</ul></div>';
+    html += '<div class="modal-block"><h4>근거 · 참고 <span class="h4sub">' + d.sources.length + '건</span></h4><ol class="sources">' + sourcesHtml(d.sources) + '</ol></div>';
+    html += '<div class="modal-foot"><span class="dl">구성 — ' + d.foot + '</span>' +
+      '<span class="acts"><button class="btn btn-outline btn-sm" style="border-color:#C3CCD5;color:#33414F" data-close>닫기</button>' +
+      '<button class="btn btn-primary btn-sm" type="button" data-subscribe>브리프 구독</button></span></div>';
+    $('#modalBody').innerHTML = html;
+    openShell(d, false);
+  }
+
+  function openPolicy(id) {
+    var d = POLICIES[id];
+    if (!d) return;
+    var heads = ['구분', '정부안·현행', '대안', '기대 효과'];
+    var html = '';
+    html += '<div class="modal-block"><h4>정부안 요지 <span class="h4sub">명분과 실제 조항·수치</span></h4><ul class="pw-summary">' +
+      d.gov.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul></div>';
+
+    html += '<div class="modal-block"><h4>우파 틀의 비판 <span class="h4sub">핵심 쟁점과 역인센티브 구조</span></h4><ul class="pw-crit">' +
+      d.crit.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul>';
+    html += '<div class="chain">' + d.chain.map(function (c, i) {
+      var cell = '<div class="chain-step"><b>' + c[0] + '</b><span>' + c[1] + '</span></div>';
+      return cell + (i < d.chain.length - 1 ? '<div class="chain-arrow">→</div>' : '');
+    }).join('') + '</div></div>';
+
+    html += '<div class="modal-block"><h4>해결책 · 대안 <span class="h4sub">폐지·전환 조항과 대체 설계</span></h4><ul class="pw-fix">' +
+      d.fix.map(function (f) {
+        var cls = f[0] === '폐지' ? 'del' : (f[0] === '신설' ? 'new' : 'keep');
+        return '<li><span class="pw-tag ' + cls + '">' + f[0] + '</span><span>' + f[1] + '</span></li>';
+      }).join('') + '</ul>';
+    html += '<div class="cmp-wrap"><table class="cmp"><thead><tr>' +
+      heads.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      d.cmp.map(function (r) {
+        return '<tr>' + r.map(function (c, i) { return '<td data-label="' + heads[i] + '">' + c + '</td>'; }).join('') + '</tr>';
+      }).join('') + '</tbody></table></div></div>';
+
+    html += '<div class="modal-block"><h4>근거 출처 <span class="h4sub">1차 자료 ' + d.sources.length + '건</span></h4><ol class="sources">' + sourcesHtml(d.sources) + '</ol></div>';
+    html += '<div class="modal-foot"><span class="dl">구성 — 정부안 · 비판 · 대안 · 비교표 · 출처 · <b>' + d.no + '</b></span>' +
+      '<span class="acts"><button class="btn btn-dark btn-sm" type="button" data-mandate="' + d.mandate[0] + '">' + d.mandate[1] + ' 보기</button>' +
+      '<button class="btn btn-outline btn-sm" style="border-color:#C3CCD5;color:#33414F" data-close>닫기</button></span></div>';
+    $('#modalBody').innerHTML = html;
+    openShell(d, true);
+  }
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+    document.body.classList.remove('is-locked');
+    setTimeout(function () {
+      modal.hidden = true;
+      $('#modalBody').innerHTML = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }, 220);
+  }
+
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () { openBrief(c.getAttribute('data-brief')); });
+  });
+
+  $$('.pw-card').forEach(function (c) {
+    c.addEventListener('click', function () { openPolicy(c.getAttribute('data-policy')); });
+    c.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+        e.preventDefault();
+        openPolicy(c.getAttribute('data-policy'));
+      }
+    });
+  });
+
+  $$('.mp-link').forEach(function (b) {
+    b.addEventListener('click', function () { openPolicy(b.getAttribute('data-open-policy')); });
+  });
+
+  modal.addEventListener('click', function (e) {
+    if (e.target.closest('[data-close]')) { closeModal(); return; }
+    if (e.target.closest('[data-subscribe]')) {
+      closeModal();
+      setTimeout(function () {
+        document.getElementById('support').scrollIntoView({ behavior: 'smooth' });
+        toast('구독 안내', '주간 브리프 구독 폼으로 이동했습니다. 데모이므로 실제 발송은 없습니다.');
+      }, 240);
+      return;
+    }
+    var m = e.target.closest('[data-mandate]');
+    if (m) {
+      var ch = m.getAttribute('data-mandate');
+      closeModal();
+      setTimeout(function () {
+        var tab = $('.mtab[data-ch="' + ch + '"]');
+        if (tab) tab.click();
+        document.getElementById('mandate').scrollIntoView({ behavior: 'smooth' });
+      }, 240);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+    if (e.key === 'Tab' && !modal.hidden) {
+      var f = $$('button, [href], input, select, textarea', modal).filter(function (el) { return el.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ---------------- Policy Watch filter + search ---------------- */
+  var pwCards = $$('.pw-card');
+  var pwChips = $$('.pw-chip');
+  var pwSearch = $('#pwSearch');
+  var pwClear = $('#pwClear');
+  var pwCount = $('#pwCount');
+  var pwEmpty = $('#pwEmpty');
+  var pwState = { cat: 'all', q: '' };
+  var pwTimer = null;
+
+  function chipLabel(cat) {
+    var chip = $('.pw-chip[data-pwfilter="' + cat + '"]');
+    return chip ? chip.textContent.replace(/\s*\d+\s*$/, '').trim() : '전체';
+  }
+
+  function applyPwFilter() {
+    var n = 0;
+    var q = pwState.q.toLowerCase();
+    pwCards.forEach(function (c) {
+      var okCat = pwState.cat === 'all' || c.getAttribute('data-cat') === pwState.cat;
+      var hay = (c.getAttribute('data-search') + ' ' + c.textContent).toLowerCase();
+      var okQ = !q || hay.indexOf(q) > -1;
+      var show = okCat && okQ;
+      c.style.display = show ? '' : 'none';
+      if (show) n++;
+    });
+    var label = chipLabel(pwState.cat);
+    if (pwState.q) {
+      pwCount.innerHTML = '검색 <b>' + n + '</b>건 · “' + pwState.q + '”' + (pwState.cat !== 'all' ? ' · ' + label : '');
+    } else if (pwState.cat !== 'all') {
+      pwCount.innerHTML = label + ' <b>' + n + '</b>건';
+    } else {
+      pwCount.innerHTML = '전체 <b>' + n + '</b>건 · 시행 5건 · 국회 계류 1건';
+    }
+    pwEmpty.classList.toggle('is-on', n === 0);
+    pwClear.classList.toggle('is-on', !!pwState.q);
+  }
+
+  pwChips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      pwChips.forEach(function (c) { c.setAttribute('aria-selected', 'false'); });
+      chip.setAttribute('aria-selected', 'true');
+      pwState.cat = chip.getAttribute('data-pwfilter');
+      applyPwFilter();
+    });
+  });
+
+  pwSearch.addEventListener('input', function () {
+    clearTimeout(pwTimer);
+    pwTimer = setTimeout(function () {
+      pwState.q = pwSearch.value.trim();
+      applyPwFilter();
+    }, 120);
+  });
+  pwSearch.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && pwSearch.value) {
+      pwSearch.value = '';
+      pwState.q = '';
+      applyPwFilter();
+    }
+  });
+  pwClear.addEventListener('click', function () {
+    pwSearch.value = '';
+    pwState.q = '';
+    applyPwFilter();
+    pwSearch.focus();
+  });
+  $('#pwReset').addEventListener('click', function () {
+    pwSearch.value = '';
+    pwState.q = '';
+    pwState.cat = 'all';
+    pwChips.forEach(function (c) { c.setAttribute('aria-selected', c.getAttribute('data-pwfilter') === 'all' ? 'true' : 'false'); });
+    applyPwFilter();
+  });
+  applyPwFilter();
+
+  $('#printBtn').addEventListener('click', function () {
+    toast('인쇄 · PDF', '브라우저 인쇄 창에서 ‘PDF로 저장’을 선택하면 정책 워치가 리포트 형식으로 저장됩니다.');
+    setTimeout(function () { window.print(); }, 400);
+  });
+
+  /* ---------------- Mandate tabs ---------------- */
+  var mtabs = $$('.mtab');
+  mtabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var id = tab.getAttribute('data-ch');
+      mtabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        var p = document.getElementById('p-' + t.getAttribute('data-ch'));
+        if (p) p.hidden = !on;
+      });
+      var panel = document.getElementById('p-' + id);
+      if (panel) {
+        panel.style.animation = 'none';
+        void panel.offsetWidth;
+        panel.style.animation = 'fadeIn .35s ease';
+      }
+    });
+  });
+  var styleEl = document.createElement('style');
+  styleEl.textContent = '@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}';
+  document.head.appendChild(styleEl);
+
+  /* ---------------- Tiers ---------------- */
+  var tiers = $$('.tier');
+  var memo = {
+    '시민 펠로우': '시민 펠로우 · 지금은 작은 금액, 꾸준한 독립 운영의 시작점입니다.',
+    '자유 파트너': '자유 파트너 · 정부 지원금 0% 연구소의 독립 운영비로 사용됩니다.',
+    '창립 서포터': '창립 서포터 · 창립 명단 등재와 연례 라운드테이블이 포함됩니다.'
+  };
+  tiers.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tiers.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      t.setAttribute('aria-pressed', 'true');
+      $('#amountValue').innerHTML = t.getAttribute('data-amount') + '<span>원 / 월</span>';
+      $('#amountMemo').textContent = memo[t.getAttribute('data-tier')] || '';
+    });
+  });
+  $('#supportBtn').addEventListener('click', function () {
+    var sel = $('.tier[aria-pressed="true"]');
+    var tier = sel ? sel.getAttribute('data-tier') : '자유 파트너';
+    var amount = sel ? sel.getAttribute('data-amount') : '30,000';
+    toast('후원 티어 선택', tier + ' · 월 ' + amount + '원이 선택되었습니다. 프로토타입이므로 실제 결제·청구는 이루어지지 않습니다.');
+  });
+
+  /* ---------------- Subscribe form ---------------- */
+  $('#subscribeForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = $('#email');
+    var consent = $('#consent');
+    var v = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if (!ok) {
+      email.style.borderColor = '#C8102E';
+      email.focus();
+      toast('확인 필요', '이메일 주소 형식을 다시 확인해 주세요. 예: name@example.com');
+      return;
+    }
+    if (!consent.checked) {
+      toast('확인 필요', '브리프 수신 동의에 체크해 주세요.');
+      return;
+    }
+    email.style.borderColor = 'rgba(255,255,255,.2)';
+    toast('구독 신청 완료 (데모)', v + ' 주소로 매주 수요일 브리프와 Policy Watch 업데이트를 보내드리는 설정입니다. 실제 발송은 되지 않습니다.');
+    email.value = '';
+  });
+
+  /* ---------------- Reveal on scroll ---------------- */
+  var reveals = $$('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
