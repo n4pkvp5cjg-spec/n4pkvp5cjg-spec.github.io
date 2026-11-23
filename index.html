@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JoonYoung Shon — Learner · Researcher · Builder</title>
+<meta name="description" content="손준영(JoonYoung Shon)의 개인 아카이브. 2028 수능 학습 자료와 사모펀드·산업·정책 리서치 노트를 정리해 공개합니다.">
+<meta name="author" content="JoonYoung Shon">
+<meta name="theme-color" content="#14181f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JoonYoung Shon — Learner · Researcher · Builder">
+<meta property="og:description" content="2028 수능 아카이브 · PE &amp; 산업 스터디 · Right is Right 정책 리서치.">
+<meta property="og:image" content="files/kice_cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314181f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23c9a227' text-anchor='middle'%3EJS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-solid:#14181f;
+    --navy-2:#1c222c;
+    --ink:#16181c;
+    --muted:#6a7079;
+    --line:#e4e2dc;
+    --paper:#ffffff;
+    --paper-2:#f7f6f3;
+    --gold:#c9a227;
+    --gold-soft:#f0e6c6;
+    --max:1120px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-weight:400;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.7;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block}
+  a{color:inherit; text-decoration:none}
+  .wrap{width:100%; max-width:var(--max); margin:0 auto; padding:0 28px}
+  .kicker{
+    font-size:11px; font-weight:700; letter-spacing:.24em; text-transform:uppercase;
+    color:var(--gold);
+  }
+  .rule{height:1px; background:var(--line); border:0; margin:0}
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(20,24,31,.92);
+    backdrop-filter:saturate(140%) blur(10px);
+    -webkit-backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px; gap:18px}
+  .brand{display:flex; align-items:center; gap:10px; color:#fff; font-weight:700; letter-spacing:.16em; font-size:12px; white-space:nowrap}
+  .brand .dot{width:7px; height:7px; background:var(--gold); border-radius:50%}
+  .nav-links{display:flex; align-items:center; gap:26px; font-size:13px; color:rgba(255,255,255,.72)}
+  .nav-links a{transition:color .18s ease}
+  .nav-links a:hover{color:#fff}
+  .nav-links a.ext::after{content:"↗"; margin-left:4px; font-size:11px; opacity:.7}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative; overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 82% -10%, rgba(201,162,39,.20), transparent 62%),
+      radial-gradient(700px 500px at 0% 110%, rgba(56,90,140,.28), transparent 65%),
+      linear-gradient(180deg,#14181f 0%, #11151b 100%);
+    color:#fff;
+    padding:96px 0 84px;
+  }
+  .hero::after{
+    content:""; position:absolute; inset:0; pointer-events:none; opacity:.5;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+                     linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size:88px 88px;
+    mask-image:linear-gradient(180deg, rgba(0,0,0,.9), transparent 78%);
+    -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.9), transparent 78%);
+  }
+  .hero .wrap{position:relative; z-index:1}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr); gap:56px; align-items:center}
+  .hero-card{
+    justify-self:end; width:100%; max-width:300px; text-align:left;
+    border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.045);
+    padding:14px 14px 18px; backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px);
+  }
+  .hero-card img{width:100%; height:auto; border:1px solid rgba(255,255,255,.12); box-shadow:0 24px 40px -28px rgba(0,0,0,.9)}
+  .hero-card .cap{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:14px}
+  .hero-card .cap .t{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.55); font-weight:700}
+  .hero-card .cap .y{font-size:11px; color:var(--gold); font-weight:700; letter-spacing:.1em}
+  .hero-card .h4{margin:9px 0 0; font-size:14.5px; font-weight:700; line-height:1.5; color:#fff}
+  .hero-card .sm{margin:6px 0 0; font-size:12px; color:rgba(255,255,255,.52); letter-spacing:.02em}
+  .hero-top{display:flex; align-items:center; gap:14px; margin-bottom:34px}
+  .hero-top .line{flex:1; height:1px; background:rgba(255,255,255,.16)}
+  .hero-top .yr{font-size:11px; letter-spacing:.24em; color:rgba(255,255,255,.55); font-weight:500}
+  h1.name{
+    margin:0;
+    font-size:clamp(38px, 8.2vw, 88px);
+    line-height:1.02;
+    font-weight:900;
+    letter-spacing:-0.035em;
+  }
+  h1.name .gold{color:var(--gold)}
+  .name-kr{
+    margin:18px 0 0; font-size:clamp(15px,2.2vw,18px); font-weight:500;
+    letter-spacing:.34em; color:rgba(255,255,255,.62);
+  }
+  .tagline{
+    margin:30px 0 0; max-width:620px;
+    font-size:clamp(16px,2.4vw,20px); line-height:1.72; font-weight:300;
+    color:rgba(255,255,255,.86);
+  }
+  .tagline strong{font-weight:700; color:#fff}
+  .hero-meta{
+    display:flex; flex-wrap:wrap; gap:10px 34px; margin-top:34px;
+    font-size:12.5px; letter-spacing:.1em; color:rgba(255,255,255,.55); font-weight:500;
+  }
+  .hero-meta span{display:inline-flex; align-items:center; gap:9px}
+  .hero-meta span::before{content:""; width:4px; height:4px; background:var(--gold); border-radius:50%; opacity:.9}
+  .hero-cta{display:flex; flex-wrap:wrap; align-items:center; gap:14px 24px; margin-top:44px}
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    height:50px; padding:0 26px; border-radius:2px;
+    font-family:inherit; font-size:14px; font-weight:700; letter-spacing:.02em;
+    border:1px solid transparent; cursor:pointer;
+    transition:transform .16s ease, background .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-gold{background:var(--gold); color:#171a20; box-shadow:0 12px 30px -14px rgba(201,162,39,.9)}
+  .btn-gold:hover{background:#d8b23a}
+  .btn-light{background:#fff; color:var(--navy-solid)}
+  .btn-light:hover{background:#f0efeb}
+  .btn-dark{background:var(--navy-solid); color:#fff; border-color:var(--navy-solid)}
+  .btn-dark:hover{background:#232a35; border-color:#232a35}
+  .btn-ghost{background:transparent; color:var(--ink); border-color:#cfcdc6}
+  .btn-ghost:hover{border-color:var(--ink); background:#efeee9}
+  .btn .ic{font-size:15px; line-height:1}
+  .link-quiet{
+    font-size:13.5px; font-weight:500; color:rgba(255,255,255,.68);
+    border-bottom:1px solid rgba(255,255,255,.28); padding-bottom:3px;
+    transition:color .18s ease, border-color .18s ease;
+  }
+  .link-quiet:hover{color:#fff; border-color:#fff}
+
+  /* ---------- section shell ---------- */
+  section{padding:88px 0}
+  .sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:40px}
+  .sec-head .idx{
+    display:block; font-size:12px; font-weight:700; letter-spacing:.22em; color:var(--gold); margin-bottom:14px;
+  }
+  .sec-head h2{
+    margin:0; font-size:clamp(24px,3.6vw,34px); font-weight:900; letter-spacing:-0.03em; line-height:1.25;
+  }
+  .sec-head p{margin:10px 0 0; color:var(--muted); font-size:14.5px}
+
+  /* ---------- archive ---------- */
+  #archive{background:var(--paper); border-top:1px solid var(--line)}
+  .feature{
+    display:grid; grid-template-columns:300px 1fr; gap:52px; align-items:start;
+    border:1px solid var(--line); background:var(--paper);
+    padding:40px; box-shadow:0 30px 60px -50px rgba(20,24,31,.55);
+  }
+  .feature .cover{position:relative}
+  .feature .cover img{
+    width:100%; height:auto; border-radius:2px; box-shadow:0 26px 44px -26px rgba(20,24,31,.55);
+    border:1px solid rgba(20,24,31,.10);
+  }
+  .feature .cover .badge{
+    position:absolute; top:-12px; left:-12px;
+    background:var(--gold); color:#171a20; font-size:10.5px; font-weight:700;
+    letter-spacing:.18em; padding:7px 11px;
+  }
+  .feature h3{
+    margin:12px 0 0; font-size:clamp(22px,3.2vw,30px); line-height:1.36; font-weight:900; letter-spacing:-0.03em;
+  }
+  .feature .lede{margin:16px 0 0; color:#4c525c; font-size:14.5px; line-height:1.85; max-width:56ch}
+  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+  .tags span{
+    font-size:11.5px; font-weight:500; letter-spacing:.03em; color:#3d434c;
+    border:1px solid var(--line); background:var(--paper-2); padding:6px 11px; border-radius:999px;
+  }
+  .feature .actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
+  .steps{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:0 22px;
+    margin:26px 0 0; padding:0; border-top:1px solid var(--line);
+  }
+  .steps>div{display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:11px 0; border-bottom:1px solid var(--line)}
+  .steps dt{margin:0; font-size:10.5px; letter-spacing:.1em; color:#8a9099; font-weight:700; text-transform:uppercase}
+  .steps dd{margin:0; font-size:12.5px; font-weight:700; letter-spacing:-0.01em; white-space:nowrap}
+  .preview-toggle{
+    margin-top:22px; display:inline-flex; align-items:center; gap:9px;
+    background:none; border:0; padding:0; cursor:pointer;
+    font-family:inherit; font-size:13.5px; font-weight:700; color:var(--ink);
+    border-bottom:1px solid #cfcdc6; padding-bottom:4px;
+  }
+  .preview-toggle:hover{border-color:var(--ink)}
+  .preview-toggle .chev{transition:transform .22s ease; font-size:11px; color:var(--gold)}
+  .preview-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  .spec-row{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+    border:1px solid var(--line); border-top:0; margin:0; padding:0; list-style:none;
+  }
+  .spec-row li{background:var(--paper-2); padding:18px 20px}
+  .spec-row dt, .spec-row .k{
+    display:block; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color:#8a9099; font-weight:700; margin-bottom:7px;
+  }
+  .spec-row .v{font-size:14px; font-weight:700; letter-spacing:-0.01em}
+  .preview-panel{
+    display:none; margin-top:0; border:1px solid var(--line); border-top:0; background:#ecebe6;
+  }
+  .preview-panel.open{display:block}
+  .preview-panel .bar{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:12px 18px; background:var(--navy-solid); color:rgba(255,255,255,.8);
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700;
+  }
+  .preview-panel .bar a{color:var(--gold-soft); border-bottom:1px solid rgba(240,230,198,.4)}
+  .preview-panel iframe{display:block; width:100%; height:min(78vh, 760px); border:0; background:#fff}
+  .preview-note{
+    margin:0; padding:12px 18px 16px; font-size:12.5px; line-height:1.7; color:#6a7079; background:#ecebe6;
+  }
+
+  /* ---------- projects ---------- */
+  #projects{background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+  .card{
+    background:var(--paper); border:1px solid var(--line); padding:30px 28px 32px;
+    display:flex; flex-direction:column; gap:14px; min-height:290px;
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-3px); box-shadow:0 26px 50px -38px rgba(20,24,31,.6); border-color:#d6d3ca}
+  .card .num{
+    font-size:11px; font-weight:700; letter-spacing:.2em; color:var(--gold);
+  }
+  .card h3{margin:0; font-size:20px; font-weight:900; letter-spacing:-0.03em; line-height:1.4}
+  .card p{margin:0; font-size:13.8px; line-height:1.8; color:#545a63}
+  .card .foot{margin-top:auto; padding-top:16px; border-top:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:10px}
+  .card .role{font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:#8a9099; font-weight:700}
+  .card .dotc{width:6px; height:6px; border-radius:50%; background:var(--gold)}
+
+  /* ---------- about ---------- */
+  #about{background:var(--paper)}
+  .about{display:grid; grid-template-columns:1fr 1.15fr; gap:60px; align-items:start}
+  .about h2{margin:0; font-size:clamp(26px,4vw,40px); font-weight:900; letter-spacing:-0.035em; line-height:1.3}
+  .about .body p{margin:0 0 18px; font-size:15px; line-height:1.9; color:#464c55}
+  .about .body p:last-child{margin-bottom:0}
+  .facts{list-style:none; margin:30px 0 0; padding:0; border-top:1px solid var(--line)}
+  .facts li{display:flex; gap:22px; padding:16px 0; border-bottom:1px solid var(--line); font-size:13.5px}
+  .facts .k{flex:0 0 96px; color:#8a9099; font-weight:700; letter-spacing:.1em; font-size:11px; text-transform:uppercase; padding-top:2px}
+  .facts .v{color:#2c313a; font-weight:500}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy-solid); color:rgba(255,255,255,.6); padding:44px 0}
+  footer .wrap{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; font-size:12.5px; letter-spacing:.06em}
+  footer .cc{font-weight:700; color:#fff; letter-spacing:.1em}
+  footer .meta{display:flex; gap:20px; flex-wrap:wrap}
+  footer a:hover{color:#fff}
+
+  /* ---------- reveal ---------- */
+  html.js .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease}
+  html.js .reveal.in{opacity:1; transform:none}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    html.js .reveal{opacity:1; transform:none; transition:none}
+    .card:hover{transform:none}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr; gap:40px}
+    .hero-card{justify-self:start; max-width:230px}
+  }
+  @media (max-width:900px){
+    .feature{grid-template-columns:1fr; gap:30px; padding:28px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .feature .cover{max-width:290px}
+    .spec-row{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr; gap:30px}
+  }
+  @media (max-width:640px){
+    section{padding:64px 0}
+    .hero{padding:64px 0 60px}
+    .nav-links{gap:16px; font-size:12px}
+    .brand{font-size:10.5px; letter-spacing:.1em; gap:7px}
+    .nav-links a.hide-sm{display:none}
+    .wrap{padding:0 20px}
+    .feature{padding:22px; gap:24px}
+    .btn{height:48px; padding:0 18px; font-size:13px; width:100%}
+    .feature .actions{gap:10px}
+    .preview-panel iframe{height:70vh}
+    .facts li{flex-direction:column; gap:4px}
+    .facts .k{flex:none}
+  }
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<nav class="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>JOONYOUNG&nbsp;SHON</a>
+    <div class="nav-links">
+      <a href="#archive">Archive</a>
+      <a href="#projects">Projects</a>
+      <a href="#about" class="hide-sm">About</a>
+      <a class="ext" href="https://github.com/n4pkvp5cjg-spec" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="kicker">Personal Archive</span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="yr">VOL. 01 — 2026</span>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1 class="name">JOONYOUNG<br>SHON<span class="gold">.</span></h1>
+        <p class="name-kr">손준영</p>
+
+        <p class="tagline">
+          배운 것을 정리하고, 만든 것을 공개합니다.<br>
+          <strong>Learner · Researcher · Builder</strong>
+        </p>
+
+        <div class="hero-meta">
+          <span>2028 수능</span>
+          <span>PE &amp; 자본시장</span>
+          <span>정책 리서치</span>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#archive"><span class="ic" aria-hidden="true">▤</span>문제집 PDF 보기</a>
+          <a class="link-quiet" href="#projects">프로젝트 보기 →</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="최근 공개 자료">
+        <a href="files/kice_37_passages_final.pdf" target="_blank" rel="noopener noreferrer">
+          <img src="files/kice_cover.png" alt="국어 37지문·해설 문제집 표지">
+        </a>
+        <div class="cap"><span class="t">Latest release</span><span class="y">2026</span></div>
+        <p class="h4">평가원 원판 형식 국어 37지문·해설</p>
+        <p class="sm">176p · PDF · 문제 + 해설 통합본</p>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ ARCHIVE ============ -->
+  <section id="archive">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="idx">01 — Archive</span>
+          <h2>국어 기출 아카이브</h2>
+          <p>평가원 기출을 원판 레이아웃 그대로 다시 세운 학습용 문제집.</p>
+        </div>
+      </div>
+
+      <article class="feature reveal">
+        <div class="cover">
+          <span class="badge">FINAL</span>
+          <img src="files/kice_cover.png" alt="평가원 원판 형식 국어 37지문·해설 최종 문제집 표지" width="760" height="1075">
+        </div>
+
+        <div class="info">
+          <span class="kicker">Featured · 국어 독서</span>
+          <h3>평가원 원판 형식 국어 37지문·해설 최종 문제집</h3>
+
+          <p class="lede">
+            2025년 9월 평가원 모의평가(9평) 독서 37지문을 원판 지면 그대로 추출해,
+            지문·문항 뒤에 난이도별 상세 해설을 붙인 통합본입니다.
+            1단계 최상부터 6단계 하까지 여섯 단계로 묶어 순서대로 풀어 올라갈 수 있게 구성했습니다.
+          </p>
+
+          <div class="tags" aria-label="문서 사양">
+            <span>PDF</span>
+            <span>13MB</span>
+            <span>평가원 원판 레이아웃</span>
+            <span>문제+해설 통합본</span>
+          </div>
+
+          <dl class="steps" aria-label="단계별 수록 지문">
+            <div><dt>1단계 · 최상</dt><dd>6지문</dd></div>
+            <div><dt>2단계 · 상</dt><dd>7지문</dd></div>
+            <div><dt>3단계 · 중상</dt><dd>8지문</dd></div>
+            <div><dt>4단계 · 중</dt><dd>5지문</dd></div>
+            <div><dt>5단계 · 중하</dt><dd>7지문</dd></div>
+            <div><dt>6단계 · 하</dt><dd>4지문</dd></div>
+          </dl>
+
+          <div class="actions">
+            <a class="btn btn-dark" href="files/kice_37_passages_final.pdf" target="_blank" rel="noopener noreferrer">
+              <span class="ic" aria-hidden="true">↗</span>새 창에서 PDF 열기
+            </a>
+            <a class="btn btn-ghost" href="files/kice_37_passages_final.pdf" download="평가원_원판_37지문_문제집_최종.pdf">
+              <span class="ic" aria-hidden="true">↓</span>PDF 다운로드
+            </a>
+          </div>
+
+          <button class="preview-toggle" id="pvBtn" type="button" aria-expanded="false" aria-controls="pvPanel">
+            <span id="pvLabel">미리보기 열기</span><span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </div>
+      </article>
+
+      <ul class="spec-row reveal">
+        <li><span class="k">분량</span><span class="v">176페이지</span></li>
+        <li><span class="k">지문</span><span class="v">37지문 · 6단계</span></li>
+        <li><span class="k">구성</span><span class="v">원문 + 문항 + 해설</span></li>
+        <li><span class="k">형식</span><span class="v">A4 · PDF</span></li>
+      </ul>
+
+      <div class="preview-panel" id="pvPanel">
+        <div class="bar">
+          <span>Preview — PDF</span>
+          <a href="files/kice_37_passages_final.pdf" target="_blank" rel="noopener noreferrer">새 창에서 열기 ↗</a>
+        </div>
+        <iframe id="pvFrame" title="평가원 원판 형식 국어 37지문·해설 최종 문제집 미리보기" loading="lazy"></iframe>
+        <p class="preview-note">미리보기가 보이지 않는 환경(일부 모바일 브라우저)에서는 위의 <strong>새 창에서 PDF 열기</strong>를 이용해 주세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="idx">02 — Projects &amp; Interests</span>
+          <h2>지금 만들고 있는 것들</h2>
+          <p>공부와 리서치를 결과물로 남기는 세 갈래.</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="num">01</span>
+          <h3>2028 수능 아카이브</h3>
+          <p>평가원 기출을 원판 지면 그대로 다시 세우고, 난이도별 해설을 붙여 쌓는 학습 자료 아카이브. 국어 37지문·해설집을 시작으로 과목별 문제집을 이어서 만듭니다.</p>
+          <div class="foot"><span class="role">Study Archive</span><span class="dotc" aria-hidden="true"></span></div>
+        </article>
+
+        <article class="card reveal">
+          <span class="num">02</span>
+          <h3>PE &amp; 산업 스터디</h3>
+          <p>인수 후 AI 적용, 볼트온, 저평가 기업 발굴을 축으로 사모펀드와 산업 구조를 공부하고 정리합니다. 매크로·산업 지표를 매일 아침 기록하는 루틴을 함께 굴립니다.</p>
+          <div class="foot"><span class="role">Research Notes</span><span class="dotc" aria-hidden="true"></span></div>
+        </article>
+
+        <article class="card reveal">
+          <span class="num">03</span>
+          <h3>Right is Right</h3>
+          <p>우파 풀뿌리 조직과 한국판 헤리티지 재단 구상을 정책 리서치로 구체화하는 프로젝트. 아이디어를 문서와 자료로 남기는 단계부터 시작합니다.</p>
+          <div class="foot"><span class="role">Policy Research</span><span class="dotc" aria-hidden="true"></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about">
+        <div class="reveal">
+          <span class="idx kicker">03 — About</span>
+          <h2>정리해서<br>남기는 공부.</h2>
+        </div>
+        <div class="body reveal">
+          <p>
+            손준영(JoonYoung Shon)은 배운 것을 그 자리에서 소비하지 않고, 다시 쓸 수 있는 형태로 정리해 공개하는 방식으로 공부합니다.
+            2028학년도 수능을 준비하며 만든 기출 문제집과 해설, 사모펀드·산업·정책 리서치 노트를 이곳에 하나씩 쌓습니다.
+          </p>
+          <p>
+            이 사이트는 그 결과물을 모아 두는 개인 아카이브입니다. 공개한 자료는 자유롭게 내려받아 학습에 사용하셔도 됩니다.
+          </p>
+
+          <ul class="facts">
+            <li><span class="k">Focus</span><span class="v">2028 수능 · PE &amp; 자본시장 · 정책 리서치</span></li>
+            <li><span class="k">Archive</span><span class="v">국어 독서 37지문 문제집 (176p)</span></li>
+            <li><span class="k">Built with</span><span class="v">HTML · CSS · GitHub Pages</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="cc">© 2026 JoonYoung Shon</span>
+    <span class="meta">
+      <a href="https://github.com/n4pkvp5cjg-spec" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <span>Published with GitHub Pages</span>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('pvBtn');
+  var panel = document.getElementById('pvPanel');
+  var frame = document.getElementById('pvFrame');
+  var label = document.getElementById('pvLabel');
+
+  if(btn && panel && frame){
+    btn.addEventListener('click', function(){
+      var open = panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      label.textContent = open ? '미리보기 닫기' : '미리보기 열기';
+      if(open && !frame.getAttribute('src')){
+        frame.setAttribute('src', 'files/kice_37_passages_final.pdf#view=FitH&toolbar=0&navpanes=0');
+      }
+      if(open){
+        setTimeout(function(){
+          panel.scrollIntoView({behavior:'smooth', block:'nearest'});
+        }, 120);
+      }
+    });
+  }
+
+  var items = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
