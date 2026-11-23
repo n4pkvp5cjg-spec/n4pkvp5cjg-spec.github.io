@@ -584,6 +584,94 @@ ul,ol{margin:0;padding:0;list-style:none;}
 .pw-related a,.pw-related button{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid var(--line);border-radius:2px;font-size:12px;font-weight:600;color:var(--navy);background:#fff;transition:border-color .2s var(--ease),color .2s var(--ease);}
 .pw-related a:hover,.pw-related button:hover{border-color:var(--navy);color:var(--crimson);}
 
+/* ---------- Heritage report format (v3) ---------- */
+.method{margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #DCD2BE;background:#fff;box-shadow:var(--shadow-sm);}
+.method-col{padding:20px 22px 22px;border-right:1px solid #EDE6D8;min-width:0;}
+.method-col:last-child{border-right:0;}
+.method-col h3{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson);}
+.method-col p{margin-top:9px;font-size:12.6px;line-height:1.78;color:#4A5A68;}
+.method-col p b{color:var(--ink);font-weight:600;}
+.method-list{margin-top:10px;display:grid;gap:6px;}
+.method-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px;font-size:12.2px;line-height:1.65;color:#3B4A58;}
+.method-list li b{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.04em;color:var(--navy);background:#EEF1F4;padding:1px 6px;border-radius:2px;flex-shrink:0;}
+.mk{display:inline-block;font-size:9px;font-weight:700;letter-spacing:.06em;padding:1px 6px;border-radius:2px;line-height:1.5;}
+.mk.fact{background:rgba(13,27,42,.09);color:var(--navy);}
+.mk.est{background:rgba(176,141,87,.18);color:#7A5C2C;}
+.mk.prop{background:rgba(200,16,46,.1);color:var(--crimson);}
+
+/* Key takeaways */
+.takeaways{margin-top:14px;display:grid;gap:9px;counter-reset:tk;min-width:0;}
+.takeaways li{position:relative;padding:12px 16px 12px 46px;background:#FAFBFC;border:1px solid var(--line);border-left:3px solid var(--navy);font-size:14px;line-height:1.82;color:var(--body);min-width:0;}
+.takeaways li::before{counter-increment:tk;content:"K" counter(tk);position:absolute;left:14px;top:13px;font-family:var(--serif);font-size:10px;font-weight:700;letter-spacing:.04em;color:var(--crimson);}
+.takeaways li b{display:block;color:var(--ink);font-weight:700;margin-bottom:2px;}
+
+/* Stat line */
+.statline{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);min-width:0;}
+.statline > div{background:#fff;padding:12px 14px;min-width:0;}
+.statline .sv{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--navy);line-height:1.25;letter-spacing:-.02em;}
+.statline .sk{margin-top:4px;font-size:11px;font-weight:600;line-height:1.55;color:#4A5A68;}
+.statline .ss{margin-top:3px;font-size:9.5px;letter-spacing:.02em;color:#98A5B1;}
+
+/* Context paragraphs */
+.ctx{margin-top:14px;display:grid;gap:10px;min-width:0;}
+.ctx li{position:relative;padding-left:15px;font-size:14px;line-height:1.88;color:var(--body);min-width:0;}
+.ctx li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:1px;background:var(--gold);}
+.ctx li b{color:var(--ink);font-weight:700;}
+
+/* Recommendation groups */
+.recs{margin-top:14px;display:grid;gap:15px;min-width:0;}
+.rec-group{min-width:0;}
+.rec-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8794A1;}
+.rec-head .who{display:inline-block;padding:2px 8px;border-radius:2px;background:var(--navy);color:#fff;letter-spacing:.04em;font-size:10px;}
+.rec-head .who.leg{background:var(--crimson);}
+.rec-head .who.min{background:var(--gold-dark);}
+.rec-list{margin-top:8px;display:grid;gap:7px;}
+.rec-list li{padding:11px 14px;background:var(--off);border-left:2px solid #C3CCD5;font-size:13.6px;line-height:1.78;color:#2A3744;}
+.rec-list li b{color:var(--navy);font-weight:700;}
+.rec-list .tg{display:block;margin-top:4px;font-size:11.2px;line-height:1.5;color:#7A8794;letter-spacing:.01em;}
+
+/* Impact grid */
+.impact{margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);min-width:0;}
+.impact > div{background:#fff;padding:13px 15px;min-width:0;}
+.impact .who{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--crimson);}
+.impact .who.gain{color:var(--forest);}
+.impact .dir{font-size:9px;font-weight:700;letter-spacing:.06em;padding:1px 6px;border-radius:2px;background:rgba(200,16,46,.09);color:var(--crimson);text-transform:none;}
+.impact .who.gain .dir{background:rgba(47,93,80,.12);color:var(--forest);}
+.impact p{margin-top:6px;font-size:13px;line-height:1.75;color:var(--body);}
+
+/* Freedom score gauge */
+.gauge{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin-top:14px;border:1px solid var(--line);background:#FAFBFC;padding:16px 18px;min-width:0;}
+.gauge .num{text-align:center;padding-right:20px;border-right:1px solid var(--line);flex-shrink:0;}
+.gauge .num b{display:block;font-family:var(--serif);font-size:40px;line-height:1;color:var(--navy);letter-spacing:-.03em;}
+.gauge .num span{display:block;margin-top:5px;font-size:9.5px;font-weight:700;letter-spacing:.1em;color:#8794A1;white-space:nowrap;}
+.gauge .bars{display:grid;gap:7px;min-width:0;}
+.gauge .bar{display:grid;grid-template-columns:76px minmax(0,1fr) 44px;gap:9px;align-items:center;font-size:11.5px;color:#4A5A68;min-width:0;}
+.gauge .bar .tr{height:6px;background:#E6E9EC;border-radius:100px;overflow:hidden;}
+.gauge .bar .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--navy),var(--navy-3));}
+.gauge .bar .vv{text-align:right;font-weight:700;color:var(--navy);font-size:11px;font-variant-numeric:tabular-nums;}
+.score-note{margin-top:10px;font-size:11.5px;line-height:1.7;color:#7A8794;}
+.score-note b{color:var(--navy);}
+.cmp.tg td:last-child{color:var(--body);font-weight:500;}
+.cmp.tg th:nth-child(4){white-space:nowrap;}
+
+/* Policy card score chip */
+.pw-score{margin-left:8px;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.03em;color:#7A8794;padding:3px 7px;border:1px dashed #D8CFBD;border-radius:2px;white-space:nowrap;background:#FDFCF9;}
+.pw-score b{font-family:var(--serif);font-size:11px;color:var(--crimson);margin-left:2px;}
+
+/* Mandate execution table */
+.ch-table{margin-top:22px;border:1px solid rgba(255,255,255,.14);min-width:0;}
+.ch-table table{width:100%;border-collapse:collapse;font-size:12.6px;}
+.ch-table th{background:rgba(255,255,255,.07);color:#E7D3B4;font-family:var(--sans);font-weight:700;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.14);white-space:nowrap;}
+.ch-table td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.09);color:#B9C6D4;line-height:1.65;vertical-align:top;}
+.ch-table tr:last-child td{border-bottom:0;}
+.ch-table td:first-child{color:#fff;font-weight:600;}
+.ch-table .mt{display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:2px;letter-spacing:.03em;white-space:nowrap;}
+.ch-table .mt.d1{background:rgba(200,16,46,.2);color:#F0C3CA;}
+.ch-table .mt.leg{background:rgba(176,141,87,.22);color:#EBD6B4;}
+.ch-table .mt.bud{background:rgba(47,93,80,.32);color:#B8D3C8;}
+.ch-table-cap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:9px;font-size:10.5px;line-height:1.6;color:#8FA3B8;}
+.ch-table-cap b{color:#E7D3B4;font-weight:600;}
+
 /* ---------- Toast ---------- */
 .toast{
   position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);z-index:120;
@@ -743,6 +831,13 @@ ul,ol{margin:0;padding:0;list-style:none;}
   .pw-title-row{gap:8px;}
 }
 
+/* score reasons + mandate mobile tag alignment */
+.score-why{margin-top:10px;display:grid;gap:4px;}
+.score-why li{position:relative;padding-left:11px;font-size:11.6px;line-height:1.65;color:#7A8794;}
+.score-why li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:1px;background:#B9C2CB;}
+.score-why li b{color:var(--navy);font-weight:700;margin-right:6px;}
+.ch-table td:not(:first-child) .mt{justify-self:start;align-self:center;}
+
 /* ---------- Print ---------- */
 @media print{
   @page{margin:14mm 12mm;}
@@ -795,6 +890,54 @@ ul,ol{margin:0;padding:0;list-style:none;}
 .print-only{display:none;}
 .print-masthead{align-items:center;justify-content:space-between;gap:16px;padding-bottom:10px;margin-bottom:16px;border-bottom:1px solid #D8DEE4;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.16em;color:#5A6B7B;text-transform:uppercase;}
 .print-masthead span:last-child{font-weight:500;letter-spacing:.06em;text-transform:none;color:#8794A1;}
+/* ---------- Responsive: report format ---------- */
+@media (max-width:1080px){
+  .method{grid-template-columns:1fr;}
+  .method-col{border-right:0;border-bottom:1px solid #EDE6D8;}
+  .method-col:last-child{border-bottom:0;}
+}
+@media screen and (max-width:760px){
+  .statline{grid-template-columns:1fr 1fr;}
+  .impact{grid-template-columns:1fr;}
+  .gauge{grid-template-columns:1fr;gap:14px;padding:14px 15px;}
+  .gauge .num{padding-right:0;border-right:0;border-bottom:1px solid var(--line);padding-bottom:12px;display:flex;align-items:baseline;justify-content:center;gap:8px;}
+  .gauge .num b{font-size:34px;}
+  .gauge .num span{margin-top:0;}
+  .gauge .bar{grid-template-columns:64px minmax(0,1fr) 40px;}
+  .takeaways li{padding:11px 13px 11px 40px;font-size:13.4px;}
+  .takeaways li::before{left:11px;}
+  .ch-table table{display:block;}
+  .ch-table thead{display:none;}
+  .ch-table tbody,.ch-table tr,.ch-table td{display:block;width:100%;}
+  .ch-table tr{border-bottom:1px solid rgba(255,255,255,.12);padding:4px 0 8px;}
+  .ch-table tr:last-child{border-bottom:0;}
+  .ch-table td{border-bottom:0;padding:5px 14px;font-size:12.2px;}
+  .ch-table td:first-child{font-size:13px;padding-top:9px;}
+  .ch-table td:not(:first-child){display:grid;grid-template-columns:62px minmax(0,1fr);gap:9px;}
+  .ch-table td:not(:first-child)::before{content:attr(data-label);font-size:9px;font-weight:700;letter-spacing:.08em;color:#8FA3B8;text-transform:uppercase;padding-top:2px;}
+  .ch-table td:first-child::before{content:"";}
+  .pw-score{margin-left:0;}
+}
+@media print{
+  .method{box-shadow:none;break-inside:avoid;}
+  .step ul li b,.step p b,.mpanel-head p b,.mpanel-foot b{color:#0D1B2A!important;}
+  .step-no,.ch-table th{color:#7A5C2C!important;}
+  .ch-table table{display:table;}
+  .ch-table thead{display:table-header-group;}
+  .ch-table tbody{display:table-row-group;}
+  .ch-table tr{display:table-row;}
+  .ch-table td{display:table-cell!important;}
+  .ch-table td:not(:first-child)::before{content:none!important;}
+  .ch-table td:not(:first-child) .mt{display:inline-block;}
+  .ch-table{border-color:#D8DEE4;}
+  .ch-table th{background:#F2F4F6;color:#0D1B2A;border-color:#D8DEE4;}
+  .ch-table td{color:#33414F;border-color:#E3E8EC;}
+  .ch-table td:first-child{color:#0D1B2A;}
+  .ch-table-cap{color:#5A6B7B;}
+  .ch-table-cap b{color:#0D1B2A;}
+  .ch-table .mt{background:#EEF1F4!important;color:#0D1B2A!important;}
+  .gauge,.statline,.impact,.takeaways li,.rec-list li{break-inside:avoid;}
+}
 </style>
 </head>
 <body>
@@ -1031,12 +1174,12 @@ ul,ol{margin:0;padding:0;list-style:none;}
           <span class="eyebrow">02 — Issue Briefs</span>
           <h2>표결 전 3분, A4 2~3쪽</h2>
           <div class="section-head-rule">
-            <span>핵심 3줄 요약 · 현황 진단 · 입법 제언</span>
+            <span>Key Takeaways · 수치 근거 · 실행 권고 · 체감 효과</span>
           </div>
         </div>
         <p>
           헤리티지 재단의 원조 모델 그대로, <b>읽는 데 3분</b>이면 되는 정책 브리프입니다.
-          카드를 누르면 <b>3줄 요약 · 현황 진단 · 입법·정책 제언</b>이 한 화면에 열립니다.
+          카드를 누르면 <b>Key Takeaways → 현황·수치 근거 → 실행 권고(소관·조문) → 체감 효과</b>가 한 화면에 열립니다.
         </p>
       </div>
 
@@ -1118,17 +1261,51 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <span class="pw-en">Policy Watch</span>
           </div>
           <p class="pw-dek">
-            정부가 내놓은 법안과 정책을 <b>정부안 요지 → 우파 틀의 비판 → 해결책·대안</b> 3단으로 해부합니다.
-            명분이 아니라 조문과 숫자를 읽고, 규제가 만드는 <b>역인센티브</b>를 찾아 폐지·전환 조항과 대안 설계까지 제시합니다.
+            정부가 내놓은 법안과 정책을 <b>정부안 요지 → 우파 틀의 비판 → 해결책·대안</b> 3단으로 해부하고,
+            헤리티지 보고서의 <b>Key Takeaways · 수치 근거 · 행위자별 권고 · 체감 효과</b> 순서로 다시 정리합니다.
+            명분이 아니라 조문과 숫자를 읽고, 규제가 만드는 <b>역인센티브</b>와 <b>개정 대상 조문·예산</b>까지 제시합니다.
           </p>
         </div>
         <div class="pw-mast-right">
           <span class="pw-issue">Issue 01 · 2026.11.23</span>
-          <span class="pw-issue-meta">정책 6건 · 5개 분야 · 1차 출처 28건</span>
+          <span class="pw-issue-meta">정책 6건 · 5개 분야 · 1차 출처 28건 · 자유지수 채점</span>
           <button class="btn btn-dark btn-sm pw-print" type="button" id="printBtn">
             <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4.5 5.5V2h7v3.5M4.5 11H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1.5M4.5 9h7v5h-7z"/></svg>
             인쇄 · PDF로 저장
           </button>
+        </div>
+      </div>
+
+      <div class="method" aria-label="리포트 방법론 — Heritage 방식">
+        <div class="method-col">
+          <h3>① 5단 구성 — Issue Brief</h3>
+          <p>헤리티지 <b>Backgrounder·Issue Brief</b>의 순서를 그대로 씁니다. 모든 브리프와 정책 분석이 같은 다섯 칸으로 정리됩니다.</p>
+          <ul class="method-list">
+            <li><b>K</b> Key Takeaways 3~4줄</li>
+            <li><b>§</b> 현황 · 법령 · 재정 근거</li>
+            <li><b>→</b> 실행 권고(소관·수단·대상)</li>
+            <li><b>₩</b> 납세자 · 2030 체감 효과</li>
+            <li><b>#</b> 1차 출처 · 각주</li>
+          </ul>
+        </div>
+        <div class="method-col">
+          <h3>② 4축 채점 — 자유지수 0~100</h3>
+          <p>헤리티지 <b>Index of Economic Freedom</b>의 4축을 25점씩, 합계 100점으로 채점합니다. 카드의 점수는 <b>연구소 자체 평가</b>이며, 낮을수록 자유·법치 침해가 큽니다.</p>
+          <ul class="method-list">
+            <li><b>법치</b> 권리의 개인성 · 규칙의 예측가능성</li>
+            <li><b>정부 규모</b> 지출 · 조세 · 보조금</li>
+            <li><b>규제 효율</b> 진입 · 해고 · 가격</li>
+            <li><b>시장 개방</b> 특혜 없는 경쟁</li>
+          </ul>
+        </div>
+        <div class="method-col">
+          <h3>③ 3중 표기 — 사실 · 추계 · 제안</h3>
+          <p><b>Mandate for Leadership</b>처럼 부처별로 문제 → Day-1 조치 → 법률 과제를 나누고, 확인된 사실과 제안을 섞지 않습니다.</p>
+          <ul class="method-list">
+            <li><span class="mk fact">사실</span>법령 · 공식 통계 · 1차 보도</li>
+            <li><span class="mk est">추계</span>가정을 밝힌 연구소 계산</li>
+            <li><span class="mk prop">제안</span>연구소의 입법 · 행정 권고</li>
+          </ul>
         </div>
       </div>
 
@@ -1339,7 +1516,8 @@ ul,ol{margin:0;padding:0;list-style:none;}
         </div>
         <p>
           미국 헤리티지 <b>Mandate for Leadership</b>처럼, 새 정부와 국회가 <b>집권·개원 첫날 바로 집어 들 수 있는</b>
-          설계도입니다. 모든 챕터는 ‘문제 – 첫 조치 – 그 결과 사람들이 어떻게 달라지는가’로 정리했습니다.
+          설계도입니다. 모든 챕터는 ‘문제 – 첫 조치 – 그 결과 사람들이 어떻게 달라지는가’로 정리하고,
+          아래 <b>실행 설계</b> 표에 <b>소관 부처 · 수단(Day-1 대통령령 / 국회 입법 / 예산) · 대상 법령</b>을 명시했습니다.
         </p>
       </div>
 
@@ -1369,7 +1547,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <h3>Ch.1 — 개인과 법치</h3>
             <p>권리의 주체를 집단에서 개인으로 되돌립니다. 성인지 규범·사실적시 명예훼손·플랫폼 검열을 정비하고, 무죄추정과 표현의 자유를 하나의 패키지로 묶습니다.</p>
           </div>
-          <span class="mpanel-tag">3 Tasks</span>
+          <span class="mpanel-tag">3 Steps · 실행 설계</span>
         </div>
         <div class="steps">
           <div class="step">
@@ -1402,6 +1580,18 @@ ul,ol{margin:0;padding:0;list-style:none;}
             </ul>
           </div>
         </div>
+        <div class="ch-table" aria-label="Ch.1 실행 설계">
+          <table>
+            <thead><tr><th>과제</th><th>소관</th><th>수단</th><th>대상 법령 · 지침</th></tr></thead>
+            <tbody>
+              <tr><td>형법 §307② 폐지</td><td data-label="소관">법무부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">형법 개정안</td></tr>
+              <tr><td>수사 공표 · 구속 요건</td><td data-label="소관">법무부 · 검찰</td><td data-label="수단"><span class="mt d1">Day-1 대통령령·지침</span></td><td data-label="대상 법령 · 지침">검찰 수사준칙 · 경찰 수사규칙</td></tr>
+              <tr><td>임시조치 기준 · 통계 공개</td><td data-label="소관">방송미디어통신위원회</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">언론중재법 · 정보통신망법 §44의2</td></tr>
+              <tr><td>성인지 교육 강제 이수</td><td data-label="소관">교육부 · 인사혁신처</td><td data-label="수단"><span class="mt d1">Day-1 대통령령·지침</span></td><td data-label="대상 법령 · 지침">교원연수 · 공무원 교육 지침</td></tr>
+            </tbody>
+          </table>
+          <div class="ch-table-cap"><span><b>수단</b> — Day-1: 대통령령·훈령·고시 / 국회: 법률 개정 / 예산: 추경·본예산</span><span>법령명은 2026.11.23 기준 확인 · 조치 내용은 연구소 제안</span></div>
+        </div>
         <div class="mpanel-foot">
           <span>관련 브리프 — <b>BRIEF 01</b> ‘선한 전체주의’가 된 PC주의</span>
           <span>법률 개정 5건 · 대통령 훈령 2건</span>
@@ -1415,7 +1605,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <h3>Ch.2 — 노동과 기업가정신</h3>
             <p>해고·파견·근로시간 3중 규제와 규모별 차별규제를 걷어내고, 임금을 연공이 아닌 직무와 성과에 연결합니다.</p>
           </div>
-          <span class="mpanel-tag">3 Tasks</span>
+          <span class="mpanel-tag">3 Steps · 실행 설계</span>
         </div>
         <div class="steps">
           <div class="step">
@@ -1448,6 +1638,19 @@ ul,ol{margin:0;padding:0;list-style:none;}
             </ul>
           </div>
         </div>
+        <div class="ch-table" aria-label="Ch.2 실행 설계">
+          <table>
+            <thead><tr><th>과제</th><th>소관</th><th>수단</th><th>대상 법령 · 지침</th></tr></thead>
+            <tbody>
+              <tr><td>파견 네거티브 전환</td><td data-label="소관">고용노동부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">파견법 §5</td></tr>
+              <tr><td>기간제 2→4년</td><td data-label="소관">고용노동부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">기간제법 §4</td></tr>
+              <tr><td>해고 요건 명확화</td><td data-label="소관">고용노동부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">근로기준법 §23 · §24</td></tr>
+              <tr><td>규모별 차별규제 정리</td><td data-label="소관">고용노동부 · 중기부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">근로기준법 부칙 · 시행령</td></tr>
+              <tr><td>특구 노동특례 축소</td><td data-label="소관">기획재정부 · 고용노동부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">초광역특구법 노동특례</td></tr>
+            </tbody>
+          </table>
+          <div class="ch-table-cap"><span><b>수단</b> — Day-1: 대통령령·훈령·고시 / 국회: 법률 개정 / 예산: 추경·본예산</span><span>법령명은 2026.11.23 기준 확인 · 조치 내용은 연구소 제안</span></div>
+        </div>
         <div class="mpanel-foot">
           <span>관련 브리프 — <b>BRIEF 02</b> ‘이중 규제’ 해체법</span>
           <button class="mp-link" type="button" data-open-policy="p2">정부정책 워치 <b>P-02</b> 메가특구 노동특례 →</button>
@@ -1461,7 +1664,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <h3>Ch.3 — 작은 정부와 세대 재건</h3>
             <p>386 지대와 세금 카르텔이 점유한 예산을 회수하고, 연금·재정준칙을 세대 간 계약으로 다시 씁니다.</p>
           </div>
-          <span class="mpanel-tag">3 Tasks</span>
+          <span class="mpanel-tag">3 Steps · 실행 설계</span>
         </div>
         <div class="steps">
           <div class="step">
@@ -1494,6 +1697,19 @@ ul,ol{margin:0;padding:0;list-style:none;}
             </ul>
           </div>
         </div>
+        <div class="ch-table" aria-label="Ch.3 실행 설계">
+          <table>
+            <thead><tr><th>과제</th><th>소관</th><th>수단</th><th>대상 법령 · 지침</th></tr></thead>
+            <tbody>
+              <tr><td>재정준칙 법제화</td><td data-label="소관">기획재정부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">국가재정법</td></tr>
+              <tr><td>보조금 일괄 일몰</td><td data-label="소관">기획재정부</td><td data-label="수단"><span class="mt bud">예산 · 지침</span></td><td data-label="대상 법령 · 지침">보조금 관리에 관한 법률 시행령</td></tr>
+              <tr><td>연금 자동조정장치</td><td data-label="소관">보건복지부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">국민연금법</td></tr>
+              <tr><td>재초환 폐지</td><td data-label="소관">국토교통부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">재건축초과이익 환수에 관한 법률</td></tr>
+              <tr><td>청년 자산 사다리</td><td data-label="소관">금융위 · 국토부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">조특법(ISA) · 청년미래적금</td></tr>
+            </tbody>
+          </table>
+          <div class="ch-table-cap"><span><b>수단</b> — Day-1: 대통령령·훈령·고시 / 국회: 법률 개정 / 예산: 추경·본예산</span><span>법령명은 2026.11.23 기준 확인 · 조치 내용은 연구소 제안</span></div>
+        </div>
         <div class="mpanel-foot">
           <span>관련 브리프 — <b>BRIEF 04</b> ‘성 밖 사람들’을 위한 자산 사다리</span>
           <button class="mp-link" type="button" data-open-policy="p5">정부정책 워치 <b>P-05</b> 예산·연금 →</button>
@@ -1507,7 +1723,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <h3>Ch.4 — 안보와 산업 주권</h3>
             <p>억제력을 정치적 변동에서 떼어내 제도로 굳히고, 원전·전력망·AI 데이터 인프라를 산업 주권의 기반으로 세웁니다.</p>
           </div>
-          <span class="mpanel-tag">3 Tasks</span>
+          <span class="mpanel-tag">3 Steps · 실행 설계</span>
         </div>
         <div class="steps">
           <div class="step">
@@ -1540,13 +1756,26 @@ ul,ol{margin:0;padding:0;list-style:none;}
             </ul>
           </div>
         </div>
+        <div class="ch-table" aria-label="Ch.4 실행 설계">
+          <table>
+            <thead><tr><th>과제</th><th>소관</th><th>수단</th><th>대상 법령 · 지침</th></tr></thead>
+            <tbody>
+              <tr><td>확장억제 문서화</td><td data-label="소관">외교부 · 국방부</td><td data-label="수단"><span class="mt d1">Day-1 대통령령·지침</span></td><td data-label="대상 법령 · 지침">한미 확장억제협의체 연례 문서</td></tr>
+              <tr><td>원전 인허가 단축</td><td data-label="소관">원자력안전위원회 · 산업부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">원자력안전법</td></tr>
+              <tr><td>전력망 · AIDC 입지</td><td data-label="소관">산업통상자원부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">전기사업법 · 송전선로 특례</td></tr>
+              <tr><td>AI 고영향 범위 축소</td><td data-label="소관">과학기술정보통신부</td><td data-label="수단"><span class="mt leg">국회 입법</span></td><td data-label="대상 법령 · 지침">AI 기본법</td></tr>
+              <tr><td>AIDC 요금 · PPA</td><td data-label="소관">산업부 · 한국전력</td><td data-label="수단"><span class="mt d1">Day-1 대통령령·지침</span></td><td data-label="대상 법령 · 지침">전기요금 고시(산업용)</td></tr>
+            </tbody>
+          </table>
+          <div class="ch-table-cap"><span><b>수단</b> — Day-1: 대통령령·훈령·고시 / 국회: 법률 개정 / 예산: 추경·본예산</span><span>법령명은 2026.11.23 기준 확인 · 조치 내용은 연구소 제안</span></div>
+        </div>
         <div class="mpanel-foot">
           <span>관련 브리프 — <b>BRIEF 02·03</b> 규제와 인센티브</span>
           <button class="mp-link" type="button" data-open-policy="p6">정부정책 워치 <b>P-06</b> AI·전력 →</button>
         </div>
       </div>
 
-      <p class="mandate-note">※ 챕터별 상세 법안 조문과 예산 소요는 창간호 PDF(2~3쪽 브리프 묶음)로 제공됩니다. 이 페이지는 1차 프로토타입입니다.</p>
+      <p class="mandate-note">※ 실행 설계의 소관 부처·법령명은 2026년 11월 23일 기준 확인된 것이고, 조치 내용은 연구소 제안입니다. 챕터별 상세 법안 조문과 예산 소요는 창간호 PDF로 제공됩니다. (웹 프로토타입)</p>
     </div>
   </section>
 
@@ -1727,10 +1956,12 @@ ul,ol{margin:0;padding:0;list-style:none;}
       <div class="legal">
         <b>Right is Right · 자유질서연구원</b> — 독립·비영리 민간 연구기관 (설립 준비 중) · 대표 손준영<br />
         본 사이트는 웹 프로토타입 시안입니다. Policy Watch에 인용된 법안·수치·기관명은 2026년 11월 23일 기준 1차 자료로 확인한 내용이며,
-        각 카드의 상세 분석에 출처를 표기했습니다. 계류 법안의 심사 결과는 이후 달라질 수 있습니다.
+        각 카드의 상세 분석에 출처를 표기했습니다. 계류 법안의 심사 결과는 이후 달라질 수 있습니다.<br />
+        보고서 구성(Key Takeaways · 수치 근거 · 실행 권고 · 체감 효과)은 미국 헤리티지 재단의 Issue Brief · Backgrounder 및
+        Mandate for Leadership 형식을 참고했으며, 자유지수는 연구소 자체 채점입니다.
         © 2026 Right is Right. All rights reserved.
       </div>
-      <span class="demo-flag">Prototype · v2</span>
+      <span class="demo-flag">Prototype · v3 · Heritage 방식</span>
     </div>
   </div>
 </footer>
@@ -1767,11 +1998,23 @@ ul,ol{margin:0;padding:0;list-style:none;}
     b1: {
       kicker: 'Issue Brief 01 · 법치·문화',
       title: '‘선한 전체주의’가 된 PC주의와 표현의 자유 회복안',
-      meta: ['2026.11.19', 'A4 3쪽', '이선옥 논지 기반', '자유질서연구원'],
-      summary: [
-        '정체성 집단의 권리를 앞세운 PC 규범이 개인의 양심·발언을 사전에 검열하는 ‘선한 전체주의’로 작동하고 있다.',
-        '성인지 감수성 교육·사실적시 명예훼손·플랫폼 자율규제가 겹치며 자기검열 비용이 개인에게 전가된다.',
-        '처벌 조항을 늘리는 대신 검열의 유인을 없애는 ‘권리 보장 3법’으로 개인의 표현 자유를 복원한다.'
+      meta: ['2026.11.23 개정판', 'Key Takeaways 4', '이선옥 논지 기반', '자유질서연구원'],
+      takeaways: [
+        { b: '핵심은 처벌이 아니라 사전 위축이다.', t: '성인지 ‘감수성’ 기준이 사실 판단을 대체하면, 시민은 말하기 전에 스스로 비용을 계산해 침묵한다. 검열의 비용은 사후 벌금이 아니라 사전 자기검열로 지불된다.' },
+        { b: '사실적시 명예훼손은 진실을 처벌하는 예외 조항이다.', t: '형법 제307조 제2항은 진실을 적시해도 처벌하고, 위법성 조각(제310조)의 입증 부담은 말한 사람에게 있다. 공적 인물을 검증하려는 사람이 ‘공공의 이익’을 스스로 증명해야 한다.' },
+        { b: '플랫폼 임시조치는 절차가 법률에 없어 민간 검열로 작동한다.', t: '삭제 기준·기간·이의절차가 공개되지 않으면 표현의 자유는 사업자의 내부 정책에 종속되고, 그 비용은 이용자에게 전가된다.' },
+        { b: '처벌을 늘리는 대신 검열의 유인을 없앤다.', t: '권리 보장 3법 · 형사특례 2건 · 훈령 3건, 8개 조치로 5년 안에 처리 가능한 순서를 제시한다.' }
+      ],
+      stats: [
+        { v: '§307 ②', k: '사실적시 명예훼손 — 진실이어도 형사처벌', s: '형법' },
+        { v: '§310', k: '위법성 조각 — 공공의 이익 입증 부담은 피고', s: '형법' },
+        { v: '3법', k: '형법 · 언론중재법 · 정보통신망법', s: '연구소 제안' },
+        { v: '8개', k: '3법 + 형사특례 2건 + 훈령 3건', s: '연구소 제안' }
+      ],
+      context: [
+        '<b>조문의 구조.</b> 형법 제307조 제2항은 공연히 사실을 적시해 사람의 명예를 훼손한 자를 1년 이하의 징역·금고 또는 500만원 이하의 벌금에 처한다(제1항 허위사실은 2년). 제310조는 ‘진실한 사실로서 오로지 공공의 이익에 관한 때’ 위법성을 조각하지만, 그 요건의 입증책임은 피고에게 있다.',
+        '<b>구제 수단은 이미 있다.</b> 명예훼손은 민법 제750조·제751조의 불법행위로 손해배상과 위자료를 청구할 수 있고, 언론중재법의 정정보도·반론보도 절차도 있다. 형사처벌이 없으면 피해가 회복되지 않는 구조가 아니다.',
+        '<b>사전검열의 층위.</b> 언론중재법상 임시조치는 법원 결정 절차를 거치지만, 플랫폼의 자체 삭제·노출 제한은 이용약관과 내부 정책으로 이뤄져 기준·기간·이의절차가 공개되지 않는다. 정보통신망법 제44조의2는 임시조치와 이의신청 절차를 두지만, 무엇이 권리침해인지의 판단은 사실상 사업자에게 맡겨져 있다.'
       ],
       diagnosis: [
         '교육·수사·판결 단계에서 ‘감수성’ 기준이 사실 판단을 대체하며, 표현 자체가 위법 리스크가 되었다.',
@@ -1779,12 +2022,28 @@ ul,ol{margin:0;padding:0;list-style:none;}
         '플랫폼의 자율규제·임시조치가 사전검열로 작동하지만, 삭제 기준과 이의절차는 공개되지 않는다.',
         '집단 정체성 기준의 우대·할당은 개인 단위의 평등권과 충돌하며, 역차별 논쟁의 비용을 사회 전체가 치른다.'
       ],
-      proposals: [
-        '<b>형법 제307조2 폐지</b> — 사실적시 명예훼손 처벌 조항을 삭제하고 민사 구제로 일원화.',
-        '<b>공직자·공인 명예훼손 특례</b> — 공적 활동에 대한 비판은 위법성 조각 사유를 폭넓게 인정.',
-        '<b>플랫폼 사전검열 금지법</b> — 임시조치 요건·기간·이의절차를 법률로 명시하고, 삭제 통계를 의무 공개.',
-        '<b>무죄추정 패키지</b> — 수사 단계 공표 제한, 구속 요건 엄격화, 증거 개시 확대를 하나의 법안으로 묶어 처리.',
-        '<b>성인지 교육 의무 재검토</b> — 초중등·공무원 교육의 강제 이수 요건을 사실·법률 중심으로 전환.'
+      recs: [
+        { owner: '대통령 · 법무부', kind: 'd1', items: [
+          { t: '<b>형법 제307조 제2항 폐지 법안</b>을 즉시 입법예고한다.', tg: '대상 — 형법 개정안(법무부)' },
+          { t: '<b>수사 공표·구속 요건</b>을 수사준칙 개정으로 먼저 조인다.', tg: '대상 — 검찰 수사준칙 · 경찰 수사규칙' }
+        ] },
+        { owner: '국회', kind: 'leg', items: [
+          { t: '<b>형법 개정</b> — 제307조 제2항을 삭제하고 제310조의 입증 부담을 완화한다.', tg: '대상 — 형법 §307 ② · §310' },
+          { t: '<b>언론중재법 개정</b> — 임시조치의 요건·기간·이의절차를 명문화하고 삭제 통계를 연 1회 공표한다.', tg: '대상 — 언론중재 및 피해구제 등에 관한 법률' },
+          { t: '<b>정보통신망법 개정</b> — 플랫폼 자율조치의 기준 공개와 이의신청 의무를 둔다.', tg: '대상 — 정보통신망법 §44의2' },
+          { t: '<b>공직자·공인 특례</b> — 공적 활동에 대한 비판은 위법성 조각 사유를 넓게 인정한다.', tg: '대상 — 형법 §310 단서 신설' }
+        ] },
+        { owner: '부처 · 위원회', kind: 'min', items: [
+          { t: '<b>성인지 교육</b>의 강제 이수를 사실·법률 중심의 선택 과정으로 전환한다.', tg: '대상 — 교육부 교원연수 지침 · 인사혁신처 공무원 교육 지침' },
+          { t: '<b>삭제·심의 통계 공표</b> — 플랫폼·방송심의의 조치 건수와 사유를 정기 공개한다.', tg: '대상 — 방송심의규정 · 시행령' },
+          { t: '<b>무죄추정 패키지</b> — 증거개시 확대와 수사 단계 공표 제한을 하나의 법안으로 묶는다.', tg: '대상 — 형사소송법 개정 소요(법무부 검토)' }
+        ] }
+      ],
+      impact: [
+        { who: '청년 · 생활인', dir: 'gain', t: 'SNS·커뮤니티 발언의 법적 리스크가 낮아져 자기검열 비용이 줄어든다.' },
+        { who: '언론 · 학계', dir: 'gain', t: '공적 인물 검증 보도의 기대비용(형사 리스크)이 낮아져 진실을 말할 유인이 회복된다.' },
+        { who: '납세자', dir: 'gain', t: '명예훼손 형사사건 처리 부담이 민사 구제로 옮겨가 사법 자원이 중대 범죄로 돌아간다.' },
+        { who: '플랫폼', dir: 'cost', t: '삭제 기준·통계 공개로 준수비용이 생기지만, 기준이 예측 가능해져 분쟁 비용은 줄어든다.' }
       ],
       sources: [
         { t: '형법 제307조 제2항(사실적시 명예훼손) 현행 조문', d: '국가법령정보센터' },
@@ -1796,11 +2055,23 @@ ul,ol{margin:0;padding:0;list-style:none;}
     b2: {
       kicker: 'Issue Brief 02 · 노동·규제',
       title: '해고는 중간, 파견은 OECD 4위 — 2030 일자리를 막는 ‘이중 규제’ 해체법',
-      meta: ['2026.11.19', 'A4 3쪽', '이병태 논지 기반', '자유질서연구원'],
-      summary: [
-        '정규직 해고 규제는 OECD 38개국 중 16~17위(2.35/6)로 중간 수준이지만, 파견 규제는 4위(4.34)로 최상위권이다.',
-        '기간제 사용기간 2년·파견 업무 열거·근로시간 경직이 겹쳐 기업은 채용 대신 계약과 자동화를 택한다.',
-        '보호 수준을 낮추는 대신 해고 비용의 예측 가능성을 높이고, 파견·기간제를 네거티브로 전환해 신규 채용을 되살린다.'
+      meta: ['2026.11.23 개정판', 'Key Takeaways 4', '이병태 논지 기반', '자유질서연구원'],
+      takeaways: [
+        { b: '병목은 해고가 아니라 파견·기간제다.', t: '정규직 해고 규제는 OECD 38개국 중 16~17위(2.35/6)인데, 파견 규제는 4위(4.34)다. 통념과 실제 지표가 어긋난다.' },
+        { b: '기간제 2년 규칙이 ‘2년 뒤 해고’를 기본값으로 만든다.', t: '2025년 8월 기간제 노동자는 534만 명(23.8%). 사용기간 상한이 계약 연장 대신 교체와 자동화를 합리적 선택으로 만든다.' },
+        { b: '푸는 순서가 결과를 바꾼다.', t: '파견 네거티브 → 기간제 4년 → 해고 요건 명문화 순으로 풀고, 보호는 ‘동일노동’ 원칙으로 유지한다.' },
+        { b: '5년 로드맵 1건, 법률 3건, 하위법령 8건이면 충분하다.', t: '청년 신규 채용의 기대비용을 낮추는 데 필요한 최소 입법 패키지다.' }
+      ],
+      stats: [
+        { v: '2.35', k: '정규직 해고 규제 — OECD 16~17위', s: 'OECD EPL 2025' },
+        { v: '4.34', k: '파견 규제 — OECD 4위', s: 'OECD EPL 2025' },
+        { v: '534만', k: '기간제 노동자 (23.8%)', s: '2025.8 고용 통계' },
+        { v: '2년', k: '기간제 사용기간 상한', s: '기간제법 §4' }
+      ],
+      context: [
+        '<b>무엇을 재는 지표인가.</b> OECD 고용보호법제(EPL) 지표는 정규직 해고(절차·통지기간·해고비용), 기간제, 파견을 각각 0~6점으로 평가한다. 한국은 정규직 2.35(38개국 중 16~17위), 파견 4.34(4위)다. 해고가 어려워서 채용을 못 한다는 설명보다, 쓸 수 있는 인력 조합을 막는 파견·기간제 규제가 더 직접적인 원인이다.',
+        '<b>2년 규칙이 만드는 기본값.</b> 기간제법 제4조는 사용기간 2년을 넘기면 무기계약으로 간주한다(휴직대체 등 예외). 이 규칙은 기업에 ‘2년 시점의 자동 비용’을 만들어, 연장 대신 교체와 자동화를 기본값으로 만든다.',
+        '<b>열거와 경계.</b> 파견법 제5조는 허용 업무를 열거해 신사업에서 필요한 직무 조합을 만들 수 없게 하고, 5인·30인·300인 경계마다 적용이 달라지는 규모별 규제는 ‘일부러 작게’ 운영하는 왜곡을 만든다.'
       ],
       diagnosis: [
         '해고 요건이 판례에 맡겨져 기업은 소송 비용을 예측할 수 없고, 그 불확실성이 채용을 막는다.',
@@ -1808,12 +2079,28 @@ ul,ol{margin:0;padding:0;list-style:none;}
         '기간제 2년 규제는 ‘2년 뒤 해고’를 기본값으로 만든다. 2025년 8월 기간제 노동자는 534만 명(23.8%)이다.',
         '규모별 차별규제는 5인·30인·300인 경계마다 ‘일부러 작게’ 운영하는 왜곡을 만든다.'
       ],
-      proposals: [
-        '<b>해고 요건 명확화</b> — 근로기준법에 ‘정당한 이유’의 판단 기준(경영상·징계상)을 조문으로 규정.',
-        '<b>파견 네거티브 전환</b> — 금지 업무만 열거하고 나머지는 허용, 동일노동 보호는 유지.',
-        '<b>기간제 사용기간 2→4년</b> — 사용사유 제한 없이 기간만 규율하는 현행 구조를 유지하되, 무기계약 전환에 세제 인센티브.',
-        '<b>직무·성과급 전환 지원</b> — 전환 기업에 세액공제와 노무 컨설팅을 3년간 패키지 지원.',
-        '<b>규모별 차별규제 단계적 폐지</b> — 5인 미만 사업장 적용 예외를 5년 로드맵으로 정리.'
+      recs: [
+        { owner: '대통령 · 고용노동부', kind: 'd1', items: [
+          { t: '<b>파견 네거티브 전환 · 기간제 4년 · 규모별 정리</b> 3종을 국정과제로 확정한다.', tg: '대상 — 고용노동부 입법계획 · 규제심사' },
+          { t: '<b>5년 로드맵</b>을 공표하고, 전환 기업에 세제·노무 컨설팅을 붙인다.', tg: '대상 — 고용노동부 지원사업 · 조특법' },
+          { t: '<b>특구 노동특례</b>를 전국 기준으로 흡수해 특구 밖 기업과의 형평을 맞춘다.', tg: '대상 — 초광역특구법 노동특례' }
+        ] },
+        { owner: '국회', kind: 'leg', items: [
+          { t: '<b>파견법 §5 네거티브 전환</b> — 금지 업무만 열거하고 동일노동 보호는 유지.', tg: '대상 — 파견법 §5' },
+          { t: '<b>기간제 사용기간 2→4년</b> — 무기계약 전환에는 세제 인센티브.', tg: '대상 — 기간제법 §4' },
+          { t: '<b>해고 요건 명확화</b> — ‘정당한 이유’의 판단 기준을 조문에 규정.', tg: '대상 — 근로기준법 §23 · §24' },
+          { t: '<b>규모별 차별규제 단계적 폐지</b> — 5년 로드맵을 부칙에 명시.', tg: '대상 — 근로기준법 부칙 · 시행령' }
+        ] },
+        { owner: '부처 · 위원회', kind: 'min', items: [
+          { t: '<b>직무·성과급 전환</b> 지원을 3년 패키지로 설계한다.', tg: '대상 — 고용노동부 노무 컨설팅 · 세액공제' },
+          { t: '<b>청년 채용 세제</b>를 신규 채용 증가분에 연동한다.', tg: '대상 — 조세특례제한법' }
+        ] }
+      ],
+      impact: [
+        { who: '청년', dir: 'gain', t: '첫 일자리의 진입 문턱이 낮아지고, 계약직 순환 대신 정규 전환 경로가 생긴다.' },
+        { who: '중소 · 서비스업', dir: 'gain', t: '필요한 직무 조합을 스스로 만들 수 있어 인력 운용의 자유가 커진다.' },
+        { who: '기존 정규직', dir: 'cost', t: '내부자 보호의 상대적 프리미엄이 줄어든다. 개혁의 정치적 반대가 여기서 나온다.' },
+        { who: '납세자', dir: 'gain', t: '실업·비활동 인구 지원에 쓰이는 예산 부담이 줄어든다.' }
       ],
       sources: [
         { t: 'OECD Employment Protection Legislation Database — 2025 EPL 지표', d: '2026.7', u: 'https://www.oecd.org/en/data/datasets/oecd-indicators-of-employment-protection.html' },
@@ -1825,11 +2112,23 @@ ul,ol{margin:0;padding:0;list-style:none;}
     b3: {
       kicker: 'Issue Brief 03 · 인센티브',
       title: '성장을 벌주는 피터팬 증후군: 기업·공공 인센티브 재설계',
-      meta: ['2026.11.20', 'A4 2쪽', '자유질서연구원 자체 연구', '정책설계팀'],
-      summary: [
-        '기업이 커질수록 규제·세제·승계 부담이 커지는 구조가 재투자 대신 현금 축적과 폐업을 합리적 선택으로 만든다.',
-        '공공기관·공무원 보수는 성과와 무관한 연공 구조로, 잘해도 더해지지 않고 못해도 줄지 않는다.',
-        '성과가 보상되는 규칙을 세우면 성장은 벌이 아니라 이익이 되고, 청년은 ‘안정’ 대신 ‘도전’을 계산하게 된다.'
+      meta: ['2026.11.23 개정판', 'Key Takeaways 4', '자유질서연구원 자체 연구', '정책설계팀'],
+      takeaways: [
+        { b: '성장을 벌주는 세 가지가 있다.', t: '커질수록 오르는 세율, 성과와 무관한 보수, 실패를 오래 기억하는 금융이다. 셋이 겹치면 재투자 대신 현금 축적과 폐업이 합리적 선택이 된다.' },
+        { b: '2026년 세법은 ‘정책 리스크’를 키웠다.', t: '법인세 전 구간 +1%p, 고배당 분리과세는 3년 한시다. 3년 뒤 세율이 오를 수 있다면 기업은 지금 배당과 투자를 늘리지 않는다.' },
+        { b: '승계는 세금 문제가 아니라 투자 문제다.', t: '가업상속공제(상속세및증여세법 §18의2)를 고용·투자 실적과 연동하면, 승계가 ‘유지’가 아니라 ‘확장’의 유인이 된다.' },
+        { b: '공공기관 보수를 성과에 연결하면 예산도 따라온다.', t: '경영평가 등급과 기관장·임직원 성과급·예산을 직접 연결하면 잘한 조직이 커지고 못한 조직이 줄어든다.' }
+      ],
+      stats: [
+        { v: '+1%p', k: '2026년 법인세 전 구간 인상', s: '법인세법 개정' },
+        { v: '3년', k: '고배당 분리과세 일몰(2026~2028)', s: '조특법' },
+        { v: '§18의2', k: '가업상속공제 — 사후 요건이 복잡', s: '상속세및증여세법' },
+        { v: '5년', k: '공공부문 직무급 전환 로드맵', s: '연구소 제안' }
+      ],
+      context: [
+        '<b>세제.</b> 법인세율 인상은 세후 수익률을 낮춰 회수기간이 긴 신규 투자부터 잘라낸다. 고배당 분리과세는 방향이 옳지만 3년 일몰과 복잡한 요건(배당성향 40% 이상 또는 25% 이상이면서 배당금 10% 이상 증가)이 ‘3년 뒤 세율 상승’ 기대를 만들어 지금의 배당을 미루게 한다.',
+        '<b>보수.</b> 공공기관 경영평가는 등급과 보수·예산의 연결이 느슨해 개선 유인이 약하다. 성과급 상한·차등 제한은 우수 인력의 보상을 눌러 핵심 인재를 민간·해외로 내보낸다.',
+        '<b>승계·재창업.</b> 가업상속공제는 사후 요건이 복잡해 계획 자체를 포기하게 하고, 실패 이력의 금융·입찰 불이익 기간이 길어 재창업을 어렵게 한다. 실패의 비용이 크면 도전은 줄고, 도전이 줄면 성장도 줄어든다.'
       ],
       diagnosis: [
         '가업승계·상속 부담이 기업의 장기 투자 결정을 왜곡하고, 승계를 포기한 기업은 매각·폐업으로 이탈한다.',
@@ -1837,12 +2136,27 @@ ul,ol{margin:0;padding:0;list-style:none;}
         '공공기관 경영평가가 보수·예산과 느슨하게 연결돼 개선 유인이 약하고 방만 운영이 반복된다.',
         '실패 시 회수·연대보증·신용 불이익이 커 재창업이 어렵고, 그 비용이 다시 ‘도전 회피’로 되돌아온다.'
       ],
-      proposals: [
-        '<b>성과·직무급 로드맵</b> — 공공부문부터 5년 내 직무급 전환, 성과급 상한 단계적 폐지.',
-        '<b>가업승계·재투자 세제</b> — 승계 공제 요건을 고용·투자 실적과 연동하고, 재투자 유보금 과세를 이연.',
-        '<b>공공기관 보수 연동</b> — 경영평가 등급과 기관장·임직원 성과급을 직접 연결.',
-        '<b>규제 샌드박스 상시화</b> — 신사업 실증의 기본값을 ‘허용’으로 두고 사후 규제를 설계.',
-        '<b>재창업 안전망</b> — 실패 이력의 금융·입찰 불이익 기간을 단축하고 재창업 보증 한도를 확대.'
+      recs: [
+        { owner: '대통령 · 기획재정부', kind: 'd1', items: [
+          { t: '<b>공공기관 경영평가–보수 연동 지침</b>을 개정한다.', tg: '대상 — 기획재정부 공공기관 운영 지침' },
+          { t: '<b>규제 샌드박스 상시화</b> — 신사업 실증의 기본값을 ‘허용’으로 둔다.', tg: '대상 — 규제심사 · 산업부 실증 지침' }
+        ] },
+        { owner: '국회', kind: 'leg', items: [
+          { t: '<b>법인세율 환원</b> — 2억 이하 9%·200억 이하 19%로 되돌려 중소·중견 투자 여력을 살린다.', tg: '대상 — 법인세법 §55' },
+          { t: '<b>배당 분리과세 상시화</b> — 일몰 삭제, 요건을 배당성향 25% 단일 기준으로.', tg: '대상 — 조세특례제한법' },
+          { t: '<b>가업상속공제 정비</b> — 고용·투자 실적과 연동, 사후 요건 단순화.', tg: '대상 — 상속세및증여세법 §18의2' },
+          { t: '<b>재창업 안전망</b> — 실패 이력의 금융·입찰 불이익 기간 단축, 보증 한도 확대.', tg: '대상 — 신용보증기금법 · 조달사업법' }
+        ] },
+        { owner: '부처 · 위원회', kind: 'min', items: [
+          { t: '<b>직무·성과급 5년 로드맵</b> — 공공부문부터 전환하고 성과급 상한을 단계적으로 폐지.', tg: '대상 — 인사혁신처 보수 지침' },
+          { t: '<b>재투자 유보금 과세 이연</b> — 투자 실적과 연동해 이연 범위를 정한다.', tg: '대상 — 조특법 시행령' }
+        ] }
+      ],
+      impact: [
+        { who: '기업 · 투자자', dir: 'gain', t: '세후 수익률이 회복되고 세율 예측이 가능해져 장기 투자의 할인율이 내려간다.' },
+        { who: '청년', dir: 'gain', t: '임금이 연공이 아니라 성과와 연결되면 노력의 수익률이 올라간다.' },
+        { who: '공공기관 이용자', dir: 'gain', t: '성과가 보수·예산에 연결되면 서비스 개선의 유인이 생긴다.' },
+        { who: '기존 임직원 · 기득권', dir: 'cost', t: '연공 프리미엄과 성과급 상한이 사라지면 단기 소득이 조정된다.' }
       ],
       sources: [
         { t: '조세특례제한법 일부개정법률(법률 제21223호) — 가업승계·재투자 관련 조항', d: '2025.12.23' },
@@ -1854,11 +2168,23 @@ ul,ol{margin:0;padding:0;list-style:none;}
     b4: {
       kicker: 'Issue Brief 04 · 정치·세대',
       title: '좌파 프레임을 깨는 신우파의 언어: ‘성 밖 사람들’을 위한 자산 사다리',
-      meta: ['2026.11.20', 'A4 3쪽', '임건순 논지 기반', '자유질서연구원'],
-      summary: [
-        '돌봄·격차·권리의 언어로 방어하는 한 보수는 늘 ‘반대하는 쪽’으로 남는다. 언어의 주도권을 되찾아야 한다.',
-        '386 도덕강박과 기득권 인질정치를 끝내고, 시장우파·상인우파의 언어로 ‘성 밖 사람들’과 연대한다.',
-        '감세·자산 형성·주거·연금을 하나의 ‘2030 세대 계약’으로 묶어, 성장의 이익이 청년에게 도달하게 한다.'
+      meta: ['2026.11.23 개정판', 'Key Takeaways 4', '임건순 논지 기반', '자유질서연구원'],
+      takeaways: [
+        { b: '보수는 언어의 주도권을 잃었다.', t: '복지·격차의 어휘를 상대가 독점한 결과, 감세는 늘 ‘부자 감세’로 번역되고 청년의 주거·자산 문제는 후순위로 밀린다.' },
+        { b: '386의 도덕강박과 기득권 인질정치를 끝낸다.', t: '시장우파·상인우파의 언어로 ‘성 밖 사람들’(자영업·소상공인·프리랜서·청년)과 연대해야 한다.' },
+        { b: '개혁을 하나의 ‘2030 세대 계약’으로 묶어야 이익이 도달한다.', t: '감세·자산형성·주거·연금이 각개 법안으로 흩어지면 청년에게는 ‘위험만 있는 개혁’으로 보인다.' },
+        { b: '배경은 숫자다.', t: '보험료율 13%(2033년), 소득대체율 43%, 기금 소진 2071년(수익률 5.5% 가정) — 세대 간 부담의 형평이 정면으로 걸려 있다.' }
+      ],
+      stats: [
+        { v: '13%', k: '국민연금 보험료율(2033년)', s: '국민연금법' },
+        { v: '43%', k: '소득대체율', s: '국민연금법' },
+        { v: '2071', k: '기금 소진 전망(수익률 5.5% 가정)', s: '재정계산' },
+        { v: '727.9조', k: '2026년 총지출', s: '2026 예산' }
+      ],
+      context: [
+        '<b>연금.</b> 2026년 개혁은 모수(보험료율·소득대체율)만 조정했고, 인구구조를 반영하는 자동조정장치는 빠졌다. 2071년 전망은 수익률 5.5% 가정에 기대 있어, 청년 세대가 부담하는 위험의 크기가 확정되지 않았다.',
+        '<b>주거와 자산.</b> 청년 자산 형성의 병목은 저축 의지가 아니라 집값·세금·규제다. 3년 1,800만원 적립보다 주택 공급과 세제의 수익률이 크다. 재건축초과이익 환수처럼 공급을 늦추는 규제는 결국 청년의 주거비로 청구된다.',
+        '<b>언어와 조직.</b> 같은 정책도 ‘누구를 위한 것인가’ 프레임에서 진다. 생활인(자영업·소상공인·프리랜서)의 이해를 조직하는 상설 채널이 없어 규제 완화의 정치적 동력이 약하다.'
       ],
       diagnosis: [
         '복지·격차 담론의 어휘를 상대가 독점한 결과, 보수는 감세를 말할 때마다 ‘부자 감세’로 번역된다.',
@@ -1866,12 +2192,26 @@ ul,ol{margin:0;padding:0;list-style:none;}
         '노동시장·주거·연금 개혁이 각개 법안으로 흩어져, 청년에게는 ‘위험만 있는 개혁’으로 보인다.',
         '생활인(자영업·소상공인·프리랜서)의 이해가 조직되지 않아, 규제 완화의 정치적 동력이 약하다.'
       ],
-      proposals: [
-        '<b>청년 자산형성계좌</b> — 근로·저축 매칭과 ISA 확대를 결합해 첫 자산 형성 경로를 만든다.',
-        '<b>주택공급 네거티브</b> — 용도·밀도·임대 규제를 원칙 허용으로 전환하고, 공급 실적을 공개한다.',
-        '<b>연금 세대 계약</b> — 재정계산 전면 공개와 세대별 부담·급여 형평 원칙을 법에 명시.',
-        '<b>‘성 밖 사람들’ 정책 연합</b> — 소상공인·프리랜서·청년 단체와 공동 의제를 만드는 상설 협의체.',
-        '<b>언어 전략</b> — ‘감세’가 아니라 ‘내 몫을 남기는 규칙’, ‘규제 완화’가 아니라 ‘시작할 수 있는 나라’로 번역.'
+      recs: [
+        { owner: '대통령 · 복지부 · 국토부', kind: 'd1', items: [
+          { t: '<b>연금 재정계산 전면 공개</b> — 3년 주기 공표를 지침으로 확정한다.', tg: '대상 — 보건복지부 국민연금 재정계산' },
+          { t: '<b>청년 자산형성 시범</b> — 적금 매칭보다 주거·ISA 세제에 무게를 둔다.', tg: '대상 — 금융위 · 국토부 시범사업' }
+        ] },
+        { owner: '국회', kind: 'leg', items: [
+          { t: '<b>국민연금법 개정</b> — 자동조정장치와 세대별 보험료 차등.', tg: '대상 — 국민연금법' },
+          { t: '<b>청년 자산 사다리</b> — ISA 확대와 청년형 저축 세제.', tg: '대상 — 조세특례제한법' },
+          { t: '<b>재초환 폐지 또는 10% 단일</b> — 장기보유 1주택자 감면.', tg: '대상 — 재건축초과이익 환수에 관한 법률' }
+        ] },
+        { owner: '부처 · 위원회', kind: 'min', items: [
+          { t: '<b>‘성 밖 사람들’ 상설 협의체</b> — 소상공인·프리랜서·청년 단체와 공동 의제.', tg: '대상 — 중기부 · 고용부 협의체' },
+          { t: '<b>언어 전략 문서화</b> — ‘감세’가 아니라 ‘내 몫을 남기는 규칙’으로 번역한다.', tg: '대상 — 연구소 · 정책 커뮤니케이션' }
+        ] }
+      ],
+      impact: [
+        { who: '청년', dir: 'gain', t: '저축·투자·주거의 자산 사다리가 다시 놓이고, 연금 부담의 크기가 공개된다.' },
+        { who: '386 · 기성세대', dir: 'cost', t: '급여·부담의 조정과 기득권 인질정치의 종료를 받아들여야 한다.' },
+        { who: '자영업 · 프리랜서', dir: 'gain', t: '규제 완화와 세제 개편의 정치적 동력이 생겨 진입장벽이 낮아진다.' },
+        { who: '보수 정치', dir: 'gain', t: '‘반대하는 쪽’이 아니라 ‘시작할 수 있는 나라’를 말하는 연합이 만들어진다.' }
       ],
       sources: [
         { t: '국민연금법 일부개정법률 — 보험료율·소득대체율·지급보장', d: '2026.1.1 시행' },
@@ -2002,14 +2342,14 @@ ul,ol{margin:0;padding:0;list-style:none;}
         ['결과', '신규 투자·상장·거래 축소 → 세수는 예상보다 덜 걷히고 성장은 둔화']
       ],
       fix: [
-        ['폐지', '<b>법인세</b> — 인상을 철회하고, 최소한 200억 이하 구간은 9%로 되돌려 중소·중견 투자 여력을 살린다.'],
+        ['폐지', '<b>법인세</b> — 인상을 철회하고, 2억 이하 9%·200억 이하 19%로 되돌려 중소·중견 투자 여력을 살린다.'],
         ['전환', '<b>배당 분리과세</b> — 일몰을 삭제하고 요건을 단순화(배당성향 25% 단일 기준). 50억 초과 30%는 유지.'],
         ['폐지', '<b>증권거래세</b> — 단계적으로 폐지하고 양도차익 과세로 일원화. 거래에는 벌, 이익에는 세금.'],
         ['전환', '<b>상속세</b> — 유산취득세 전환 + 자녀공제 5억 + 최고세율 40% + 가업승계 공제 확대(고용·투자 연동).'],
         ['신설', '<b>세율 예고제</b> — 주요 세율은 5년 예고, 변경 시 사전 예고를 법률에 명시.']
       ],
       cmp: [
-        ['법인세', '+1%p(10·20·22·25%)', '200억 이하 9% 유지, 인상 철회', '투자 회복'],
+        ['법인세', '+1%p(10·20·22·25%)', '2억 9%·200억 19% 환원', '투자 회복'],
         ['배당 분리과세', '14~30%, 3년 한시', '상시화·요건 단순화', '배당·환류 예측'],
         ['거래세', '0.15→0.20%', '단계 폐지 + 양도차익 과세', '거래·유동성'],
         ['상속세', '50%·자녀 5천만원', '유산취득세, 자녀 5억, 40%', '승계·투자']
@@ -2163,6 +2503,137 @@ ul,ol{margin:0;padding:0;list-style:none;}
     }
   };
 
+  /* ---------------- Policy Watch 보고서 부속 데이터 ----------------
+     자유지수: Heritage Index of Economic Freedom의 4축(법치·정부 규모·규제 효율·시장 개방)을
+     각 25점, 합계 100점으로 채점한 연구소 자체 평가. 점수가 낮을수록 자유·법치 침해가 크다. */
+  var POLICY_EXTRA = {
+    p1: {
+      score: { total: 44, dims: [
+        { k: '법치', v: 9, why: '사용자 범위가 해석지침에 위임돼 예측 불가' },
+        { k: '정부 규모', v: 15, why: '교섭 의무 확대로 기업 비용 증가' },
+        { k: '규제 효율', v: 9, why: '불법 쟁의 비용이 기업·소비자로 이전' },
+        { k: '시장 개방', v: 11, why: '하도급 단가로 비용이 되돌아옴' }
+      ] },
+      targets: [
+        ['노동조합법 §2 사용자 정의', '실질적 지배·결정(해석지침 ‘구조적 통제’)', '법률에 요건 열거(임금·근로시간·작업방식 직접 결정 + 계약상 지배)', '고용노동부'],
+        ['노동조합법 §3 손배 청구', '6개 기준 책임비율·감면·면제', '점거·폭력·설비손괴는 제한·감면 적용 제외', '법무부·고용노동부'],
+        ['노조 책임 규범', '회계공시·비밀투표 규정 없음', '회계공시·쟁의행위 비밀투표 의무 신설', '고용노동부'],
+        ['하도급 대금 조정', '원청 교섭 비용 조정 근거 없음', '교섭 비용·단가 조정 근거 신설', '공정거래위원회']
+      ],
+      costs: [
+        { who: '기업 · 원청', dir: 'cost', t: '사용자 범위가 판례·해석에 따라 달라져 교섭·소송 비용을 계산할 수 없다.' },
+        { who: '협력업체 · 청년', dir: 'cost', t: '원청의 교섭 비용이 하도급 단가로 되돌아와 하청의 임금·채용 여력이 줄어든다.' },
+        { who: '소비자', dir: 'cost', t: '생산 차질과 교섭 비용이 가격으로 전가된다.' },
+        { who: '노조', dir: 'gain', t: '쟁의 손배 리스크가 낮아져 파업의 기대비용이 내려간다.' }
+      ]
+    },
+    p2: {
+      score: { total: 40, dims: [
+        { k: '법치', v: 8, why: '규칙이 보편 원칙이 아니라 특구 지정 특혜가 됨' },
+        { k: '정부 규모', v: 8, why: '주 4.5일 보조금·지역 전기요금 보전' },
+        { k: '규제 효율', v: 14, why: '정산기간·기간제 완화는 방향이 옳으나 특구 한정' },
+        { k: '시장 개방', v: 10, why: '입지·지원금이 수익을 좌우' }
+      ] },
+      targets: [
+        ['초광역특구법 노동특례', '특구 소득 상위 3%에 52시간·가산수당 예외', '전국·업종 네거티브 + 법정 최소선(연속근로·야간 11시간)', '기획재정부·고용노동부'],
+        ['근로기준법 §52 선택적 근로시간제', '정산기간 1개월(특구 6개월)', '6개월 전국 + 최소선 유지', '고용노동부'],
+        ['기간제법 §4 · 파견법 §5', '2년·파견 업무 열거(특구 확대)', '4년·네거티브 전국 적용 + 동일노동 보호', '고용노동부'],
+        ['주 4.5일 지원금', '중소기업 재정 지원', '폐지 → 근로시간저축계좌·유연근무 세제', '중기부·기획재정부'],
+        ['최저임금 고시', '10,320원(2.9%↑)', '생산성 연동 규칙 + 청년·지역 예외', '최저임금위원회']
+      ],
+      costs: [
+        { who: '특구 밖 중소기업', dir: 'cost', t: '같은 인력으로 경쟁할 수 없어 입지·투자 결정이 정치적 배분에 종속된다.' },
+        { who: '청년 · 저숙련', dir: 'cost', t: '최저임금 인상이 진입 문턱을 높이고, 자동화가 먼저 오는 자리는 소규모 서비스업이다.' },
+        { who: '납세자', dir: 'cost', t: '주 4.5일 지원금은 세금으로 근로시간 단축 비용을 사는 구조이고, 지원이 끊기면 원상회귀한다.' },
+        { who: '특구 입주기업', dir: 'gain', t: '52시간 예외·정산기간 확대로 인력 운용의 유연성이 커진다.' }
+      ]
+    },
+    p3: {
+      score: { total: 52, dims: [
+        { k: '법치', v: 16, why: '입법 절차는 정상, 다만 한시·복잡 요건이 불확실성' },
+        { k: '정부 규모', v: 6, why: '법인세·교육세·거래세 동시 인상' },
+        { k: '규제 효율', v: 18, why: '자본비용 상승으로 신규 투자 위축' },
+        { k: '시장 개방', v: 12, why: '거래세가 거래량을 줄이고 보유 편향' }
+      ] },
+      targets: [
+        ['법인세법 §55 세율', '10·20·22·25%', '2억 이하 9%·200억 이하 19% 환원, 인상 철회', '기획재정부'],
+        ['조특법 고배당 분리과세', '14~30%, 2026~2028 한시', '일몰 삭제·요건 단순화(배당성향 25%)', '기획재정부'],
+        ['증권거래세법', '0.15→0.20%', '단계 폐지 + 양도차익 과세 일원화', '기획재정부'],
+        ['상속세 및 증여세법', '최고 50%·자녀 5,000만원', '유산취득세 + 자녀 5억 + 최고 40%', '기획재정부'],
+        ['세율 예고', '없음', '주요 세율 5년 예고제 법제화', '기획재정부·국회']
+      ],
+      costs: [
+        { who: '투자 · 주주', dir: 'cost', t: '세후 수익률이 낮아져 회수기간이 긴 신규 투자부터 줄어든다.' },
+        { who: '근로자 · 소비자', dir: 'cost', t: '법인세 부담은 투자·임금·소비로 나뉘어 귀착된다.' },
+        { who: '거래 · 유동성', dir: 'cost', t: '거래세 인상은 거래량을 줄이고 보유 편향을 만든다.' },
+        { who: '재정', dir: 'gain', t: '단기 세수는 늘지만 투자·거래 위축으로 예상보다 덜 걷힌다(연구소 추계).' }
+      ]
+    },
+    p4: {
+      score: { total: 33, dims: [
+        { k: '법치', v: 7, why: '미실현 이익 과세·토허구역으로 재산권 예측성 훼손' },
+        { k: '정부 규모', v: 12, why: '부담금·거래비용이 민간으로 이전' },
+        { k: '규제 효율', v: 6, why: '공급 규제 유지로 착공·이주 지연' },
+        { k: '시장 개방', v: 8, why: '전세의 월세화로 임차 비용 상승' }
+      ] },
+      targets: [
+        ['재건축초과이익 환수법', '초과이익 8,000만원 초과 10~50%', '폐지 또는 10% 단일·장기보유 감면', '국토교통부'],
+        ['주택법 · 금융 규제', 'LTV 40%·토허구역 전역', '다주택·법인 표적 + 실수요 자동 승인', '금융위·국토부'],
+        ['도시정비법 시행령', '안전진단·용적률·분양가 규제', '네거티브 전환, 착공 절차 1년 단축', '국토교통부'],
+        ['주택임대차보호법', '계약갱신청구권·전월세상한제', '폐지 또는 4년+시장가 갱신', '법무부·국토부']
+      ],
+      costs: [
+        { who: '청년 · 임차인', dir: 'cost', t: '전세→월세 전환이 앞당겨져 주거비가 오른다.' },
+        { who: '실수요자', dir: 'cost', t: '토허구역·자금조달계획서로 이사·직장 이동 비용이 늘어난다.' },
+        { who: '조합원 · 소유자', dir: 'cost', t: '미실현 이익에 과세해 사업성이 악화되면 착공이 늦어진다.' },
+        { who: '재정', dir: 'gain', t: '부담금 수입은 단기적으로 늘지만 공급 감소로 주거 안정 비용이 커진다.' }
+      ]
+    },
+    p5: {
+      score: { total: 48, dims: [
+        { k: '법치', v: 14, why: '연금 지급보장 명문화는 법적 안정성 제고' },
+        { k: '정부 규모', v: 4, why: '지출 증가율이 명목성장률을 상회' },
+        { k: '규제 효율', v: 16, why: '보조금·매칭사업이 자원 배분을 왜곡' },
+        { k: '시장 개방', v: 14, why: '현금성 지원이 민간 저축·투자를 대체' }
+      ] },
+      targets: [
+        ['국가재정법', '재정준칙 없음', '지출 증가율 상한·예외(국회 2/3 동의)', '기획재정부'],
+        ['보조금 관리에 관한 법률', '보조금·준조세의 정치적 고정화', '일괄 일몰·성과평가', '기획재정부'],
+        ['국민연금법', '13%·43%, 자동조정 없음', '자동조정 + 세대별 차등 + 3년 재정계산', '보건복지부'],
+        ['청년미래적금 · ISA', '적금 6~12% 매칭', '주거·규제 개혁 + ISA·연금저축 세제', '금융위원회'],
+        ['국회 예산 심사', '세대별 부담 추계 없음', '주요 법안 세대 회계 첨부 의무', '국회예산정책처']
+      ],
+      costs: [
+        { who: '미래 세대', dir: 'cost', t: '오늘의 적자와 이자가 다음 세대의 가처분소득을 줄인다.' },
+        { who: '납세자', dir: 'cost', t: '보조금·지역화폐는 사용처를 정치적으로 정해 일회성 소비로 흐르기 쉽다.' },
+        { who: '청년', dir: 'cost', t: '3년 1,800만원 적립보다 집값·세금·규제 완화의 수익률이 크다.' },
+        { who: '연금 가입자', dir: 'gain', t: '지급보장 명문화로 노후소득의 법적 안정성은 높아졌다.' }
+      ]
+    },
+    p6: {
+      score: { total: 35, dims: [
+        { k: '법치', v: 10, why: '고영향 범위·의무가 대통령령에 위임' },
+        { k: '정부 규모', v: 10, why: '지역별 요금 인하·전용 요금제가 특혜로 배분' },
+        { k: '규제 효율', v: 6, why: '출시 전 검토·문서 보관이 작은 회사에 상대적으로 무겁다' },
+        { k: '시장 개방', v: 9, why: '입지·요금 협상이 경쟁을 대체' }
+      ] },
+      targets: [
+        ['AI 기본법 고영향 AI', '10개 영역 열거 + 대통령령 위임', '법률 축소 열거 + 사후 책임', '과학기술정보통신부'],
+        ['AI 기본법 사업자 의무', '문서 5년 보관·게시, 과태료 3,000만원', '사전승인 금지·사후 시정명령 중심', '과학기술정보통신부'],
+        ['전기사업법 · 전기요금 고시', '지역별 산업용 -10%, AIDC 전용 요금', '직접 PPA·도매가격·혼잡 신호', '산업통상자원부·한전'],
+        ['12차 전기본 수요', 'AIDC 4.0→11.9GW 상향', '수전계약 체결 사업만 수요 반영', '산업부·전력거래소'],
+        ['원자력안전법', '인허가 병목', '계속운전·수출 인허가 특례', '원자력안전위원회']
+      ],
+      costs: [
+        { who: 'AI 스타트업', dir: 'cost', t: '출시 전 서류·확인 비용과 지연이 생기고, 작은 회사에 상대적으로 무겁다.' },
+        { who: '국민 · 한전', dir: 'cost', t: '지역별 요금 인하는 한전 적자, 즉 국민 부담으로 보전된다.' },
+        { who: '전력 소비자', dir: 'cost', t: '미수전 신청에 기댄 30GW 전망은 발전·송전 과잉투자로 이어진다.' },
+        { who: '대기업 · AIDC', dir: 'gain', t: '전용 요금제와 입지 특혜로 협상 여지가 생긴다.' }
+      ]
+    }
+  };
+
+
   /* ---------------- Toast ---------------- */
   var toastEl = $('#toast');
   var toastTimer = null;
@@ -2267,13 +2738,26 @@ ul,ol{margin:0;padding:0;list-style:none;}
     var d = BRIEFS[id];
     if (!d) return;
     var html = '';
-    html += '<div class="modal-block"><h4>3줄 핵심 요약</h4><ul class="three">' +
-      d.summary.map(function (s) { return '<li><span>' + s + '</span></li>'; }).join('') + '</ul></div>';
-    html += '<div class="modal-block"><h4>현황 진단</h4><ul class="diagnosis">' +
-      d.diagnosis.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul></div>';
-    html += '<div class="modal-block"><h4>입법 · 정책 제언</h4><ul class="proposals">' +
-      d.proposals.map(function (s) { return '<li><span>' + s + '</span></li>'; }).join('') + '</ul></div>';
-    html += '<div class="modal-block"><h4>근거 · 참고 <span class="h4sub">' + d.sources.length + '건</span></h4><ol class="sources">' + sourcesHtml(d.sources) + '</ol></div>';
+    html += '<div class="modal-block"><h4>Key Takeaways <span class="h4sub">3분 요약 · ' + d.takeaways.length + '개</span></h4><ul class="takeaways">' +
+      d.takeaways.map(function (k) { return '<li><b>' + k.b + '</b>' + k.t + '</li>'; }).join('') + '</ul></div>';
+    html += '<div class="modal-block"><h4>현황과 수치 근거 <span class="h4sub">Statutory &amp; Fiscal Context</span></h4>' +
+      '<div class="statline">' + d.stats.map(function (t) {
+        return '<div><div class="sv">' + t.v + '</div><div class="sk">' + t.k + '</div><div class="ss">' + t.s + '</div></div>';
+      }).join('') + '</div>' +
+      '<ul class="ctx">' + d.context.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul></div>';
+    html += '<div class="modal-block"><h4>진단 <span class="h4sub">무엇이 잘못됐나</span></h4><ul class="diagnosis">' +
+      d.diagnosis.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul></div>';
+    html += '<div class="modal-block"><h4>실행 권고 <span class="h4sub">누가 · 무엇을 · 어느 조문에</span></h4><div class="recs">' +
+      d.recs.map(function (g) {
+        return '<div class="rec-group"><div class="rec-head"><span class="who ' + g.kind + '">' + g.owner + '</span><span>' + g.items.length + '개 조치</span></div><ul class="rec-list">' +
+          g.items.map(function (it) { return '<li>' + it.t + '<span class="tg">' + it.tg + '</span></li>'; }).join('') + '</ul></div>';
+      }).join('') + '</div></div>';
+    html += '<div class="modal-block"><h4>체감 효과 <span class="h4sub">누가 얻고 누가 내는가</span></h4><div class="impact">' +
+      d.impact.map(function (im) {
+        return '<div><div class="who' + (im.dir === 'gain' ? ' gain' : '') + '">' + im.who +
+          '<span class="dir">' + (im.dir === 'gain' ? '이득' : '비용') + '</span></div><p>' + im.t + '</p></div>';
+      }).join('') + '</div></div>';
+    html += '<div class="modal-block"><h4>근거 · 참고 <span class="h4sub">1차 자료 ' + d.sources.length + '건</span></h4><ol class="sources">' + sourcesHtml(d.sources) + '</ol></div>';
     html += '<div class="modal-foot"><span class="dl">구성 — ' + d.foot + '</span>' +
       '<span class="acts"><button class="btn btn-outline btn-sm" style="border-color:#C3CCD5;color:#33414F" data-close>닫기</button>' +
       '<button class="btn btn-primary btn-sm" type="button" data-subscribe>브리프 구독</button></span></div>';
@@ -2285,7 +2769,17 @@ ul,ol{margin:0;padding:0;list-style:none;}
     var d = POLICIES[id];
     if (!d) return;
     var heads = ['구분', '정부안·현행', '대안', '기대 효과'];
+    var x = POLICY_EXTRA[id] || {};
     var html = '';
+    if (x.score) {
+      html += '<div class="modal-block"><h4>자유지수 <span class="h4sub">Heritage 4축 · 연구소 자체 평가</span></h4><div class="gauge">' +
+        '<div class="num"><b>' + x.score.total + '</b><span>100점 만점</span></div><div class="bars">' +
+        x.score.dims.map(function (g) {
+          return '<div class="bar"><span>' + g.k + '</span><span class="tr"><i style="width:' + (g.v / 25 * 100) + '%"></i></span><span class="vv">' + g.v + '/25</span></div>';
+        }).join('') + '</div></div>' +
+        '<ul class="score-why">' + x.score.dims.map(function (g) { return '<li><b>' + g.k + '</b>' + g.why + '</li>'; }).join('') + '</ul>' +
+        '<p class="score-note">점수가 낮을수록 이 정부안이 자유와 법치를 침해한다는 뜻입니다. 4축 각 25점, 합계 100점.</p></div>';
+    }
     html += '<div class="modal-block"><h4>정부안 요지 <span class="h4sub">명분과 실제 조항·수치</span></h4><ul class="pw-summary">' +
       d.gov.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul></div>';
 
@@ -2307,6 +2801,21 @@ ul,ol{margin:0;padding:0;list-style:none;}
         return '<tr>' + r.map(function (c, i) { return '<td data-label="' + heads[i] + '">' + c + '</td>'; }).join('') + '</tr>';
       }).join('') + '</tbody></table></div></div>';
 
+    if (x.targets) {
+      var th = ['대상', '현행', '대안', '소관'];
+      html += '<div class="modal-block"><h4>개정 · 폐지 대상 <span class="h4sub">조문 · 예산 · 집행 지침</span></h4><div class="cmp-wrap"><table class="cmp tg"><thead><tr>' +
+        th.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead><tbody>' +
+        x.targets.map(function (r) {
+          return '<tr>' + r.map(function (c, i) { return '<td data-label="' + th[i] + '">' + c + '</td>'; }).join('') + '</tr>';
+        }).join('') + '</tbody></table></div></div>';
+    }
+    if (x.costs) {
+      html += '<div class="modal-block"><h4>누가 내고 누가 얻나 <span class="h4sub">비용 · 편익</span></h4><div class="impact">' +
+        x.costs.map(function (c) {
+          return '<div><div class="who' + (c.dir === 'gain' ? ' gain' : '') + '">' + c.who +
+            '<span class="dir">' + (c.dir === 'gain' ? '이득' : '비용') + '</span></div><p>' + c.t + '</p></div>';
+        }).join('') + '</div></div>';
+    }
     html += '<div class="modal-block"><h4>근거 출처 <span class="h4sub">1차 자료 ' + d.sources.length + '건</span></h4><ol class="sources">' + sourcesHtml(d.sources) + '</ol></div>';
     html += '<div class="modal-foot"><span class="dl">구성 — 정부안 · 비판 · 대안 · 비교표 · 출처 · <b>' + d.no + '</b></span>' +
       '<span class="acts"><button class="btn btn-dark btn-sm" type="button" data-mandate="' + d.mandate[0] + '">' + d.mandate[1] + ' 보기</button>' +
@@ -2341,6 +2850,21 @@ ul,ol{margin:0;padding:0;list-style:none;}
 
   $$('.mp-link').forEach(function (b) {
     b.addEventListener('click', function () { openPolicy(b.getAttribute('data-open-policy')); });
+  });
+
+  /* 자유지수 칩 — 카드 상단에 연구소 자체 채점 표시 */
+  Object.keys(POLICY_EXTRA).forEach(function (id) {
+    var card = $('.pw-card[data-policy="' + id + '"]');
+    var sc = POLICY_EXTRA[id].score;
+    if (!card || !sc) return;
+    var top = $('.pw-card-top', card);
+    if (!top) return;
+    var chip = document.createElement('span');
+    chip.className = 'pw-score';
+    chip.innerHTML = '자유지수<b>' + sc.total + '</b>';
+    chip.title = '자유지수 ' + sc.total + '/100 — Heritage 4축 채점 · 연구소 자체 평가';
+    top.appendChild(chip);
+    card.setAttribute('data-search', (card.getAttribute('data-search') || '') + ' 자유지수 ' + sc.total);
   });
 
   modal.addEventListener('click', function (e) {
