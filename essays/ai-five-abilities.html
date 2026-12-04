@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 시대의 다섯 능력 — 질문·안목·체력·이름·오케스트레이션, 그리고 2028 수능과 PE</title>
+<meta name="description" content="AI가 값싸게 만드는 것과 값비싸게 만드는 것. 다섯 가지 핵심 능력, 2026~2027년의 실행표, 2028 수능 포트폴리오와 PE 커리어 접목까지 한 편으로 정리한다.">
+<meta name="author" content="JoonYoung Shon">
+<meta name="theme-color" content="#14181f">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 시대의 다섯 능력 — 질문·안목·체력·이름·오케스트레이션">
+<meta property="og:description" content="무엇이 희소해지는가. 지금 무엇을 해야 하는가. 2028 수능과 PE로 어떻게 연결되는가.">
+<meta property="og:image" content="../files/kice_cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314181f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23c9a227' text-anchor='middle'%3EJS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#14181f;--navy-2:#1c222c;--ink:#16181c;--body-c:#2c313a;--muted:#6a7079;
+    --line:#e2ded4;--paper:#ffffff;--paper-2:#f7f6f3;--cream:#f1eee6;
+    --gold:#c9a227;--gold-deep:#9c7c14;--gold-soft:#f0e6c6;--max:1180px;--read:734px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper-2);color:var(--body-c);
+    font-family:"Noto Serif KR","Noto Serif CJK KR","Apple SD Gothic Neo",Georgia,serif;
+    font-size:17.5px;line-height:1.95;font-weight:400;letter-spacing:-.012em;
+    word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:rgba(201,162,39,.24)}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px}
+  .kicker{font-family:"Noto Sans KR",sans-serif;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+  #bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:80;background:linear-gradient(90deg,#9c7c14,var(--gold));transition:width .08s linear}
+
+  .nav{position:sticky;top:0;z-index:60;background:rgba(20,24,31,.94);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:18px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:"Noto Sans KR",sans-serif;font-weight:700;letter-spacing:.16em;font-size:11.5px;white-space:nowrap}
+  .brand .dot{width:6px;height:6px;background:var(--gold);border-radius:50%}
+  .nav-links{display:flex;align-items:center;gap:22px;font-family:"Noto Sans KR",sans-serif;font-size:12.5px;color:rgba(255,255,255,.7)}
+  .nav-links a:hover{color:#fff}
+
+  .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(820px 400px at 84% -12%,rgba(201,162,39,.22),transparent 62%),radial-gradient(640px 460px at -8% 116%,rgba(56,90,140,.30),transparent 66%),linear-gradient(180deg,#14181f 0%,#101419 100%);padding:78px 0 66px}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:84px 84px;mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 80%);-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 80%)}
+  .hero .wrap{position:relative;z-index:1}
+  .hero-top{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+  .hero-top .line{flex:1;height:1px;background:rgba(255,255,255,.16)}
+  .hero-top .yr{font-family:"Noto Sans KR",sans-serif;font-size:10.5px;letter-spacing:.22em;color:rgba(255,255,255,.5)}
+  .hero h1{margin:0;max-width:16em;font-size:clamp(33px,5.6vw,60px);line-height:1.16;font-weight:900;letter-spacing:-.035em}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero .sub{margin:22px 0 0;max-width:44em;font-size:clamp(15px,2vw,19px);line-height:1.7;font-weight:300;color:rgba(255,255,255,.82)}
+  .hero .deck{margin:24px 0 0;max-width:40em;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:15px;line-height:1.9;color:rgba(255,255,255,.58);font-weight:300}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:30px;font-family:"Noto Sans KR",sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.52);font-weight:500}
+  .hero-meta span{display:inline-flex;align-items:center;gap:8px}
+  .hero-meta span::before{content:"";width:4px;height:4px;background:var(--gold);border-radius:50%}
+
+  .page{padding:64px 0 40px}
+  .layout{display:grid;grid-template-columns:212px minmax(0,1fr);gap:64px;align-items:start}
+  .toc{position:sticky;top:92px;font-family:"Noto Sans KR",sans-serif;font-size:12.5px;line-height:1.65;border-left:1px solid var(--line);padding-left:18px}
+  .toc h2{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:#9aa0a8;font-weight:700;margin:0 0 14px}
+  .toc ol{list-style:none;margin:0;padding:0}
+  .toc li{margin:0 0 9px}
+  .toc li.part{margin-top:18px;font-weight:700;color:var(--ink)}
+  .toc li.part:first-child{margin-top:0}
+  .toc a{display:block;color:#6d737c;border-left:2px solid transparent;padding-left:10px;margin-left:-20px;transition:color .16s ease,border-color .16s ease}
+  .toc a:hover{color:var(--ink)}
+  .toc a.on{color:var(--gold-deep);border-left-color:var(--gold);font-weight:700}
+  .toc .sub a{font-size:12px;color:#868c95}
+  .toc .sub{padding-left:10px}
+
+  article{max-width:var(--read)}
+  p{margin:0 0 1.35em}
+  .lead{font-size:19.5px;line-height:1.92;color:#23282f}
+  .drop::first-letter{float:left;font-size:3.5em;line-height:.86;font-weight:900;color:var(--gold-deep);padding:.06em .12em 0 0}
+  strong{font-weight:700;color:var(--ink)}
+  em{font-style:normal;background:linear-gradient(transparent 62%,rgba(201,162,39,.28) 62%);padding:0 .05em}
+  .lat{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+
+  h2.part{margin:88px 0 30px;padding-top:22px;border-top:2px solid var(--ink);font-size:clamp(24px,3.4vw,32px);line-height:1.32;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+  h2.part .num{display:block;font-family:"Noto Sans KR",sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.26em;color:var(--gold);margin-bottom:12px}
+  h3{margin:52px 0 16px;font-size:21px;line-height:1.5;font-weight:700;letter-spacing:-.025em;color:var(--ink)}
+  h3 .rn{color:var(--gold);font-weight:700;margin-right:.5em;font-size:15px;letter-spacing:.06em}
+  h4{margin:34px 0 10px;font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
+
+  .summary{margin:0 0 10px;padding:34px 36px 28px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);box-shadow:0 30px 60px -54px rgba(20,24,31,.6)}
+  .summary h2{margin:0 0 6px;font-family:"Noto Sans KR",sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .summary .t{margin:0 0 18px;font-size:21px;font-weight:700;letter-spacing:-.03em;line-height:1.45;color:var(--ink)}
+  .summary ol{margin:0;padding:0;list-style:none;counter-reset:s}
+  .summary li{counter-increment:s;position:relative;padding:0 0 12px 34px;margin:0 0 12px;font-size:15px;line-height:1.8;border-bottom:1px solid var(--line)}
+  .summary li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+  .summary li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:2px;font-family:"Noto Sans KR",sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+
+  blockquote.src{margin:30px 0 34px;padding:24px 26px 20px;background:var(--paper);border-left:3px solid var(--gold);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  blockquote.src .ko{display:block;font-size:17px;line-height:1.86;color:#1f242b;margin:0}
+  blockquote.src .ko::before{content:"“"}
+  blockquote.src .ko::after{content:"”"}
+  blockquote.src .cite{display:block;margin-top:14px;font-family:"Noto Sans KR",sans-serif;font-size:11px;letter-spacing:.1em;color:#9aa0a8;font-weight:500}
+  blockquote.src .cite b{color:var(--gold-deep);font-weight:700}
+
+  .note{margin:28px 0;padding:20px 22px 18px;background:var(--cream);border:1px solid #ded9cb;font-size:14.5px;line-height:1.85;color:#4c5158}
+  .note .lab{display:block;font-family:"Noto Sans KR",sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#8a7a3f;margin-bottom:8px}
+  .note p{margin:0 0 .8em}
+  .note p:last-child{margin-bottom:0}
+
+  .tbl{margin:30px 0 34px;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+  .tbl .cap{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:12px 18px;background:var(--navy);color:rgba(255,255,255,.82)}
+  .tbl .cap .n{font-family:"Noto Sans KR",sans-serif;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .tbl .cap .src{font-family:"Noto Sans KR",sans-serif;font-size:10.5px;color:rgba(255,255,255,.5)}
+  .tbl table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.7}
+  .tbl th,.tbl td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .tbl thead th{font-family:"Noto Sans KR",sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8a9099;font-weight:700;background:#faf9f6;border-bottom:1px solid #d9d4c7}
+  .tbl tbody tr:last-child td{border-bottom:0}
+  .tbl td.k{font-weight:700;color:var(--ink);white-space:nowrap}
+  .tbl td.n{font-family:"Noto Sans KR",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .tbl .foot{padding:11px 18px;font-family:"Noto Sans KR",sans-serif;font-size:11.5px;line-height:1.7;color:#8a9099;background:#faf9f6;border-top:1px solid var(--line)}
+
+  .pull{margin:44px 0;padding:6px 0 6px 26px;border-left:2px solid var(--ink);font-size:clamp(20px,2.8vw,25px);line-height:1.62;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
+  .pull span.k{display:block;font-family:"Noto Sans KR",sans-serif;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;font-weight:700}
+
+  /* ability cards */
+  .abils{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0 36px}
+  .abils article{background:var(--paper);border:1px solid var(--line);padding:22px 22px 20px;max-width:none}
+  .abils .num{font-family:"Noto Sans KR",sans-serif;font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+  .abils h5{margin:8px 0 6px;font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.45}
+  .abils p{margin:0;font-size:13.5px;line-height:1.8;color:#545a63}
+  .abils .wide{grid-column:1/-1}
+
+  .proto{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 36px}
+  .proto div{background:var(--paper);padding:22px 20px 24px}
+  .proto .n{font-family:"Noto Sans KR",sans-serif;font-size:9.5px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+  .proto h5{margin:8px 0 8px;font-size:16.5px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
+  .proto p{margin:0;font-size:13.5px;line-height:1.8;color:#545a63}
+
+  .sources{margin-top:26px;border-top:1px solid var(--line);padding-top:8px}
+  .sources li{list-style:none;padding:12px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.75;color:#4c5158}
+  .sources ul{margin:0;padding:0}
+  .sources .a{font-weight:700;color:var(--ink)}
+  .sources a.u{font-family:"Noto Sans KR",sans-serif;font-size:12px;color:var(--gold-deep);border-bottom:1px solid rgba(156,124,20,.35)}
+  .sources .d{font-family:"Noto Sans KR",sans-serif;font-size:11.5px;color:#9aa0a8}
+
+  .pager{margin:80px 0 0;padding-top:26px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;font-family:"Noto Sans KR",sans-serif}
+  .pager a{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--ink);border:1px solid #cfcdc6;padding:13px 20px;transition:background .18s ease,border-color .18s ease}
+  .pager a:hover{background:var(--paper);border-color:var(--ink)}
+  .pager .mid{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#9aa0a8}
+
+  footer{margin-top:96px;background:var(--navy);color:rgba(255,255,255,.58);padding:44px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-family:"Noto Sans KR",sans-serif;font-size:12px;letter-spacing:.06em}
+  footer .cc{font-weight:700;color:#fff;letter-spacing:.1em}
+  footer .meta{display:flex;gap:20px;flex-wrap:wrap}
+  footer a:hover{color:#fff}
+
+  @media (max-width:1020px){.layout{grid-template-columns:1fr;gap:0}.toc{display:none}article{max-width:none}}
+  @media (max-width:760px){
+    body{font-size:16.5px}.wrap{padding:0 22px}.hero{padding:58px 0 50px}.page{padding:44px 0 20px}
+    .summary{padding:26px 22px 20px}.summary .t{font-size:18.5px}
+    blockquote.src{padding:20px 18px 16px;margin:26px 0 30px}blockquote.src .ko{font-size:15.8px}
+    .tbl{overflow-x:auto}.tbl table{font-size:13px;min-width:520px}.tbl th,.tbl td{padding:10px 12px}
+    .proto{grid-template-columns:1fr}.abils{grid-template-columns:1fr}
+    h2.part{margin:64px 0 24px}h3{margin:42px 0 14px;font-size:19px}
+    .pager a{width:100%;justify-content:center}.pager .mid{width:100%;text-align:center}
+  }
+  @media print{
+    body{background:#fff;font-size:10.5pt;line-height:1.72;color:#000}
+    .nav,#bar,.toc,.pager,footer{display:none}
+    .hero{background:#fff;color:#000;padding:0 0 18pt;border-bottom:1.5pt solid #000}
+    .hero::after{display:none}.hero h1{font-size:26pt;color:#000}.hero h1 em{color:#000}
+    .hero .sub,.hero .deck{color:#333}.hero-top .line{background:#bbb}.hero-top .yr,.hero-meta{color:#666}
+    .page{padding:14pt 0 0}.layout{display:block}article{max-width:none}
+    .summary{box-shadow:none;break-inside:avoid}
+    blockquote.src,.tbl,.note,.proto,.abils article{break-inside:avoid;box-shadow:none}
+    h2.part{break-before:page}h2.part:first-of-type{break-before:auto}
+    .tbl .cap{background:#eee;color:#000;border-bottom:1px solid #999}.tbl .cap .n,.tbl .cap .src{color:#333}
+  }
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<nav class="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="dot" aria-hidden="true"></span>JOONYOUNG&nbsp;SHON</a>
+    <div class="nav-links">
+      <a href="../index.html#archive">Archive</a>
+      <a href="../index.html#essays">Essays</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html">← 사이트로</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="kicker">Essay 02 · 2026</span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="yr">QUAESTIO · TASTE · VIRTUS · NOMEN · STRUCTURA</span>
+    </div>
+    <h1>AI 시대의 <em>다섯 능력</em></h1>
+    <p class="sub">AI가 값싸게 만드는 것은 답이다. 값비싸지는 것은 질문, 안목, 몸, 이름, 그리고 구조다. 그리고 그 다섯은 결국 한 사람의 2027년과 2028년에 어떻게 배치되는가로 시험된다.</p>
+    <p class="deck">첫 글 「체력의 정치학」이 로마의 몸과 카이사르의 야전 저술을 통해 '무엇이 대체되지 않는가'를 물었다면, 이 글은 그 답을 다섯 가지 능력으로 쪼개고, 복무 기간의 실행표와 2028 수능·PE 경로에 놓는다. 목표선과 전략은 확정된 정답이 아니라 <strong>내가 세운 가설</strong>이며, 검증 지점을 함께 적었다.</p>
+    <div class="hero-meta">
+      <span>분량 약 30분</span>
+      <span>능력 5 · 실행 12개월 · 경로 6년</span>
+      <span>2026. 12. 04</span>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <div class="layout">
+
+      <nav class="toc" id="toc" aria-label="목차">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#thesis">한 장 요약</a></li>
+          <li class="part"><a href="#part1">I. 무엇이 희소해지는가</a></li>
+          <li class="sub"><a href="#map">1. 대체의 지도</a></li>
+          <li class="sub"><a href="#q1">2. ① 질문력</a></li>
+          <li class="sub"><a href="#q2">3. ② 안목</a></li>
+          <li class="sub"><a href="#q3">4. ③ 체력</a></li>
+          <li class="sub"><a href="#q4">5. ④ 이름 걸기</a></li>
+          <li class="sub"><a href="#q5">6. ⑤ 오케스트레이션</a></li>
+          <li class="sub"><a href="#circuit">7. 직렬 회로</a></li>
+          <li class="part"><a href="#part2">II. 지금 — 2026~2027</a></li>
+          <li class="sub"><a href="#body">8. 일과와 체력</a></li>
+          <li class="sub"><a href="#csat">9. 2028 수능 포트폴리오</a></li>
+          <li class="sub"><a href="#publish">10. 발행과 트랙레코드</a></li>
+          <li class="sub"><a href="#year">11. 12개월 실행표</a></li>
+          <li class="part"><a href="#part3">III. PE로 가는 길</a></li>
+          <li class="sub"><a href="#why">12. 왜 PE인가</a></li>
+          <li class="sub"><a href="#capital">13. 자본의 원칙</a></li>
+          <li class="sub"><a href="#operate">14. 운영의 원칙</a></li>
+          <li class="sub"><a href="#attitude">15. 태도의 원칙</a></li>
+          <li class="sub"><a href="#road">16. 6년 로드맵</a></li>
+          <li class="part"><a href="#part4">IV. 한 장 정리</a></li>
+          <li class="sub"><a href="#today">17. 오늘 할 세 가지</a></li>
+          <li class="sub"><a href="#sources">출전</a></li>
+        </ol>
+      </nav>
+
+      <article>
+
+        <section class="summary" id="thesis">
+          <h2>Executive Summary</h2>
+          <p class="t">AI가 대체하는 것은 <em>중간</em>이다. 답, 초안, 요약, 서식. 남는 것은 양 끝이다. <strong>몸과 감각</strong>, 그리고 <strong>이름과 책임</strong>.</p>
+          <ol>
+            <li>희소해지는 다섯 능력은 <strong>질문력 · 안목 · 체력 · 이름 걸기 · 오케스트레이션</strong>이다. 이들은 대체재가 아니라 <em>직렬 회로</em>다. 질문 없이 안목은 취향이고, 안목 없이 체력은 소모이고, 체력 없이 이름은 공허하고, 이름 없이 구조는 남의 것이 된다.</li>
+            <li>복무 기간의 실행은 세 줄로 압축된다. <strong>몸</strong>(매일의 기본기와 수면 6시간), <strong>수능</strong>(고정 바닥 4과목 + 국어 하방 방어선), <strong>발행</strong>(주 1회 노트, 월 1회 리포트).</li>
+            <li>2028 수능은 '구시대 서기 시험'이 아니라 <strong>가장 값싼 티켓</strong>이다. 초기 자본과 네트워크, 그리고 PE 진입의 문턱을 한 번의 시험으로 사는 거래다. 그래서 상방(국어)에 걸지 않고 <em>하방(고정 4과목)</em>에 베팅한다.</li>
+            <li>PE 전략은 유재수 칼럼의 결론과 정확히 겹친다. 범용 AI 인프라(자산중량·순환금융)와 거리를 두고, <strong>고유 데이터·유통망·고객 기반을 가진 버티컬 기업을 인수해 AI로 마진을 올리고, 볼트온으로 붙인다.</strong></li>
+            <li>운영은 송길영의 '수고조직'으로, 태도는 로마의 '피부를 걸기'로. 남의 돈을 굴리는 중개인이 아니라 <strong>직접 실사하고 이름을 거는 투자자</strong>가 되는 것이 목표다.</li>
+          </ol>
+        </section>
+
+        <h2 class="part" id="part1"><span class="num">Part I</span>무엇이 희소해지는가</h2>
+
+        <p class="lead drop">기술 변화의 공포는 늘 "무엇이 사라지는가"로 말해진다. 그러나 실제로 결정적인 것은 <strong>무엇이 남아서 값이 오르는가</strong>다. AI가 균질한 결과물의 가격을 0에 가깝게 끌어내릴수록, 균질하지 않은 것의 상대 가격은 올라간다. 문제는 그 균질하지 않은 것이 무엇인지 아무도 목록으로 주지 않는다는 것이다.</p>
+
+        <h3 id="map"><span class="rn">§1</span>대체의 지도</h3>
+
+        <p>송길영은 『시대예보: 수고인류의 시간』에서 250년 분업의 시대가 끝난다고 말한다. 사람이 매뉴얼을 익혀 직무의 자리에 들어가던 구조가 무너지고, 그 자리에 <strong>자기 이름으로 판단을 남기는 사람</strong>이 남는다는 것이다. 그는 그것을 '사본인간'에서 '원본인간'으로의 이동이라 부른다.</p>
+
+        <p>유재수는 다른 각도에서 같은 결론에 닿는다. AI 산업이 만드는 가치는 결국 <strong>지능의 생산</strong>에서 <strong>지능의 활용</strong>으로 이동하며, 그때 값을 쥐는 것은 모델을 만든 회사가 아니라 "독자적인 산업 데이터와 유통망, 고객 기반을 확보한 이용기업"이다.</p>
+
+        <p>두 진단을 겹치면 지도가 하나 나온다. AI가 잘하는 것은 <em>균질한 것</em>이다. 요약, 번역, 초안, 서식, 코드의 반복. AI가 못하는 것은 <em>비균질한 것</em>이다. 무엇을 물을지 정하는 일, 무엇이 좋은지 가리는 일, 현장에 서는 일, 결과에 이름을 거는 일, 그리고 그 모든 것을 조직으로 짜는 일.</p>
+
+        <div class="tbl">
+          <div class="cap"><span class="n">표 1 — 대체의 지도</span><span class="src">능력별 대체 가능성과 희소성 추이</span></div>
+          <table>
+            <thead><tr><th>능력</th><th>AI 대체 가능성</th><th>희소성 추이</th><th>로마의 대응</th></tr></thead>
+            <tbody>
+              <tr><td class="k">질문력</td><td>낮음 — 답은 만들지만 물음은 만들지 못한다</td><td class="n">상승</td><td>정찰과 지형 파악</td></tr>
+              <tr><td class="k">안목</td><td>낮음 — 평균은 알지만 취향은 없다</td><td class="n">상승</td><td>장식을 걷어내는 문체 판단</td></tr>
+              <tr><td class="k">체력</td><td>없음 — 몸이 없다</td><td class="n">상승</td><td>캄푸스의 매일, 60리브라</td></tr>
+              <tr><td class="k">이름 걸기</td><td>없음 — 책임을 질 주체가 없다</td><td class="n">상승</td><td>큰 글씨로 직접 쓴 역사서</td></tr>
+              <tr><td class="k">오케스트레이션</td><td>부분 — 도구는 주지만 편성은 못한다</td><td class="n">상승</td><td>백인대·코호르스 편제</td></tr>
+              <tr><td class="k">서식·요약·초안</td><td>높음</td><td class="n">하락</td><td>서기의 노동</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="q1"><span class="rn">§2</span>① 질문력 — 답을 사는 사람에서 물음을 만드는 사람으로</h3>
+
+        <p>송길영의 표현을 빌리면 조직은 <strong>"리포트의 조직"에서 "쿼리의 조직"</strong>으로 간다. 보고서를 만들어 올리는 사람 대신, 각자가 직접 데이터를 조회해 판단하는 구조. 여기서 갈리는 것은 도구의 유무가 아니라 <em>물음의 수준</em>이다.</p>
+
+        <p>질문은 세 층으로 나뉜다. <strong>사실 질문</strong>("무엇이 일어났나"), <strong>구조 질문</strong>("왜 그것이 이렇게 연결되어 있나"), <strong>판단 질문</strong>("그래서 무엇을 할 것인가"). AI는 첫 층에서 압도적이고, 둘째 층에서 쓸 만하며, 셋째 층에서는 <strong>내 기준을 요구한다</strong>. 문제는 대부분의 사람이 첫 층에서 멈춘다는 것이다.</p>
+
+        <p>질문력의 실체는 검증 설계다. 좋은 질문은 답을 하나 얻는 질문이 아니라 <em>틀렸을 때 드러나는</em> 질문이다. 그래서 세 가지를 습관으로 붙인다.</p>
+
+        <div class="proto">
+          <div><span class="n">01</span><h5>반증 찾기</h5><p>결론을 얻으면 "이 결론이 틀렸다면 어떤 숫자가 나와야 하나"를 먼저 적는다. 그 숫자를 찾으러 간다.</p></div>
+          <div><span class="n">02</span><h5>출처 등급</h5><p>1차 사료 / 동시대 기록 / 후대 편찬 / 추정. 등급을 표시하지 않은 문장은 결론에 쓰지 않는다.</p></div>
+          <div><span class="n">03</span><h5>환산</h5><p>모든 숫자를 단위와 기준연도로 바꿔 본다. 20밀리아가 29.6km라는 사실을 모르면 그 숫자는 인용이 아니라 장식이다.</p></div>
+        </div>
+
+        <p>로마의 언어로 옮기면 이것은 <strong>정찰</strong>이다. 카이사르가 갈리아에서 가장 먼저 한 일은 싸우는 것이 아니라 지형과 병력과 보급로를 읽는 일이었다. 『갈리아 전기』의 문장이 건조한 이유도 그것이다. 그는 <em>적의 눈으로 먼저 지형을 읽고</em>, 그 다음에 자기 결정을 적었다.</p>
+
+        <h3 id="q2"><span class="rn">§3</span>② 안목 — 사본이 넘칠수록 원본을 가려내는 눈</h3>
+
+        <p>안목은 취향과 다르다. 취향은 "나는 이것이 좋다"이고, 안목은 <strong>"이것이 왜 좋은지 설명할 수 있고, 그 설명이 흔들리지 않는다"</strong>이다. AI가 평균적인 좋음을 무한히 공급하면, 차이는 평균 위에 있는가가 아니라 <em>평균에서 의도적으로 벗어난 곳에 근거가 있는가</em>로 갈린다.</p>
+
+        <p>키케로가 카이사르의 기록을 두고 "발가벗었고, 곧고, 아름답다(<span class="lat">nudi sunt, recti et venusti</span>)"고 말한 것은 칭찬이면서 동시에 <strong>편집의 판정</strong>이다. 무엇을 빼야 문장이 그렇게 되는지를 아는 것이 안목이다. 그리고 대 카토가 아들의 교육을 노예 교사에게 맡기지 않은 것도 같은 종류의 판단이다. "값진 것을 남에게 빚지게 할 수 없다"는 문장은 효율이 아니라 <em>기준</em>의 문제다.</p>
+
+        <p>훈련법은 의외로 단순하다. <strong>많이 보고, 적게 고르고, 고른 이유를 문장으로 남긴다.</strong> 100개를 보고 3개를 고르되, 왜 나머지 97개를 버렸는지를 쓰는 것이다. 버린 이유를 쓰는 순간 취향이 기준으로 바뀐다.</p>
+
+        <h3 id="q3"><span class="rn">§4</span>③ 체력 — AI에게 몸이 없다는 사실의 가격</h3>
+
+        <p>체력은 이 목록에서 가장 과소평가되는 항목이다. AI 시대의 노동은 책상 앞에 앉아 있으니 몸이 필요 없을 것 같지만, 실제로는 정반대다. <strong>판단의 지속 시간</strong>이 곧 경쟁력이기 때문이다. 여섯 시간 자고 아홉 시간 판단하는 사람과, 네 시간 자고 다섯 시간 판단하는 사람의 격차는 재능 차이보다 크다.</p>
+
+        <p>로마의 훈련은 이 지점을 정확히 겨냥했다. 20밀리아(약 29.6km)를 다섯 시간에, 60리브라(약 19.6kg)를 지고, 끝나면 해자를 파고, 다음 날 다시 걷는다. 베게티우스가 그 숫자를 남긴 이유는 기록이 아니라 <strong>기준</strong>이었다.</p>
+
+        <p>현대판 기준은 훨씬 낮아도 된다. 중요한 것은 강도가 아니라 <em>중단되지 않음</em>이다.</p>
+
+        <div class="tbl">
+          <div class="cap"><span class="n">표 2 — 현대판 캄푸스</span><span class="src">복무 환경 기준 최소선</span></div>
+          <table>
+            <thead><tr><th>항목</th><th>기준</th><th>로마의 대응</th></tr></thead>
+            <tbody>
+              <tr><td class="k">수면</td><td class="n">6시간 고정 (기상·취침 시각 고정)</td><td>야영의 규칙성</td></tr>
+              <tr><td class="k">유산소</td><td class="n">주 3회 30~60분</td><td>군사 보법 행군</td></tr>
+              <tr><td class="k">근력·자세</td><td class="n">주 2회, 등·코어 중심</td><td>중량 운반</td></tr>
+              <tr><td class="k">장거리</td><td class="n">월 1회 15~30km 걷기</td><td>월 3회 10밀리아 행군</td></tr>
+              <tr><td class="k">회복</td><td class="n">주 1일 완전 휴식, 통증은 중단 신호</td><td>축제일과 휴식</td></tr>
+            </tbody>
+          </table>
+          <div class="foot">훈련은 의학적 처방이 아니다. 부상·질환이 있으면 훈련 계획보다 진료가 먼저다.</div>
+        </div>
+
+        <h3 id="q4"><span class="rn">§5</span>④ 이름 걸기 — 조직 뒤에 숨지 않는 유일한 방법</h3>
+
+        <p>송길영의 세 원칙은 <strong>직접 한다 · 발행한다 · 이름을 건다</strong>로 요약된다. 그중 그가 가장 중요하게 꼽는 것이 셋째다. 이름을 걸지 않으면 그 성취는 집단 창작이 되어 자기 서사의 근거가 되지 못한다.</p>
+
+        <p>이것은 윤리 문제이면서 동시에 <strong>경제 문제</strong>다. AI가 만든 결과물에는 서명이 없다. 그래서 서명이 있는 결과물이 희소해진다. 카이사르가 3인칭으로 썼으면서도 '카이사르'라는 이름을 문장마다 전면에 둔 것은 역설적으로 가장 강한 서명이었다. 저자를 숨긴 문체가 저자를 더 크게 만들었다.</p>
+
+        <p>실천은 세 줄이다. <strong>짧아도 매주 내놓는다. 실명으로 낸다. 틀렸으면 틀렸다고 공개 정정한다.</strong> 셋째가 가장 어렵고, 그래서 가장 강한 신호다. 오류를 공개 정정하는 사람의 다른 주장은 다르게 읽힌다.</p>
+
+        <h3 id="q5"><span class="rn">§6</span>⑤ 오케스트레이션 — 소수 정예가 거대 조직을 이기는 구조</h3>
+
+        <p>마지막 능력은 <strong>도구를 편성하는 능력</strong>이다. AI를 잘 쓰는 것과 AI로 조직을 짜는 것은 다르다. 전자는 개인의 생산성이고, 후자는 <em>구조</em>다. 송길영이 말한 '수고조직'과 '경량문명'이 가리키는 것도 결국 이것이다. 인원을 줄이는 것이 목적이 아니라, <strong>한 사람이 완결된 실행 단위가 되는 편성</strong>이 목적이다.</p>
+
+        <p>로마의 편제가 참고가 된다. 군단은 규모의 조직이지만, 실제 전투 단위는 백인대(<span class="lat">centuria</span>)와 코호르스(<span class="lat">cohors</span>)라는 <strong>표준화된 소단위</strong>였다. 지휘 계층은 얇고, 각 단위는 자기 구역의 축성과 전투를 스스로 완수했다. 표준화된 작은 단위가 독립적으로 완결되면, 전체는 거대해도 느려지지 않는다.</p>
+
+        <p>오늘의 번역은 이렇다. 업무를 <strong>에이전트가 끝낼 수 있는 단위</strong>로 쪼개고, 각 단위에 검증 게이트를 붙이고, 그 결과를 <strong>데이터 자산</strong>으로 축적한다. 이때 남는 인간의 일은 셋이다. 단위를 정의하는 일, 게이트에서 판정하는 일, 최종 책임을 지는 일.</p>
+
+        <h3 id="circuit"><span class="rn">§7</span>직렬 회로 — 다섯은 병렬이 아니다</h3>
+
+        <p>이 다섯을 따로 배우면 절반만 남는다. 순서가 있기 때문이다.</p>
+
+        <div class="pull">
+          <span class="k">Circuit</span>
+          질문 없이 안목은 취향이고, 안목 없이 체력은 소모이고, 체력 없이 이름은 공허하고, 이름 없이 구조는 남의 것이다.
+        </div>
+
+        <p>질문이 방향을 정하고, 안목이 후보를 줄이고, 체력이 그 후보를 끝까지 밀고, 이름이 결과를 내 것으로 만들고, 오케스트레이션이 그것을 반복 가능하게 만든다. 어느 하나를 건너뛰면 앞의 것이 무효가 된다. 오늘의 흔한 실패는 셋째와 넷째를 건너뛰는 것이다. <em>좋은 질문을 하고 좋은 것을 골랐지만, 아무것도 내놓지 않은 상태.</em></p>
+
+        <h2 class="part" id="part2"><span class="num">Part II</span>지금 — 2026~2027</h2>
+
+        <p class="lead">복무 기간은 공백이 아니다. 오히려 이 다섯 능력 중 셋(체력·질문·이름)을 외부 방해 없이 훈련할 수 있는 마지막 구간일 수 있다. 문제는 이 시간이 <strong>구조 없이 흐르면 그냥 사라진다</strong>는 것이다.</p>
+
+        <h3 id="body"><span class="rn">§8</span>일과와 체력 — 버티는 그릇 만들기</h3>
+
+        <p>군 생활의 장점은 규칙성이고, 단점은 그 규칙성이 <em>내 것이 아니라는</em> 점이다. 그래서 최소한 하나는 내가 정해야 한다. 나는 <strong>수면 시각</strong>을 그 하나로 잡았다. 취침과 기상 시각을 고정하면, 남는 시간의 질이 달라진다.</p>
+
+        <p>훈련은 부대 일과와 분리하지 않는다. 오히려 부대의 신체 활동을 <em>훈련으로 인식</em>하는 것이 핵심이다. 같은 동작도 기록을 붙이면 훈련이 되고, 기록이 없으면 소모가 된다. 주 1회 체중·기록·컨디션을 한 줄로 남기는 것만으로 충분하다.</p>
+
+        <h3 id="csat"><span class="rn">§9</span>2028 수능 포트폴리오 — 상방이 아니라 하방에 건다</h3>
+
+        <p>수능을 '구시대 서기 시험'으로 보는 시각이 있다. 틀린 말은 아니지만 실용적으로는 무의미하다. 지금 이 나이에 <strong>한 번의 시험으로 초기 자본·네트워크·직업 진입의 문턱을 동시에 사는 거래</strong>는 수능 말고 없다. 문제는 어떻게 걸 것인가다.</p>
+
+        <p>내 결론은 <strong>하방 베팅</strong>이다. 국어는 변동성이 크고 상방이 열려 있지만, 하방이 무너지면 전체가 무너진다. 반면 영어·한국사·수학·탐구는 투입 대비 등급이 안정적으로 나오는 구간이 있다. 그래서 자원을 이렇게 배분한다.</p>
+
+        <div class="tbl">
+          <div class="cap"><span class="n">표 3 — 2028 수능 목표선</span><span class="src">내가 세운 가설 · 모평 결과로 분기 재조정</span></div>
+          <table>
+            <thead><tr><th>과목</th><th>목표선</th><th>성격</th><th>전략</th></tr></thead>
+            <tbody>
+              <tr><td class="k">영어</td><td class="n">1등급</td><td>고정 바닥</td><td>절대평가 — 매일 30분, 어휘·독해 루틴 유지</td></tr>
+              <tr><td class="k">한국사</td><td class="n">1등급</td><td>고정 바닥</td><td>절대평가 — 개념 1회독 + 기출 반복</td></tr>
+              <tr><td class="k">수학</td><td class="n">백분위 88~92</td><td>고정 바닥</td><td>공통 기본기 + 준킬러 정확도. 킬러보다 실수 제거</td></tr>
+              <tr><td class="k">통합사회·통합과학</td><td class="n">백분위 94+</td><td>고정 바닥</td><td>개념 정밀 암기 + 자료 해석 훈련</td></tr>
+              <tr><td class="k">국어</td><td class="n">백분위 90~92</td><td>하방 방어선</td><td>상방을 노리지 않는다. 독서·문학 시간 배분 고정</td></tr>
+            </tbody>
+          </table>
+          <div class="foot">목표선은 지원 가능선을 보장하지 않는다. 매 모평 직후 <strong>유지 / 상향 / 하향</strong> 세 가지로만 재판정하고, 목표 자체를 매주 바꾸지 않는다.</div>
+        </div>
+
+        <p>이 배분의 논리는 <strong>기대값</strong>이다. 국어에서 4점을 더 얻기 위해 쓰는 100시간과, 수학에서 실수 2개를 줄이기 위해 쓰는 100시간의 성공 확률이 다르다면 후자에 걸어야 한다. 그리고 그 판단은 감이 아니라 모평 점수 분포로 검증한다.</p>
+
+        <p>여기에 하나를 덧붙인다. 수능 공부 자체가 ①질문력과 ②안목의 훈련장이 된다. 기출을 '푸는' 것이 아니라 <em>출제자의 물음을 역설계</em>하는 방식으로 쓰면, 그것은 시험 준비이면서 동시에 질문 훈련이고, 선지 판별은 안목 훈련이다. 같은 시간을 두 번 쓰는 방법이다.</p>
+
+        <h3 id="publish"><span class="rn">§10</span>발행과 트랙레코드 — 지원서보다 강한 증거</h3>
+
+        <p>세 번째 축은 이미 굴러가고 있다. 개인 사이트의 문제집과 리포트, 유튜브 채널, 스터디 기록. 중요한 것은 조회수가 아니라 <strong>중단되지 않았다는 사실</strong>이다.</p>
+
+        <p>발행은 세 층으로 나눈다. <strong>주간 노트</strong>(한 가지 질문과 한 가지 답, 1,000자 이내), <strong>월간 리포트</strong>(한 주제를 출처와 함께 정리), <strong>분기 PDF</strong>(묶어서 배포). 이 구조의 장점은 실패 비용이 낮다는 것이다. 주간 노트 하나가 별로면 다음 주에 고치면 된다. 그러나 3년 치가 쌓이면 그것은 <em>대체 불가능한 기록</em>이 된다.</p>
+
+        <div class="note">
+          <span class="lab">주의</span>
+          <p>발행은 '브랜딩'이 아니다. 송길영이 지적한 것처럼 역량 없이 알리는 것부터 시작하면 위험하다. 순서는 <strong>실행 → 발행 → 이름</strong>이다. 알릴 것이 없는데 알리면, 남는 것은 이미지뿐이고 이미지는 다음 사람이 더 싸게 만든다.</p>
+        </div>
+
+        <h3 id="year"><span class="rn">§11</span>12개월 실행표</h3>
+
+        <div class="tbl">
+          <div class="cap"><span class="n">표 4 — 2027년 실행표</span><span class="src">몸 · 수능 · 발행 세 트랙</span></div>
+          <table>
+            <thead><tr><th>분기</th><th>몸</th><th>수능</th><th>발행</th></tr></thead>
+            <tbody>
+              <tr><td class="k">1분기</td><td>수면 시각 고정, 주 3회 유산소 정착</td><td>전 과목 개념 1회독, 모평 기준선 확보</td><td>주간 노트 리듬 확립, 사이트 구조 정리</td></tr>
+              <tr><td class="k">2분기</td><td>월 1회 장거리 시작, 체중·기록 관리</td><td>고정 4과목 기출 1회독, 국어 시간 배분 확정</td><td>월간 리포트 3편, 첫 분기 PDF</td></tr>
+              <tr><td class="k">3분기</td><td>강도 유지 + 회복일 준수</td><td>6·9월 모평으로 목표선 재판정</td><td>수험 기록을 콘텐츠로 전환</td></tr>
+              <tr><td class="k">4분기</td><td>컨디션 관리 중심, 볼륨 축소</td><td>실전 모드 — 시간·실수 관리</td><td>연간 결산 리포트, 다음 해 계획 발행</td></tr>
+            </tbody>
+          </table>
+          <div class="foot">분기마다 세 트랙 중 <strong>가장 무너진 하나</strong>만 고친다. 셋을 동시에 고치면 셋 다 무너진다.</div>
+        </div>
+
+        <h2 class="part" id="part3"><span class="num">Part III</span>PE로 가는 길</h2>
+
+        <p class="lead">PE는 다섯 능력이 <strong>현금흐름으로 환산되는 직업</strong>이다. 질문은 실사가 되고, 안목은 밸류에이션이 되고, 체력은 딜 진행이 되고, 이름은 책임이 되고, 오케스트레이션은 PMI가 된다. 그래서 PE는 '금융 직업'이 아니라 <em>운영과 책임의 직업</em>으로 이해해야 한다.</p>
+
+        <h3 id="why"><span class="rn">§12</span>왜 PE인가 — 자본·운영·책임이 한자리에 있는 유일한 자리</h3>
+
+        <p>은행과 증권은 중개한다. 컨설팅은 조언한다. PE는 <strong>사고, 고치고, 판다.</strong> 그 세 동작이 한 사람의 손에 들어오는 직업은 드물다. 그리고 그 셋은 이 글의 다섯 능력과 정확히 대응한다.</p>
+
+        <div class="tbl">
+          <div class="cap"><span class="n">표 5 — 능력의 직업적 환산</span><span class="src">PE 밸류체인</span></div>
+          <table>
+            <thead><tr><th>능력</th><th>PE에서의 형태</th><th>측정되는 방식</th></tr></thead>
+            <tbody>
+              <tr><td class="k">질문력</td><td>산업 구조 질문, 실사 가설</td><td>투자위원회에서 반증을 견뎠는가</td></tr>
+              <tr><td class="k">안목</td><td>저평가 발굴, 딜 소싱</td><td>IRR·MOIC</td></tr>
+              <tr><td class="k">체력</td><td>현장 실사, 100일 계획 집행</td><td>딜 클로징률, PMI 속도</td></tr>
+              <tr><td class="k">이름 걸기</td><td>딜 리드, 자기 자본, 평판</td><td>재투자 유치, 리퍼럴</td></tr>
+              <tr><td class="k">오케스트레이션</td><td>AI 네이티브 운영, 볼트온 편성</td><td>EBITDA 마진 개선 폭</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="capital"><span class="rn">§13</span>자본의 원칙 — 유재수 칼럼에서 뽑은 네 줄</h3>
+
+        <p>유재수의 칼럼은 AI 산업의 회계를 다루지만, 그 결론은 투자 일반의 원칙으로 번역된다.</p>
+
+        <p><strong>첫째, 자산중량 인프라와 거리를 둔다.</strong> 데이터센터와 반도체는 자본집약적이고 기술적 진부화가 빠르다. 감가상각의 내용연수가 짧아지고 금리가 오르면, 회수해야 할 현금흐름은 커진다. 개인과 소규모 펀드가 이 게임에 들어갈 이유는 적다.</p>
+
+        <p><strong>둘째, 가치가 이동하는 곳에 선다.</strong> "경쟁의 중심은 지능의 생산에서 지능의 활용으로 이동"하고, 값을 쥐는 것은 <em>독자 데이터·유통망·고객 기반</em>을 가진 이용기업이다. 즉 <strong>AI를 사는 회사</strong>가 아니라 <strong>AI를 써서 마진을 올릴 수 있는 회사</strong>를 사야 한다.</p>
+
+        <p><strong>셋째, 순환금융의 고리를 피한다.</strong> 공급자가 고객의 주주가 되고, 고객이 그 돈으로 공급자의 물건을 사는 구조에서는 모두의 매출이 늘지만 최종 수요는 늘지 않았을 수 있다. 이 고리 안의 기업은 매출이 커도 <em>질</em>이 나쁘다.</p>
+
+        <p><strong>넷째, 현금흐름으로 판단한다.</strong> 매출 성장률이 아니라 설비투자를 감당하고 남는 잉여현금흐름. 이것이 자산중량 기업에 옛 소프트웨어 밸류에이션을 적용하면 안 되는 이유다.</p>
+
+        <h3 id="operate"><span class="rn">§14</span>운영의 원칙 — 수고조직과 AI 네이티브 PMI</h3>
+
+        <p>인수한 뒤에 무엇을 하는가가 PE의 실제 수익이다. 여기서 송길영의 '수고조직'이 그대로 매뉴얼이 된다. 무거운 중간관리층을 유지한 채 AI 도구만 얹으면, 보고서가 두꺼워질 뿐 마진은 오르지 않는다. 그가 지적한 "AI를 쓰라더니 5페이지 보고서가 30페이지가 되었다"는 농담이 정확히 그 실패다.</p>
+
+        <p>그래서 인수 후 100일 계획은 이렇게 짠다.</p>
+
+        <div class="proto">
+          <div><span class="n">DAY 0–30</span><h5>업무의 원본 찾기</h5><p>직무별로 "이 일의 원본은 무엇인가"를 묻는다. 보고·결재·취합처럼 원본이 없는 업무를 먼저 제거 후보로 올린다.</p></div>
+          <div><span class="n">DAY 31–70</span><h5>에이전트로 대체</h5><p>반복 업무를 에이전트로 옮기고, 절감된 시간을 <em>측정</em>한다. 측정되지 않은 절감은 없는 절감이다.</p></div>
+          <div><span class="n">DAY 71–100</span><h5>단위 재편</h5><p>남은 사람을 완결된 실행 단위로 재편한다. 인원이 아니라 판정 지점을 줄이는 것이 목적이다.</p></div>
+        </div>
+
+        <p>이 구조가 만드는 것은 두 가지다. <strong>PMI 속도</strong>와 <strong>영업이익률</strong>. 그리고 이 둘은 볼트온의 전제 조건이다. 같은 방식으로 고칠 수 있는 회사를 하나 더 붙일 수 있을 때, 그 펀드는 복리의 속도를 얻는다.</p>
+
+        <h3 id="attitude"><span class="rn">§15</span>태도의 원칙 — 피부를 걸기</h3>
+
+        <p>PE에는 두 종류의 사람이 있다. 남의 돈을 굴리는 <strong>중개인</strong>과, 자기 판단과 평판과 (가능하면) 자기 자본을 걸고 <strong>책임지는 투자자</strong>. 전자는 딜이 성사되면 수수료를 받고, 후자는 딜이 실패하면 자기 기록이 남는다.</p>
+
+        <p>로마의 파트론-클리엔스 구조가 오래간 이유는 의무가 <em>대칭</em>이었기 때문이다. 후원자는 법을 설명하고 소송을 변호하고 재산을 돌봤고, 피후원자는 지참금과 몸값과 벌금을 댔다. 어느 쪽도 책임을 회피할 수 없었다. 그 대칭이 깨졌을 때 공화정이 무너졌다는 것이 첫 글의 결론이었다.</p>
+
+        <p>그래서 이 경로의 마지막 원칙은 태도다. <strong>직접 발로 뛰고, 직접 실사하고, 내 이름으로 쓴 메모를 남기고, 틀렸으면 공개한다.</strong> 실사 보고서에 자기 이름이 없는 사람은 그 딜의 실패도 자기 것으로 여기지 않는다. 그리고 그런 사람이 모인 펀드는 오래가지 못한다.</p>
+
+        <h3 id="road"><span class="rn">§16</span>6년 로드맵 — 가설로만</h3>
+
+        <div class="tbl">
+          <div class="cap"><span class="n">표 6 — 2027~2032 경로</span><span class="src">확정 계획이 아니라 검증 가능한 가설</span></div>
+          <table>
+            <thead><tr><th>시기</th><th>단계</th><th>이 단계에서 증명해야 하는 것</th></tr></thead>
+            <tbody>
+              <tr><td class="k">2027</td><td>수능</td><td>목표선 달성 — 하방 4과목 + 국어 방어</td></tr>
+              <tr><td class="k">2028–2031</td><td>대학 · 전공</td><td>질문력(논문·리서치)과 오케스트레이션(프로젝트 운영)의 실제 사례</td></tr>
+              <tr><td class="k">2029–2031</td><td>인턴십</td><td>IB·컨설팅·PE 인턴 중 최소 2개, 실사·모델링 실무 경험</td></tr>
+              <tr><td class="k">2031–2032</td><td>풀타임 진입</td><td>딜 1건 이상의 <em>이름 있는</em> 기여 (소싱·실사·PMI)</td></tr>
+              <tr><td class="k">2032–</td><td>전문성 축적</td><td>버티컬 1개에 대한 독자 데이터·네트워크 확보</td></tr>
+            </tbody>
+          </table>
+          <div class="foot">각 단계는 앞 단계의 결과로만 열린다. 특히 2027년의 결과가 이후 모든 단계의 <strong>선택지 수</strong>를 결정한다.</div>
+        </div>
+
+        <h2 class="part" id="part4"><span class="num">Part IV</span>한 장 정리</h2>
+
+        <h3 id="today"><span class="rn">§17</span>오늘 할 세 가지</h3>
+
+        <p>거창한 계획은 대개 실행되지 않는다. 그래서 마지막은 세 줄로 줄인다.</p>
+
+        <div class="proto">
+          <div><span class="n">TODAY 01</span><h5>몸</h5><p>취침 시각을 정하고, 오늘 30분 걷는다. 기록은 한 줄이면 된다.</p></div>
+          <div><span class="n">TODAY 02</span><h5>질문</h5><p>오늘 읽은 것에서 질문 하나를 뽑고, "틀렸다면 어떤 숫자가 나와야 하나"를 적는다.</p></div>
+          <div><span class="n">TODAY 03</span><h5>이름</h5><p>1,000자 이내로 하나를 발행한다. 실명으로, 오늘 안에.</p></div>
+        </div>
+
+        <p>이 세 줄이 3년 쌓이면 그것이 트랙레코드가 되고, 5년 쌓이면 그것이 직업이 된다. 로마의 훈련도, 카이사르의 야전 저술도, 송길영의 수고조직도 결국 같은 말을 한다. <strong>건너뛸 수 있는 방법은 없다. 대신 건너뛰지 않은 사람에게만 남는 것이 있다.</strong></p>
+
+        <h3 id="sources"><span class="rn">§18</span>출전</h3>
+
+        <div class="sources">
+          <ul>
+            <li><span class="a">송길영, 『시대예보: 수고인류의 시간』</span>, 교보문고, 2026.09.16, 320쪽, ISBN 9791170614166 <span class="d">— 사본인간·원본인간·수고조직·3원칙</span><br><a class="u" href="https://pub.kyobobook.co.kr/board/report/39" target="_blank" rel="noopener noreferrer">교보문고 신간 소개</a> · <a class="u" href="https://www.edaily.co.kr/News/Read?newsId=03552246645580776" target="_blank" rel="noopener noreferrer">출간 간담회(이데일리)</a> · <a class="u" href="https://www.nocutnews.co.kr/news/6579048" target="_blank" rel="noopener noreferrer">노컷뉴스 현장</a></li>
+            <li><span class="a">유재수, 〈우리는 지금 AI 혁명의 대가를 치르고 있는가〉</span>, 『전자신문』, 2026.12.01 <span class="d">— 설비투자·가치 귀속·자산중량·순환금융</span><br><a class="u" href="https://www.etnews.com/20261201000145" target="_blank" rel="noopener noreferrer">기사 원문</a></li>
+            <li><span class="a">베게티우스, 『군사학 논고』 I.9–I.27</span> <span class="d">— 행군·중량·수영·축성</span><br><a class="u" href="https://www.thelatinlibrary.com/vegetius1.html" target="_blank" rel="noopener noreferrer">The Latin Library</a></li>
+            <li><span class="a">키케로, 『브루투스』 262</span> <span class="d">— nudi sunt, recti et venusti</span><br><a class="u" href="https://www.latin.it/autore/svetonio/de_vita_caesarum/!01!divus_iulius/056.lat" target="_blank" rel="noopener noreferrer">수에토니우스 56에 인용된 원문</a></li>
+            <li><span class="a">플루타르코스, 『대 카토 전』 20</span> <span class="d">— 직접 가르친 아버지</span><br><a class="u" href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0013%3Achapter%3D20" target="_blank" rel="noopener noreferrer">Perseus</a></li>
+            <li><span class="a">디오니시오스, 『로마 고대사』 2.9–10</span> <span class="d">— 파트론-클리엔스의 대칭적 의무</span><br><a class="u" href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/dionysius_of_halicarnassus/2A*.html" target="_blank" rel="noopener noreferrer">LacusCurtius</a></li>
+            <li><span class="a">히르티우스, 『갈리아 전기』 8권 서문 · 8.48</span> <span class="d">— 연차 집필과 속도</span><br><a class="u" href="https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_VIII" target="_blank" rel="noopener noreferrer">라틴 원문</a></li>
+          </ul>
+        </div>
+
+        <div class="pager">
+          <a href="rome-ai-virtus.html">← 이전 글 · 체력의 정치학</a>
+          <span class="mid">Essay 02 · AI 시대의 다섯 능력</span>
+          <a href="../index.html#essays">Essays 목록 →</a>
+        </div>
+
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="cc">© 2026 JoonYoung Shon</span>
+    <span class="meta">
+      <a href="https://github.com/n4pkvp5cjg-spec" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <span>Published with GitHub Pages</span>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar'),toc=document.getElementById('toc');
+  var links=toc?Array.prototype.slice.call(toc.querySelectorAll('a')):[];
+  var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var h=document.documentElement,max=h.scrollHeight-h.clientHeight,y=window.pageYOffset||h.scrollTop;
+    if(bar)bar.style.width=(max>0?(y/max*100):0)+'%';
+    var idx=-1;
+    for(var i=0;i<heads.length;i++){if(heads[i]&&heads[i].getBoundingClientRect().top<=120)idx=i;}
+    links.forEach(function(a,i){a.classList.toggle('on',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>

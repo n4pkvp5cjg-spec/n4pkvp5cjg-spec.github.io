@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314181f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23c9a227' text-anchor='middle'%3EJS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
     --navy-solid:#14181f;
@@ -229,6 +229,31 @@
     margin:0; padding:12px 18px 16px; font-size:12.5px; line-height:1.7; color:#6a7079; background:#ecebe6;
   }
 
+  /* ---------- essays ---------- */
+  #essays{background:var(--paper); border-top:1px solid var(--line)}
+  .essay-grid{display:grid; grid-template-columns:1.05fr 1fr; gap:22px}
+  .essay{
+    display:flex; flex-direction:column; min-height:330px;
+    background:var(--paper); border:1px solid var(--line); border-top:3px solid var(--gold);
+    padding:34px 30px 26px;
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .essay:hover{transform:translateY(-3px); box-shadow:0 26px 50px -38px rgba(20,24,31,.6)}
+  .essay .no{font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--gold)}
+  .essay h3{
+    margin:14px 0 0; font-family:"Noto Serif KR","Noto Serif CJK KR",serif;
+    font-size:clamp(21px,2.5vw,27px); line-height:1.38; font-weight:700; letter-spacing:-0.03em;
+  }
+  .essay .sub{margin:10px 0 14px; font-size:13px; color:var(--muted); line-height:1.7}
+  .essay p{margin:0; font-size:13.6px; line-height:1.85; color:#545a63}
+  .essay .meta{
+    margin-top:auto; padding-top:18px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:#8a9099; font-weight:700;
+  }
+  .essay .go{color:var(--gold); letter-spacing:.02em; font-size:11.5px}
+  .essay:hover .go{color:var(--ink)}
+
   /* ---------- projects ---------- */
   #projects{background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
   .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
@@ -287,6 +312,7 @@
     .feature .cover{max-width:290px}
     .spec-row{grid-template-columns:repeat(2,1fr)}
     .cards{grid-template-columns:1fr}
+    .essay-grid{grid-template-columns:1fr}
     .about{grid-template-columns:1fr; gap:30px}
   }
   @media (max-width:640px){
@@ -313,6 +339,7 @@
     <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>JOONYOUNG&nbsp;SHON</a>
     <div class="nav-links">
       <a href="#archive">Archive</a>
+      <a href="#essays">Essays</a>
       <a href="#projects">Projects</a>
       <a href="#about" class="hide-sm">About</a>
       <a class="ext" href="https://github.com/n4pkvp5cjg-spec" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -571,12 +598,43 @@
     </div>
   </section>
 
+  <!-- ============ ESSAYS ============ -->
+  <section id="essays">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="idx">02 — Essays</span>
+          <h2>긴 글</h2>
+          <p>사료를 읽고, 숫자로 환산하고, 지금의 판단에 연결한 장문. 로마에서 AI까지.</p>
+        </div>
+      </div>
+
+      <div class="essay-grid">
+        <a class="essay reveal" href="essays/rome-ai-virtus.html">
+          <span class="no">ESSAY 01</span>
+          <h3>체력의 정치학</h3>
+          <p class="sub">로마 공화정의 virtus · 카이사르의 야전 저술 · 율리시스 · 2026년의 AI</p>
+          <p>캄푸스 마르티우스의 달리기와 테베르강 수영에서 『갈리아 전기』의 밤샘 구술까지. 로마가 왜 몸을 국가의 문제로 삼았고, 그 체력의 사회적 기반이 무너질 때 공화정이 어떻게 무너졌는지를 원사료의 문장으로 추적한다. 마지막 장에서 그 언어를 AI 설비투자·순환금융과 송길영의 '수고인류' 위에 다시 놓는다.</p>
+          <div class="meta"><span>약 45분 · 원사료 12종</span><span class="go">읽기 →</span></div>
+        </a>
+
+        <a class="essay reveal" href="essays/ai-five-abilities.html">
+          <span class="no">ESSAY 02</span>
+          <h3>AI 시대의 다섯 능력</h3>
+          <p class="sub">질문 · 안목 · 체력 · 이름 걸기 · 오케스트레이션</p>
+          <p>AI가 값싸게 만드는 것은 답이고, 값비싸지는 것은 질문·안목·몸·이름·구조다. 다섯 능력을 직렬 회로로 재배열하고, 복무 기간의 12개월 실행표와 2028 수능 포트폴리오, 그리고 PE로 가는 6년 경로에 놓는다.</p>
+          <div class="meta"><span>약 30분 · 실행표 3종</span><span class="go">읽기 →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ PROJECTS ============ -->
   <section id="projects">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <span class="idx">02 — Projects &amp; Interests</span>
+          <span class="idx">03 — Projects &amp; Interests</span>
           <h2>지금 만들고 있는 것들</h2>
           <p>공부와 리서치를 결과물로 남기는 세 갈래.</p>
         </div>
@@ -612,7 +670,7 @@
     <div class="wrap">
       <div class="about">
         <div class="reveal">
-          <span class="idx kicker">03 — About</span>
+          <span class="idx kicker">04 — About</span>
           <h2>정리해서<br>남기는 공부.</h2>
         </div>
         <div class="body reveal">
