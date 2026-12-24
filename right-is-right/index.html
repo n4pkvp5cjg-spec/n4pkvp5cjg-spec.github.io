@@ -293,22 +293,32 @@ ul,ol{margin:0;padding:0;list-style:none;}
 
 /* ---------- Research archive ---------- */
 .reports{background:#fff;border-top:1px solid var(--line);}
-.report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
-.report-card{position:relative;display:flex;flex-direction:column;text-align:left;padding:32px 32px 28px;background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--navy);border-radius:2px;transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);}
+.report-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.report-card{position:relative;display:flex;flex-direction:column;text-align:left;padding:28px 26px 24px;background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--navy);border-radius:2px;transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);}
 .report-card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson);opacity:0;transition:opacity .28s var(--ease);}
 .report-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#D3DAE1;}
 .report-card:hover::after{opacity:1;}
 .report-top{display:flex;align-items:center;justify-content:space-between;gap:14px;}
 .report-cat{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);}
 .report-id{font-family:var(--serif);font-size:11.5px;font-weight:700;letter-spacing:.12em;color:#A9B4BF;}
-.report-card h3{margin-top:16px;font-size:21px;line-height:1.46;letter-spacing:-.025em;}
+.report-card h3{margin-top:16px;font-size:19.5px;line-height:1.46;letter-spacing:-.025em;}
+.report-card h3 a{display:block;color:inherit;}
+.report-card h3 a::after{content:"";position:absolute;inset:0;z-index:1;}
+.report-sub{margin-top:7px;font-size:12.5px;line-height:1.65;color:var(--slate);font-weight:500;}
 .report-sum{margin-top:13px;font-size:14px;line-height:1.8;color:var(--body);flex:1;}
+.report-tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;}
+.report-tags span{font-size:11px;font-weight:600;color:#4A5A68;background:var(--cream);border:1px solid var(--cream-line);padding:3px 8px;border-radius:2px;letter-spacing:.01em;white-space:nowrap;}
 .report-foot{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
 .report-meta{display:flex;flex-wrap:wrap;gap:12px;font-size:11.5px;color:#8794A1;letter-spacing:.02em;}
 .report-open{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--navy);}
 .report-open .arw{transition:transform .22s var(--ease);}
 .report-card:hover .report-open .arw{transform:translateX(3px);}
 .report-card:hover .report-open{color:var(--crimson);}
+.report-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-left:auto;}
+.report-actions a{position:relative;z-index:2;}
+.report-dl{display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;color:var(--navy);border:1px solid var(--line);padding:6px 10px;border-radius:2px;white-space:nowrap;}
+.report-dl:hover{border-color:var(--crimson);color:var(--crimson);}
+@media (max-width:1020px){.report-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media (max-width:760px){.report-grid{grid-template-columns:1fr;}.report-card{padding:26px 24px 24px;}.report-card h3{font-size:19px;}}
 
 /* ---------- Policy Watch ---------- */
@@ -1930,25 +1940,70 @@ ul,ol{margin:0;padding:0;list-style:none;}
         </div>
         <p>
           정책 현안과 별개로, <b>영상·강의·자료를 리서치 도구로 분석해 정리한 보고서</b>를 이 아카이브에 올립니다.
-          첫 번째 호는 수능 국어 기출을 어떻게 풀 것인가에 대한 방법론 보고서입니다.
+          REPORT 01은 수능 국어 기출 방법론, REPORT 02·03은 손정의 《겜블링 맨》 평전 분석과 '2026년 22세 손정의' 사고실험입니다.
         </p>
       </div>
 
       <div class="report-grid">
-        <a class="report-card reveal" href="reports/leecoach-korean-methodology.html">
+        <div class="report-card reveal">
           <div class="report-top">
             <span class="report-cat">국어 기출 방법론 · 분석 보고서</span>
             <span class="report-id">REPORT 01</span>
           </div>
-          <h3>수능 이코치 국어 기출 풀이 방법론<br />분석 보고서</h3>
+          <h3><a href="reports/leecoach-korean-methodology.html">수능 이코치 국어 기출 풀이 방법론<br />분석 보고서</a></h3>
+          <p class="report-sub">'천박하게 읽기'와 카테고리·캐릭터 3단계 독해법</p>
           <p class="report-sum">
             '천박하게 읽기(직관적 이해)'와 카테고리·캐릭터 3단계 독해법을 중심으로, 지문 독해 원칙 → 선지 판단·오답 제거 → 기출 회독 루틴 → 실전 체크리스트까지 정리했습니다.
           </p>
+          <div class="report-tags"><span>#수능 국어</span><span>#기출 방법론</span><span>#직관적 이해</span><span>#독해법</span></div>
           <div class="report-foot">
             <div class="report-meta"><span>2026.12.21</span><span>영상 2편</span><span>Readray 딥 리서치</span></div>
-            <span class="report-open">보고서 열기 <span class="arw">→</span></span>
+            <div class="report-actions">
+              <a class="report-open" href="reports/leecoach-korean-methodology.html">보고서 보기 <span class="arw">→</span></a>
+              <a class="report-dl" href="reports/%EC%9D%B4%EC%BD%94%EC%B9%98_%EA%B5%AD%EC%96%B4_%EA%B8%B0%EC%B6%9C_%EB%B0%A9%EB%B2%95%EB%A1%A0_%EB%B3%B4%EA%B3%A0%EC%84%9C.md" download>MD 다운로드</a>
+            </div>
           </div>
-        </a>
+        </div>
+
+        <div class="report-card reveal">
+          <div class="report-top">
+            <span class="report-cat">평전 분석 · 자본배분</span>
+            <span class="report-id">REPORT 02</span>
+          </div>
+          <h3><a href="reports/gambling-man-analysis.html">손정의 《겜블링 맨》<br />분석 보고서</a></h3>
+          <p class="report-sub">라이오넬 바버의 평전 《Gambling Man》(2024) — “방향은 맞혔고, 때는 틀렸다”</p>
+          <p class="report-sum">
+            전 FT 편집장 라이오넬 바버가 측근 150여 명을 취재해 쓴 손정의 평전을 서평과 회사 공시로 재구성했습니다. 빛과 그림자, 서평 대조, PE·자본배분 시사점, 그리고 책 이후 1년(2025~2026)의 실시간 검증까지.
+          </p>
+          <div class="report-tags"><span>#손정의</span><span>#겜블링 맨</span><span>#평전 분석</span><span>#PE 시사점</span></div>
+          <div class="report-foot">
+            <div class="report-meta"><span>2026.12.24</span><span>15개 장</span><span>출처 41건</span></div>
+            <div class="report-actions">
+              <a class="report-open" href="reports/gambling-man-analysis.html">보고서 보기 <span class="arw">→</span></a>
+              <a class="report-dl" href="reports/gambling-man-analysis.md" download>MD 다운로드</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="report-card reveal">
+          <div class="report-top">
+            <span class="report-cat">사고실험 · 마인드 × 실행</span>
+            <span class="report-id">REPORT 03</span>
+          </div>
+          <h3><a href="reports/masayoshi-son-22-in-2026.html">손정의가 2026년 12월에<br />22세였다면</a></h3>
+          <p class="report-sub">1979년 UC버클리 4학년의 실제 원형으로 재구성한 사고실험</p>
+          <p class="report-sum">
+            1979년 만 22세 손정의가 실제로 한 선택(1일 1발명·음성번역기·스페이스 인베이더)을 해부하고, 2026년 12월의 시장 데이터 위에 '22세 손정의'를 다시 세웠습니다. 마인드셋 5원칙 → 플레이북 → 실패 확률 → 한국의 22세에게.
+          </p>
+          <div class="report-tags"><span>#손정의</span><span>#22세</span><span>#사고실험</span><span>#타임머신</span></div>
+          <div class="report-foot">
+            <div class="report-meta"><span>2026.12.24</span><span>7장 + 부록 3</span><span>출처 77건</span></div>
+            <div class="report-actions">
+              <a class="report-open" href="reports/masayoshi-son-22-in-2026.html">보고서 보기 <span class="arw">→</span></a>
+              <a class="report-dl" href="reports/masayoshi-son-22-in-2026.md" download>MD 다운로드</a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
