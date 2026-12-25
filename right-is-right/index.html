@@ -293,7 +293,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
 
 /* ---------- Research archive ---------- */
 .reports{background:#fff;border-top:1px solid var(--line);}
-.report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.report-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
 .report-card{position:relative;display:flex;flex-direction:column;text-align:left;padding:28px 26px 24px;background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--navy);border-radius:2px;transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);}
 .report-card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson);opacity:0;transition:opacity .28s var(--ease);}
 .report-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#D3DAE1;}
@@ -318,7 +318,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
 .report-actions a{position:relative;z-index:2;}
 .report-dl{display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;color:var(--navy);border:1px solid var(--line);padding:6px 10px;border-radius:2px;white-space:nowrap;}
 .report-dl:hover{border-color:var(--crimson);color:var(--crimson);}
-@media (max-width:1020px){.report-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:1140px){.report-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media (max-width:760px){.report-grid{grid-template-columns:1fr;}.report-card{padding:26px 24px 24px;}.report-card h3{font-size:19px;}}
 
 /* ---------- Policy Watch ---------- */
@@ -1941,7 +1941,8 @@ ul,ol{margin:0;padding:0;list-style:none;}
         <p>
           정책 현안과 별개로, <b>영상·강의·자료를 리서치 도구로 분석해 정리한 보고서</b>를 이 아카이브에 올립니다.
           REPORT 01은 수능 국어 기출 방법론, REPORT 02·03은 손정의 《겜블링 맨》 평전 분석과 '2026년 22세 손정의' 사고실험,
-          REPORT 04는 2028 수능 통합사회 학습 웹앱의 카카오 로그인 · 부분 유료화 실행 설계입니다.
+          REPORT 04는 2028 수능 통합사회 학습 웹앱의 카카오 로그인 · 부분 유료화 실행 설계,
+          REPORT 05는 같은 웹앱을 Claude Code 하나로 기획부터 운영까지 만드는 6단계 파이프라인입니다.
         </p>
       </div>
 
@@ -2022,6 +2023,26 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <div class="report-actions">
               <a class="report-open" href="reports/tongsa-webapp-monetization-guide.html">보고서 보기 <span class="arw">→</span></a>
               <a class="report-dl" href="reports/tongsa-webapp-monetization-guide.md" download>MD 다운로드</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="report-card reveal">
+          <div class="report-top">
+            <span class="report-cat">Claude Code · A to Z</span>
+            <span class="report-id">REPORT 05</span>
+          </div>
+          <h3><a href="reports/claude-code-tongsa-atoz.html">Claude Code 통합사회 웹앱<br />A to Z</a></h3>
+          <p class="report-sub">기획·디자인·개발·배포·마케팅·인프라·운영을 Claude Code 하나로 — 클라우드 세션·PR 기반 폰 전용 파이프라인</p>
+          <p class="report-sum">
+            커밋된 CLAUDE.md·스킬·서브에이전트·hooks·MCP로 클라우드 세션을 조종하고, Cloudflare Pages 자동 배포·CI 5종·운영 자동화까지 6단계 파이프라인과 4주 커리큘럼·복붙 프롬프트 12개를 2026-12-25 공식 문서 기준으로 정리했습니다.
+          </p>
+          <div class="report-tags"><span>#Claude Code</span><span>#클라우드 세션</span><span>#6단계 파이프라인</span><span>#통합사회 웹앱</span></div>
+          <div class="report-foot">
+            <div class="report-meta"><span>2026.12.25</span><span>11개 장</span><span>출처 52건</span></div>
+            <div class="report-actions">
+              <a class="report-open" href="reports/claude-code-tongsa-atoz.html">보고서 보기 <span class="arw">→</span></a>
+              <a class="report-dl" href="reports/claude-code-tongsa-atoz.md" download>MD 다운로드</a>
             </div>
           </div>
         </div>
