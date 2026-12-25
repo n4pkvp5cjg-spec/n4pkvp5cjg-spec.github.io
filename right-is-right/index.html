@@ -293,7 +293,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
 
 /* ---------- Research archive ---------- */
 .reports{background:#fff;border-top:1px solid var(--line);}
-.report-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
 .report-card{position:relative;display:flex;flex-direction:column;text-align:left;padding:28px 26px 24px;background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--navy);border-radius:2px;transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);}
 .report-card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson);opacity:0;transition:opacity .28s var(--ease);}
 .report-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#D3DAE1;}
@@ -1940,7 +1940,8 @@ ul,ol{margin:0;padding:0;list-style:none;}
         </div>
         <p>
           정책 현안과 별개로, <b>영상·강의·자료를 리서치 도구로 분석해 정리한 보고서</b>를 이 아카이브에 올립니다.
-          REPORT 01은 수능 국어 기출 방법론, REPORT 02·03은 손정의 《겜블링 맨》 평전 분석과 '2026년 22세 손정의' 사고실험입니다.
+          REPORT 01은 수능 국어 기출 방법론, REPORT 02·03은 손정의 《겜블링 맨》 평전 분석과 '2026년 22세 손정의' 사고실험,
+          REPORT 04는 2028 수능 통합사회 학습 웹앱의 카카오 로그인 · 부분 유료화 실행 설계입니다.
         </p>
       </div>
 
@@ -2001,6 +2002,26 @@ ul,ol{margin:0;padding:0;list-style:none;}
             <div class="report-actions">
               <a class="report-open" href="reports/masayoshi-son-22-in-2026.html">보고서 보기 <span class="arw">→</span></a>
               <a class="report-dl" href="reports/masayoshi-son-22-in-2026.md" download>MD 다운로드</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="report-card reveal">
+          <div class="report-top">
+            <span class="report-cat">카카오 로그인 · 부분 유료화</span>
+            <span class="report-id">REPORT 04</span>
+          </div>
+          <h3><a href="reports/tongsa-webapp-monetization-guide.html">통합사회 웹앱<br />카카오 로그인 · 부분 유료화 실행 보고서</a></h3>
+          <p class="report-sub">2028 수능 통합사회 학습 웹앱 「통사 탐라」 차기 버전 — Cloudflare Pages + Supabase + PortOne V2</p>
+          <p class="report-sum">
+            공개된 비교 앱 tongsax를 해부하고, 카카오 로그인(Supabase Auth)·RLS 기반 유료 잠금·법규·세무·PG 비교·PWA·폰 전용 개발 워크플로우·복붙용 SQL까지 2026-12-25 공식 문서 기준으로 정리했습니다.
+          </p>
+          <div class="report-tags"><span>#통합사회 웹앱</span><span>#카카오 로그인</span><span>#부분 유료화</span><span>#Supabase</span></div>
+          <div class="report-foot">
+            <div class="report-meta"><span>2026.12.25</span><span>11개 장</span><span>출처 65건</span></div>
+            <div class="report-actions">
+              <a class="report-open" href="reports/tongsa-webapp-monetization-guide.html">보고서 보기 <span class="arw">→</span></a>
+              <a class="report-dl" href="reports/tongsa-webapp-monetization-guide.md" download>MD 다운로드</a>
             </div>
           </div>
         </div>
