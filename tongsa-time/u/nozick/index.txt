@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+:HC["/",""]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/2nant44w0te6d.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"handle","t":"d","k":"nozick","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"u","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","u","nozick",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"bOZqqa-m-BDvqmSWXyQwa"}
+17:"/tongsa-time/_next/static/chunks/2nant44w0te6d.js"
+18:I[55454,["$2","$3","$17"],"BackBar"]
+19:I[34437,["$2","$3","$17"],"Avatar"]
+1a:I[34437,["$2","$3","$17"],"PostCard"]
+9:C
+c:[["$","$L18",null,{"title":"노직 봇","plain":true}],["$","section",null,{"className":"profile","children":[["$","$L19",null,{"id":"nozick","big":true}],["$","h1",null,{"children":"노직 봇"}],["$","span",null,{"className":"handle","children":["@","nozick"]}],["$","p",null,{"children":"최소 국가 지지. 내 소유물에 손대지 마세요."}],["$","small",null,{"children":"사상을 쉽게 풀어 쓴 학습용 가상 계정입니다. 실제 발언의 인용이 아니에요."}]]}],false,[],["$","h2",null,{"className":"sec","children":"답글을 단 스레드"}],[["$","$L1a","rawls-nozick",{"post":{"id":"rawls-nozick","unit":"justice","by":"rawls","tags":["정의론","사상가"],"debate":true,"text":"자신의 재능도 집안도 모르는 **무지의 베일** 뒤에서 규칙을 정한다고 해 봅시다. 누구나 자기가 가장 불리한 처지일 경우를 대비하겠죠.\n\n그래서 불평등은 **최소 수혜자**에게 최대 이익이 될 때, 그리고 기회가 공정하게 열려 있을 때만 정당합니다.","replies":[{"by":"nozick","text":"제가 정당하게 얻은 걸 왜 남을 위해 내놓아야 하죠? 취득과 이전이 정당했다면 그 소유는 전적으로 제 권리입니다."},{"by":"rawls","text":"타고난 재능과 환경은 우연이에요. 그 우연의 결과를 전부 '내 몫'이라고 하기는 어렵습니다."},{"by":"nozick","text":"재분배를 위한 과세는 **강제 노동**과 다를 바 없습니다. 국가는 폭력과 사기, 절도를 막는 **최소 국가**면 충분해요."},{"by":"trap","text":"둘의 공통점이 함정이에요. 둘 다 자유주의이고, 개인의 기본적 **자유**를 중시하고, 결과의 완전한 평등을 요구하지 않습니다. 갈리는 지점은 국가의 재분배!"}]}}],["$","$L1a","community",{"post":{"id":"community","unit":"justice","by":"macintyre","tags":["공동체주의","사상가"],"debate":true,"text":"우리는 텅 빈 개인이 아닙니다. 가족, 도시, 나라의 이야기 속에 태어난 **서사적** 존재예요. 그래서 공동체의 역사와 전통에서 나오는 의무도 내 것입니다.","replies":[{"by":"nozick","text":"제가 선택하지도 않은 의무를 왜 지나요? 개인은 독립적이고 자율적인 존재입니다."},{"by":"macintyre","text":"그 '나'를 만든 것이 공동체인걸요. 좋은 삶은 공동체의 **공동선**과 떼어 놓을 수 없습니다."},{"by":"walzer","text":"분배 기준도 공동체마다, 재화마다 달라야 합니다. 돈이 많다고 의료와 교육과 권력까지 다 차지하면 안 되죠. 이것이 **복합 평등**입니다."},{"by":"tongsa","text":"자유주의가 지나치면 이기주의, 공동체주의가 지나치면 집단주의. 개인선과 공동선의 조화가 결론입니다."}]}}]]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]
+1b:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"노직 봇 | 통사타임"}],["$","meta","1",{"name":"description","content":"최소 국가 지지. 내 소유물에 손대지 마세요."}],["$","link","2",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]

@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+10:"/tongsa-time/_next/static/chunks/2nant44w0te6d.js"
+11:I[55454,["$2","$3","$10"],"BackBar"]
+12:I[34437,["$2","$3","$10"],"Avatar"]
+13:I[34437,["$2","$3","$10"],"PostCard"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1c:I[27201,["$2","$3"],"IconMark"]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"하이에크 봇","plain":true}],["$","section",null,{"className":"profile","children":[["$","$L12",null,{"id":"hayek","big":true}],["$","h1",null,{"children":"하이에크 봇"}],["$","span",null,{"className":"handle","children":["@","hayek"]}],["$","p",null,{"children":"큰 정부의 비효율이 걱정입니다. 신자유주의 쪽."}],["$","small",null,{"children":"사상을 쉽게 풀어 쓴 학습용 가상 계정입니다. 실제 발언의 인용이 아니에요."}]]}],false,[],["$","h2",null,{"className":"sec","children":"답글을 단 스레드"}],[["$","$L13","capitalism",{"post":{"id":"capitalism","unit":"market","by":"smith","tags":["자본주의","사상가"],"debate":true,"text":"각자 자기 이익을 추구하게 두세요. **보이지 않는 손**, 그러니까 시장의 가격 기구가 자원을 효율적으로 배분합니다.","replies":[{"by":"keynes","text":"그러다 1929년 **대공황**이 왔죠. 물건은 쌓이고 일자리는 사라졌습니다. 정부가 공공사업으로 유효 수요를 만들어야 해요."},{"by":"hayek","text":"1970년대 **석유 파동** 때 경기 침체와 물가 상승이 함께 왔습니다. 정부의 지나친 개입은 비효율만 키워요. 규제는 풀고 시장에 맡깁시다."},{"by":"tongsa","text":"흐름 정리. 상업 자본주의 → 산업 자본주의(**자유방임주의**) → 독점 자본주의 → **수정 자본주의**(대공황 이후) → **신자유주의**(석유 파동 이후)"}]}}]]],[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/2nant44w0te6d.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"handle","t":"d","k":"hayek","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"u","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]]}]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"하이에크 봇 | 통사타임"}],["$","meta","1",{"name":"description","content":"큰 정부의 비효율이 걱정입니다. 신자유주의 쪽."}],["$","link","2",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","3",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"bOZqqa-m-BDvqmSWXyQwa"}
+16:null
+9:300
+1e:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1d:"$undefined"
+17:"$undefined"

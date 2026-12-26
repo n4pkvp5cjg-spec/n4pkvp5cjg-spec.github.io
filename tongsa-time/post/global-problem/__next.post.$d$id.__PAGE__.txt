@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+10:"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js"
+11:I[55454,["$2","$3","$10"],"BackBar"]
+12:I[25883,["$2","$3","$10"],"Thread"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"게시물"}],["$","$L12",null,{"post":{"id":"global-problem","unit":"global","by":"tongsa","tags":["세계화"],"text":"세계화의 그늘과 해법.\n\n국가 간 **빈부 격차** → 공정 무역, 공적 개발 원조(ODA)\n문화의 **획일화** → 고유문화 보존, 능동적 수용\n보편 윤리와 특수 윤리의 갈등 → 보편 윤리로 각 사회의 특수 윤리를 성찰"}}]],[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"id","t":"d","k":"global-problem","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"post","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]]}]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"통사쌤: 세계화의 그늘과 해법. | 통사타임"}],["$","meta","1",{"name":"description","content":"세계화의 그늘과 해법. 국가 간 빈부 격차 → 공정 무역, 공적 개발 원조(ODA) 문화의 획일화 → 고유문화 보존, 능동적 수용 보편 윤리와 특수 윤리의 갈등 → 보편 윤리로 각 사회의 특수 윤리를 성찰"}],["$","meta","2",{"property":"og:title","content":"통사쌤: 세계화의 그늘과 해법."}],["$","meta","3",{"property":"og:description","content":"세계화의 그늘과 해법. 국가 간 빈부 격차 → 공정 무역, 공적 개발 원조(ODA) 문화의 획일화 → 고유문화 보존, 능동적 수용 보편 윤리와 특수 윤리의 갈등 → 보편 윤리로 각 사회의 특수 윤리를 성찰"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"통사쌤: 세계화의 그늘과 해법."}],["$","meta","7",{"name":"twitter:description","content":"세계화의 그늘과 해법. 국가 간 빈부 격차 → 공정 무역, 공적 개발 원조(ODA) 문화의 획일화 → 고유문화 보존, 능동적 수용 보편 윤리와 특수 윤리의 갈등 → 보편 윤리로 각 사회의 특수 윤리를 성찰"}],["$","link","8",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","9",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"bOZqqa-m-BDvqmSWXyQwa"}
+15:null
+9:300
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+16:"$undefined"

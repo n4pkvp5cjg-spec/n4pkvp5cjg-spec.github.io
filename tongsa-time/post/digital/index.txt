@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+:HC["/",""]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"digital","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"post","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","post","digital",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"bOZqqa-m-BDvqmSWXyQwa"}
+17:"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js"
+18:I[55454,["$2","$3","$17"],"BackBar"]
+19:I[25883,["$2","$3","$17"],"Thread"]
+9:C
+c:[["$","$L18",null,{"title":"게시물"}],["$","$L19",null,{"post":{"id":"digital","unit":"space","by":"tongsa","tags":["정보화"],"text":"정보화 문제와 해결책 짝짓기.\n\n정보 접근·활용 능력의 차이 → **정보 격차** → 기기 보급, 교육 지원\n개인 정보 유출, 감시 → **사생활 침해** → 법 강화, 보안\n가짜 뉴스, 악성 댓글 → 정보 윤리 교육, 비판적 읽기\n스마트폰 과의존 → 사용 습관 점검, 상담"}}]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]
+1a:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"통사쌤: 정보화 문제와 해결책 짝짓기. | 통사타임"}],["$","meta","1",{"name":"description","content":"정보화 문제와 해결책 짝짓기. 정보 접근·활용 능력의 차이 → 정보 격차 → 기기 보급, 교육 지원 개인 정보 유출, 감시 → 사생활 침해 → 법 강화, 보안 가짜 뉴스, 악성 댓글 → 정보 윤리 교육, 비판적 읽기 스마트폰 과의존 → 사용 습관 점검, 상담"}],["$","meta","2",{"property":"og:title","content":"통사쌤: 정보화 문제와 해결책 짝짓기."}],["$","meta","3",{"property":"og:description","content":"정보화 문제와 해결책 짝짓기. 정보 접근·활용 능력의 차이 → 정보 격차 → 기기 보급, 교육 지원 개인 정보 유출, 감시 → 사생활 침해 → 법 강화, 보안 가짜 뉴스, 악성 댓글 → 정보 윤리 교육, 비판적 읽기 스마트폰 과의존 → 사용 습관 점검, 상담"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"통사쌤: 정보화 문제와 해결책 짝짓기."}],["$","meta","7",{"name":"twitter:description","content":"정보화 문제와 해결책 짝짓기. 정보 접근·활용 능력의 차이 → 정보 격차 → 기기 보급, 교육 지원 개인 정보 유출, 감시 → 사생활 침해 → 법 강화, 보안 가짜 뉴스, 악성 댓글 → 정보 윤리 교육, 비판적 읽기 스마트폰 과의존 → 사용 습관 점검, 상담"}],["$","link","8",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","9",{}]]

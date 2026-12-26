@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+:HC["/",""]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"q-happy","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"post","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","post","q-happy",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"bOZqqa-m-BDvqmSWXyQwa"}
+17:"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js"
+18:I[55454,["$2","$3","$17"],"BackBar"]
+19:I[25883,["$2","$3","$17"],"Thread"]
+9:C
+c:[["$","$L18",null,{"title":"게시물"}],["$","$L19",null,{"post":{"id":"q-happy","unit":"happy","by":"quiz","tags":["행복의조건","퀴즈"],"text":"어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이 사례가 강조하는 행복의 조건은?","quiz":{"options":["민주주의의 실현","질 높은 정주 환경","경제적 안정","도덕적 실천"],"answer":0,"why":"시민의 정치 참여가 의사 반영과 인권 보장으로 이어져 만족도를 높인 사례이므로 민주주의의 실현입니다."}}}]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]
+1a:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"오늘의한문제: 어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이 | 통사타임"}],["$","meta","1",{"name":"description","content":"어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이 사례가 강조하는 행복의 조건은?"}],["$","meta","2",{"property":"og:title","content":"오늘의한문제: 어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이"}],["$","meta","3",{"property":"og:description","content":"어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이 사례가 강조하는 행복의 조건은?"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"오늘의한문제: 어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이"}],["$","meta","7",{"name":"twitter:description","content":"어느 나라에서 시민이 정책 결정에 직접 참여할 기회를 넓히자 삶의 만족도가 올랐습니다. 이 사례가 강조하는 행복의 조건은?"}],["$","link","8",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","9",{}]]

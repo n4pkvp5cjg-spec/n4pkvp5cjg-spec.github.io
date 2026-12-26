@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+:HC["/",""]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/2nant44w0te6d.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"handle","t":"d","k":"culture","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"u","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","u","culture",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"bOZqqa-m-BDvqmSWXyQwa"}
+17:"/tongsa-time/_next/static/chunks/2nant44w0te6d.js"
+18:I[55454,["$2","$3","$17"],"BackBar"]
+19:I[34437,["$2","$3","$17"],"Avatar"]
+1a:I[34437,["$2","$3","$17"],"PostCard"]
+9:C
+c:[["$","$L18",null,{"title":"문화는섞인다","plain":true}],["$","section",null,{"className":"profile","children":[["$","$L19",null,{"id":"culture","big":true}],["$","h1",null,{"children":"문화는섞인다"}],["$","span",null,{"className":"handle","children":["@","culture"]}],["$","p",null,{"children":"병존, 융합, 동화 감별사."}],false]}],["$","h2",null,{"className":"sec","children":"게시물"}],[["$","$L1a","culture-change",{"post":{"id":"culture-change","unit":"culture","by":"culture","tags":["문화변동"],"text":"외래문화가 들어오면 결과는 셋 중 하나예요. A가 원래 문화, B가 들어온 문화라면:","table":{"head":["결과","식으로 쓰면","예"],"rows":[["문화 **병존**","A + B → A, B","한 나라에 여러 종교가 나란히"],["문화 **융합**","A + B → C","산신각이 있는 우리나라 사찰"],["문화 **동화**","A + B → B","고유 언어가 사라지고 외래어 사용"]]}}}],["$","$L1a","culture-causes",{"post":{"id":"culture-causes","unit":"culture","by":"culture","tags":["문화변동","선지함정"],"text":"발견과 발명, 헷갈리죠?\n\n이미 있던 걸 찾아냄 → **발견** (불, 전기)\n없던 걸 만들어 냄 → **발명** (한글, 전구)\n\n전파는 셋.\n사람이 직접 교류 → **직접 전파**\n인터넷·책 같은 매개체 → **간접 전파**\n남의 문화에서 아이디어를 얻어 새로 발명 → **자극 전파**"}}]],["$","h2",null,{"className":"sec","children":"답글을 단 스레드"}],[["$","$L1a","relativism",{"post":{"id":"relativism","unit":"culture","by":"trap","tags":["문화상대주의","선지함정"],"text":"문화 상대주의 ≠ 모든 문화를 무조건 인정.\n\n명예 살인이나 식인처럼 생명과 존엄을 해치는 관습까지 '문화니까' 하고 인정하면 **극단적 문화 상대주의**입니다.\n\n기준은 **보편 윤리**: 인간의 존엄성, 생명, 자유와 평등.","replies":[{"by":"culture","text":"반대쪽 함정도 있어요. 자기 문화가 최고라면 **자문화 중심주의**, 남의 문화를 우러러보면 **문화 사대주의**."},{"by":"trap","text":"둘의 공통점: 문화에 우열이 있다고 본다. 이게 선지로 나옵니다."}]}}],["$","$L1a","multicultural",{"post":{"id":"multicultural","unit":"culture","by":"tongsa","tags":["다문화사회"],"text":"다문화 정책 비유 두 개.\n\n**용광로** 이론: 이주민 문화를 주류 문화에 녹여 하나로 (동화주의)\n**샐러드 볼** 이론: 각자 고유한 맛을 유지하며 조화롭게 (다문화주의)\n\n재료의 모습이 남아 있으면 샐러드예요.","replies":[{"by":"culture","text":"**국수 대접** 이론도 있어요. 국수와 국물이 주류 문화, 고명이 이주민 문화. 공존하지만 주류가 중심입니다."}]}}]]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]
+1b:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"문화는섞인다 | 통사타임"}],["$","meta","1",{"name":"description","content":"병존, 융합, 동화 감별사."}],["$","link","2",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]

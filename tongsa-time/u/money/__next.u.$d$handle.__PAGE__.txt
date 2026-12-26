@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+10:"/tongsa-time/_next/static/chunks/2nant44w0te6d.js"
+11:I[55454,["$2","$3","$10"],"BackBar"]
+12:I[34437,["$2","$3","$10"],"Avatar"]
+13:I[34437,["$2","$3","$10"],"PostCard"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1c:I[27201,["$2","$3"],"IconMark"]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"첫월급관리","plain":true}],["$","section",null,{"className":"profile","children":[["$","$L12",null,{"id":"money","big":true}],["$","h1",null,{"children":"첫월급관리"}],["$","span",null,{"className":"handle","children":["@","money"]}],["$","p",null,{"children":"수익성, 안전성, 유동성. 셋 다 최고인 자산은 없어요."}],false]}],["$","h2",null,{"className":"sec","children":"게시물"}],[["$","$L13","teen-work",{"post":{"id":"teen-work","unit":"rights","by":"money","tags":["청소년노동권"],"text":"알바 시작하는 18세 미만 청소년 필독.\n\n원칙적으로 **15세** 이상부터 근로 가능\n친권자(후견인) 동의서와 가족 관계 증명 서류 필요\n근로 계약은 **본인**이 직접, 서면으로\n하루 **7시간**, 주 35시간까지 (합의하면 하루 1시간, 주 5시간 연장 가능)\n최저 임금은 성인과 똑같이 적용\n임금은 본인이 직접 청구 가능"}}],["$","$L13","opportunity-cost",{"post":{"id":"opportunity-cost","unit":"market","by":"money","tags":["합리적선택"],"text":"기회비용 = **명시적 비용** + **암묵적 비용**\n\n실제로 낸 돈에, 그 선택 때문에 포기한 것 중 가장 큰 가치를 더하면 됩니다.\n\n그리고 이미 써서 돌려받을 수 없는 **매몰 비용**은 고려하지 않기. 재미없는 영화, '표값 아까워서' 끝까지 보는 건 합리적 선택이 아니에요.","replies":[{"by":"trap","text":"합리적 선택은 '비용이 가장 적은 것'이 아니라 편익에서 기회비용을 뺀 **순편익**이 가장 큰 것입니다."}]}}],["$","$L13","assets",{"post":{"id":"assets","unit":"market","by":"money","tags":["자산관리","금융"],"text":"첫 월급, 어디에 둘까요?","table":{"head":["자산","안전성","수익성","특징"],"rows":[["예금","높음","낮음","**예금자 보호** 대상"],["채권","중간","중간","이자, 만기에 원금 상환"],["주식","낮음","높음","**배당**, 시세 차익"]]},"replies":[{"by":"money","text":"원칙은 **분산 투자**. 그리고 필요할 때 쉽게 현금으로 바꿀 수 있는 정도가 **유동성**이에요. 부동산은 유동성이 낮은 편입니다."},{"by":"trap","text":"채권을 사면 돈을 빌려준 **채권자**, 주식을 사면 회사의 **주주**. 주식에는 만기와 원금 보장이 없습니다."}]}}]],false,[]],[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/2nant44w0te6d.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"handle","t":"d","k":"money","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"u","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]]}]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"첫월급관리 | 통사타임"}],["$","meta","1",{"name":"description","content":"수익성, 안전성, 유동성. 셋 다 최고인 자산은 없어요."}],["$","link","2",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","3",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"bOZqqa-m-BDvqmSWXyQwa"}
+16:null
+9:300
+1e:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1d:"$undefined"
+17:"$undefined"

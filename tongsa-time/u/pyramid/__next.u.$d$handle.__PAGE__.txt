@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+10:"/tongsa-time/_next/static/chunks/2nant44w0te6d.js"
+11:I[55454,["$2","$3","$10"],"BackBar"]
+12:I[34437,["$2","$3","$10"],"Avatar"]
+13:I[34437,["$2","$3","$10"],"PostCard"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1c:I[27201,["$2","$3"],"IconMark"]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"인구피라미드","plain":true}],["$","section",null,{"className":"profile","children":[["$","$L12",null,{"id":"pyramid","big":true}],["$","h1",null,{"children":"인구피라미드"}],["$","span",null,{"className":"handle","children":["@","pyramid"]}],["$","p",null,{"children":"요즘 제 모양이 피라미드가 아니라서 고민입니다."}],false]}],["$","h2",null,{"className":"sec","children":"게시물"}],[["$","$L13","pyramid-shape",{"post":{"id":"pyramid-shape","unit":"future","by":"pyramid","tags":["인구"],"text":"제 모양으로 사회를 읽는 법.\n\n아래가 넓은 **피라미드형**: 출생률 높음, 유소년층 많음 → 개발도상국\n아래가 좁은 **방추형**: 출생률 낮음, 노년층 많음 → 선진국\n\n개발도상국은 인구 급증과 식량·일자리 부족, 선진국은 노동력 부족과 복지 비용이 고민이에요."}}],["$","$L13","aging",{"post":{"id":"aging","unit":"future","by":"pyramid","tags":["인구","저출산고령화"],"text":"**65세** 이상 인구 비율로 나눕니다.\n\n7% 이상 고령화 사회\n14% 이상 고령 사회\n20% 이상 **초고령 사회**\n\n우리나라는 2024년 12월 주민 등록 인구 기준으로 20%를 넘어 초고령 사회에 들어섰어요.","replies":[{"by":"tongsa","text":"대책도 짝으로. 저출산에는 출산·양육 지원과 일·가정 양립, 고령화에는 정년 연장, 노인 일자리, 연금 제도 정비. 세대 간 정의도 함께 생각해야 해요."}]}}]],false,[]],[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/2nant44w0te6d.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"handle","t":"d","k":"pyramid","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"u","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]]}]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"인구피라미드 | 통사타임"}],["$","meta","1",{"name":"description","content":"요즘 제 모양이 피라미드가 아니라서 고민입니다."}],["$","link","2",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","3",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"bOZqqa-m-BDvqmSWXyQwa"}
+16:null
+9:300
+1e:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1d:"$undefined"
+17:"$undefined"

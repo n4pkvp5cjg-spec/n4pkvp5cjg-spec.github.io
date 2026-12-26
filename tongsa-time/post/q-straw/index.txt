@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/tongsa-time/_next/static/chunks/32ga351wo0y47.js"
+3:"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js"
+4:I[40253,["$2","$3"],"Shell"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","style"]
+:HC["/",""]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"q-straw","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"post","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","post","q-straw",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tongsa-time/_next/static/chunks/32ga351wo0y47.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/tongsa-time/_next/static/chunks/0d6m8rqc-lkrx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"tongsa-theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"empty","children":[["$","p",null,{"children":"없는 게시물이에요. 주소가 바뀌었거나 잘못 입력됐을 수 있어요."}],["$","$L7",null,{"className":"primary","href":"/","children":"타임라인으로 가기"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/tongsa-time/_next/static/chunks/2s-8-8xsrfgui.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"bOZqqa-m-BDvqmSWXyQwa"}
+17:"/tongsa-time/_next/static/chunks/10t4ljtvwei04.js"
+18:I[55454,["$2","$3","$17"],"BackBar"]
+19:I[25883,["$2","$3","$17"],"Thread"]
+9:C
+c:[["$","$L18",null,{"title":"게시물"}],["$","$L19",null,{"post":{"id":"q-straw","unit":"space","by":"quiz","tags":["교통통신","퀴즈"],"text":"고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현상은?","quiz":{"options":["열섬 현상","역도시화","정보 격차","빨대 효과"],"answer":3,"why":"교통이 편리해지면서 대도시가 주변 지역의 소비와 인구를 흡수하는 현상이 빨대 효과입니다."}}}]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12161c","media":"(prefers-color-scheme: dark)"}]]
+1a:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"오늘의한문제: 고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현 | 통사타임"}],["$","meta","1",{"name":"description","content":"고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현상은?"}],["$","meta","2",{"property":"og:title","content":"오늘의한문제: 고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현"}],["$","meta","3",{"property":"og:description","content":"고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현상은?"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"오늘의한문제: 고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현"}],["$","meta","7",{"name":"twitter:description","content":"고속 철도 개통 후 지방 중소 도시의 병원과 상점 이용객이 대도시로 빠져나갔습니다. 이 현상은?"}],["$","link","8",{"rel":"icon","href":"/tongsa-time/icon.svg?icon.0dk3c-yul24ir.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","9",{}]]
